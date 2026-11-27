@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: exaile\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-21 14:03+1100\n"
-"PO-Revision-Date: 2026-01-11 05:01+0000\n"
-"Last-Translator: Daniel Wiik <d.wiik@outlook.com>\n"
-"Language-Team: Swedish <https://hosted.weblate.org/projects/exaile/master/sv/"
-">\n"
+"PO-Revision-Date: 2026-11-28 07:51+0000\n"
+"Last-Translator: Jonatan Nyberg <nickwick@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/exaile/master/"
+"sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.1\n"
+"X-Generator: Weblate 2026.12.dev0\n"
 "X-Launchpad-Export-Date: 2014-08-12 06:29+0000\n"
 
 #: ../xl/covers.py:523 ../data/ui/trackproperties_dialog.ui:183
@@ -60,31 +60,31 @@ msgstr[1] "%d sekunder"
 #: ../xl/formatter.py:615
 #, python-format
 msgid "%dd, "
-msgstr "%dd, "
+msgstr "%d d, "
 
 #. TRANSLATORS: Short form of an amount of hours
 #: ../xl/formatter.py:618
 #, python-format
 msgid "%dh, "
-msgstr "%dt, "
+msgstr "%d h, "
 
 #. TRANSLATORS: Short form of an amount of minutes
 #: ../xl/formatter.py:620
 #, python-format
 msgid "%dm, "
-msgstr "%dm, "
+msgstr "%d min, "
 
 #. TRANSLATORS: Short form of an amount of seconds
 #: ../xl/formatter.py:622
 #, python-format
 msgid "%ds"
-msgstr "%ds"
+msgstr "%d s"
 
 #. TRANSLATORS: Short form of an amount of days
 #: ../xl/formatter.py:627
 #, python-format
 msgid "%dd "
-msgstr "%dd "
+msgstr "%d d "
 
 #. TRANSLATORS: Time duration (hours:minutes:seconds)
 #: ../xl/formatter.py:630
@@ -122,7 +122,7 @@ msgstr "Lokal"
 
 #: ../xl/main.py:83
 msgid "Usage: exaile [OPTION...] [LOCATION...]"
-msgstr "Användning: exaile [ALTERNATIV]... [PLATS]"
+msgstr "Användning: exaile [ALTERNATIV...] [PLATS...]"
 
 #: ../xl/main.py:85
 msgid ""
@@ -130,9 +130,9 @@ msgid ""
 "playlist. If Exaile is already running, this attempts to use the existing "
 "instance instead of creating a new one."
 msgstr ""
-"Starta Exaile, med möjlighet att lägga till spår från PLATS till den aktiva "
-"spellistan. Om Exaile redan körs, kommer detta att försöka använda den "
-"existerande instansen istället för att skapa en ny."
+"Starta Exaile och lägg vid behov till spår från PLATS i den aktiva "
+"spellistan. Om Exaile redan körs försöker kommandot använda den befintliga "
+"instansen."
 
 #: ../xl/main.py:96
 msgid "Playback Options"
@@ -149,23 +149,23 @@ msgstr "Spela upp föregående spår"
 #: ../xl/main.py:119 ../plugins/minimode/controls.py:351
 #: ../plugins/minimode/controls.py:368
 msgid "Stop playback"
-msgstr "Stoppa uppspelning"
+msgstr "Stoppa uppspelningen"
 
 #: ../xl/main.py:122
 msgid "Play"
-msgstr "Spela"
+msgstr "Spela upp"
 
 #: ../xl/main.py:130 ../plugins/developer/developer_window.ui:117
 msgid "Pause"
-msgstr "Paus"
+msgstr "Pausa"
 
 #: ../xl/main.py:138
 msgid "Pause or resume playback"
-msgstr "Gör paus eller återuppta uppspelning"
+msgstr "Pausa eller återuppta uppspelningen"
 
 #: ../xl/main.py:145 ../plugins/minimode/controls.py:376
 msgid "Stop playback after current track"
-msgstr "Stoppa uppspelning efter aktuellt spår"
+msgstr "Stoppa uppspelningen efter det aktuella spåret"
 
 #: ../xl/main.py:148
 msgid "Collection Options"
@@ -178,7 +178,7 @@ msgstr "PLATS"
 
 #: ../xl/main.py:154
 msgid "Add tracks from LOCATION to the collection"
-msgstr "Lägg till spår från PLATS till samlingen"
+msgstr "Lägg till spår från PLATS i samlingen"
 
 #: ../xl/main.py:157
 msgid "Playlist Options"
@@ -186,7 +186,7 @@ msgstr "Spellistealternativ"
 
 #: ../xl/main.py:163
 msgid "Export the current playlist to LOCATION"
-msgstr "Exporterar aktuell spellista till PLATS"
+msgstr "Exportera den aktuella spellistan till PLATS"
 
 #: ../xl/main.py:166
 msgid "Track Options"
@@ -194,7 +194,7 @@ msgstr "Spåralternativ"
 
 #: ../xl/main.py:173
 msgid "Query player"
-msgstr "Query spelare"
+msgstr "Hämta information från spelaren"
 
 #. TRANSLATORS: Meta variable for --format-query
 #: ../xl/main.py:179
@@ -203,8 +203,7 @@ msgstr "FORMAT"
 
 #: ../xl/main.py:180
 msgid "Retrieve the current playback state and track information as FORMAT"
-msgstr ""
-"Hämta den nuvarande uppspelningsstatusen och låtinformationen som FORMAT"
+msgstr "Hämta aktuell uppspelningsstatus och spårinformation i angivet FORMAT"
 
 #. TRANSLATORS: Meta variable for --format-query-tags
 #: ../xl/main.py:186
@@ -213,27 +212,29 @@ msgstr "TAGGAR"
 
 #: ../xl/main.py:187
 msgid "Tags to retrieve from the current track; use with --format-query"
-msgstr "Taggar att ta emot från det nuvarande spåret, använd med --format-"
+msgstr ""
+"Taggar att hämta från det aktuella spåret. Använd tillsammans med --format-"
+"query"
 
 #: ../xl/main.py:194
 msgid "Show a popup with data of the current track"
-msgstr "Visa en popup-ruta med information för det aktuella spåret"
+msgstr "Visa ett popupfönster med information om det aktuella spåret"
 
 #: ../xl/main.py:201
 msgid "Print the title of current track"
-msgstr "Visa titlen för det nuvarande spåret"
+msgstr "Skriv ut titeln på det aktuella spåret"
 
 #: ../xl/main.py:208
 msgid "Print the album of current track"
-msgstr "Visa albumet för det nuvarande spåret"
+msgstr "Skriv ut albumet för det aktuella spåret"
 
 #: ../xl/main.py:215
 msgid "Print the artist of current track"
-msgstr "Visa artist för nuvarande låt"
+msgstr "Skriv ut artisten för det aktuella spåret"
 
 #: ../xl/main.py:222
 msgid "Print the length of current track"
-msgstr "Visa längden på nuvarande låt"
+msgstr "Skriv ut längden på det aktuella spåret"
 
 #. TRANSLATORS: Variable for command line options with arguments
 #. TRANSLATORS: Meta variable for --increase-vol and--decrease-vol
@@ -243,19 +244,19 @@ msgstr "N"
 
 #: ../xl/main.py:230
 msgid "Set rating for current track to N%"
-msgstr "Ställ in betyg för aktuellt spår till N%"
+msgstr "Sätt betyget för det aktuella spåret till N %"
 
 #: ../xl/main.py:237
 msgid "Get rating for current track"
-msgstr "Erhåll betyg för aktuellt spår"
+msgstr "Hämta betyget för det aktuella spåret"
 
 #: ../xl/main.py:244
 msgid "Print the current playback position as time"
-msgstr "Visa den aktuella uppspelningspositionen som tid"
+msgstr "Skriv ut den aktuella uppspelningspositionen som tid"
 
 #: ../xl/main.py:251
 msgid "Print the current playback progress as percentage"
-msgstr "Visa det aktuella uppspelningsförloppet som procent"
+msgstr "Skriv ut hur stor del av spåret som har spelats upp, i procent"
 
 #: ../xl/main.py:254
 msgid "Volume Options"
@@ -263,19 +264,19 @@ msgstr "Volymalternativ"
 
 #: ../xl/main.py:262
 msgid "Increase the volume by N%"
-msgstr "Öka volymen med N%"
+msgstr "Höj volymen med N %"
 
 #: ../xl/main.py:271
 msgid "Decrease the volume by N%"
-msgstr "Sänk volymen med N%"
+msgstr "Sänk volymen med N %"
 
 #: ../xl/main.py:279
 msgid "Mute or unmute the volume"
-msgstr "Tysta eller aktivera ljudet"
+msgstr "Slå av eller på ljudet"
 
 #: ../xl/main.py:286
 msgid "Print the current volume percentage"
-msgstr "Skriv ut procent för den aktuella volymen"
+msgstr "Skriv ut den aktuella volymen i procent"
 
 #: ../xl/main.py:289
 msgid "Other Options"
@@ -283,11 +284,11 @@ msgstr "Övriga alternativ"
 
 #: ../xl/main.py:295
 msgid "Start new instance"
-msgstr "Starta ny instans"
+msgstr "Starta en ny instans"
 
 #: ../xl/main.py:298
 msgid "Show this help message and exit"
-msgstr "Visa dett hjälpmeddelande och avsluta"
+msgstr "Visa det här hjälpmeddelandet och avsluta"
 
 #: ../xl/main.py:304
 msgid "Show program's version number and exit."
@@ -295,25 +296,24 @@ msgstr "Visa programmets versionsnummer och avsluta."
 
 #: ../xl/main.py:311
 msgid "Start minimized (to tray, if possible)"
-msgstr "Starta minimerad (i aktivitetsfältet om möjligt)"
+msgstr "Starta minimerat (i systembrickan om det går)"
 
 #: ../xl/main.py:318
 msgid "Toggle visibility of the GUI (if possible)"
-msgstr "Växla synligheten för gränssnittet (om möjligt)"
+msgstr "Visa eller dölj programfönstret om det går"
 
 #: ../xl/main.py:326
 msgid "Start in safe mode - sometimes useful when you're running into problems"
-msgstr "Starta i säkert läge - ibland nyttigt om du stöter på problem"
+msgstr "Starta i felsäkert läge för att felsöka problem"
 
 #: ../xl/main.py:335
 msgid "Force import of old data from version 0.2.x (overwrites current data)"
 msgstr ""
-"Tvinga importering av gammal information från version 0.2.x (skriver över "
-"nuvarande information)"
+"Tvinga fram import av data från version 0.2.x (skriver över befintliga data)"
 
 #: ../xl/main.py:343
 msgid "Do not import old data from version 0.2.x"
-msgstr "Importera inte gammal information från version 0.2.x"
+msgstr "Importera inte äldre data från version 0.2.x"
 
 #: ../xl/main.py:350
 msgid "Make control options like --play start Exaile if it is not running"
@@ -322,11 +322,11 @@ msgstr ""
 
 #: ../xl/main.py:356
 msgid "Locale to use for Exaile"
-msgstr "Platsinformation för Exaile"
+msgstr "Språk- och regioninställning för Exaile"
 
 #: ../xl/main.py:359
 msgid "Development/Debug Options"
-msgstr "Utvecklings/felsöknings-alternativ"
+msgstr "Utvecklings- och felsökningsalternativ"
 
 #: ../xl/main.py:363 ../xl/main.py:369
 msgid "DIRECTORY"
@@ -338,7 +338,7 @@ msgstr "Ange datakatalog"
 
 #: ../xl/main.py:370
 msgid "Set data and config directory"
-msgstr "Ställ in data- och inställningskatalog"
+msgstr "Ange katalog för data och inställningar"
 
 #: ../xl/main.py:375
 msgid "MODULE"
@@ -346,7 +346,7 @@ msgstr "MODUL"
 
 #: ../xl/main.py:376
 msgid "Limit log output to MODULE"
-msgstr "Begränsa loggutdata till MODUL"
+msgstr "Begränsa loggutskriften till modulen MODUL"
 
 #: ../xl/main.py:381
 msgid "LEVEL"
@@ -354,7 +354,7 @@ msgstr "NIVÅ"
 
 #: ../xl/main.py:382
 msgid "Limit log output to LEVEL"
-msgstr "Begränsa loggutdata till NIVÅ"
+msgstr "Begränsa loggutskriften till nivån NIVÅ"
 
 #: ../xl/main.py:390
 msgid "Show debugging output"
@@ -362,15 +362,16 @@ msgstr "Visa felsökningsutdata"
 
 #: ../xl/main.py:397
 msgid "Enable debugging of xl.event. Generates lots of output"
-msgstr "Aktivera felsökning av xl.event. Skapar massor av utdata"
+msgstr "Aktivera felsökning av xl.event. Ger mycket utdata"
 
 #: ../xl/main.py:404
 msgid "Enable full debugging of xl.event. Generates LOTS of output"
-msgstr "Aktivera full felsökning av xl.event. Skapar MASSOR av utdata"
+msgstr ""
+"Aktivera fullständig felsökning av xl.event. Ger mycket stora mängder utdata"
 
 #: ../xl/main.py:411
 msgid "Add thread name to logging messages."
-msgstr "Lägg till trådnamn till loggmeddelanden."
+msgstr "Ta med trådens namn i loggmeddelanden."
 
 #: ../xl/main.py:416
 msgid "TYPE"
@@ -378,7 +379,7 @@ msgstr "TYP"
 
 #: ../xl/main.py:417
 msgid "Limit xl.event debug to output of TYPE"
-msgstr "Begränsa felsökningsutdata av xl.event till TYP"
+msgstr "Begränsa felsökningsutskriften från xl.event till angiven TYP"
 
 #: ../xl/main.py:424
 msgid "Reduce level of output"
@@ -399,7 +400,7 @@ msgstr "Hela biblioteket"
 #: ../xl/main.py:837
 #, python-format
 msgid "Random %d"
-msgstr "Slumpa %d"
+msgstr "%d slumpvalda spår"
 
 #: ../xl/main.py:846
 #, python-format
@@ -414,7 +415,7 @@ msgstr "Album"
 
 #: ../xl/metadata/tags.py:46
 msgid "Arranger"
-msgstr "Arrangemang"
+msgstr "Arrangör"
 
 #: ../xl/metadata/tags.py:47 ../xlgui/panel/collection.py:124
 #: ../xlgui/widgets/playlist_columns.py:291 ../plugins/cd/cdprefs.py:114
@@ -424,11 +425,11 @@ msgstr "Artist"
 
 #: ../xl/metadata/tags.py:48 ../xlgui/widgets/playlist_columns.py:301
 msgid "Album artist"
-msgstr "Album-artist"
+msgstr "Albumartist"
 
 #: ../xl/metadata/tags.py:49
 msgid "Author"
-msgstr "Upphovsman"
+msgstr "Upphovsperson"
 
 #: ../xl/metadata/tags.py:50 ../xlgui/widgets/playlist_columns.py:467
 #: ../plugins/cd/cdprefs.py:127 ../plugins/minimode/minimode_preferences.py:120
@@ -437,7 +438,7 @@ msgstr "BPM"
 
 #: ../xl/metadata/tags.py:51
 msgid "Copyright"
-msgstr "Copyright"
+msgstr "Upphovsrätt"
 
 #: ../xl/metadata/tags.py:52 ../xlgui/widgets/playlist_columns.py:639
 msgid "Comment"
@@ -514,7 +515,7 @@ msgstr "Ursprungligt datum"
 
 #: ../xl/metadata/tags.py:70
 msgid "Performer"
-msgstr "Artist"
+msgstr "Utövande artist"
 
 #: ../xl/metadata/tags.py:71 ../xlgui/panel/flatplaylist.py:101
 #: ../xlgui/widgets/playlist_columns.py:281
@@ -544,7 +545,7 @@ msgstr "Bithastighet"
 
 #: ../xl/metadata/tags.py:80 ../xlgui/widgets/playlist_columns.py:497
 msgid "Date added"
-msgstr "Datum tillagd"
+msgstr "Datum då spåret lades till"
 
 #: ../xl/metadata/tags.py:81 ../xlgui/widgets/playlist_columns.py:488
 #: ../plugins/cd/cdprefs.py:126 ../plugins/minimode/minimode_preferences.py:119
@@ -554,7 +555,7 @@ msgstr "Senast spelad"
 #: ../xl/metadata/tags.py:82 ../xlgui/widgets/playlist_columns.py:331
 #: ../plugins/cd/cdprefs.py:117 ../plugins/minimode/minimode_preferences.py:110
 msgid "Length"
-msgstr "Speltid"
+msgstr "Längd"
 
 #: ../xl/metadata/tags.py:83 ../xlgui/widgets/playlist_columns.py:437
 #: ../data/ui/collection_manager.ui:119 ../plugins/cd/cdprefs.py:123
@@ -576,15 +577,15 @@ msgstr "Antal uppspelningar"
 
 #: ../xl/metadata/tags.py:88
 msgid "Start offset"
-msgstr "Starta offset"
+msgstr "Startposition"
 
 #: ../xl/metadata/tags.py:89
 msgid "Stop offset"
-msgstr "Stoppa offset"
+msgstr "Slutposition"
 
 #: ../xl/player/gst/engine.py:716
 msgid ": Possible audio device error, is it plugged in?"
-msgstr ": Möjligt ljudenhetsfel, är den inkopplad?"
+msgstr ": Det kan vara fel på ljudenheten. Är den ansluten?"
 
 #: ../xl/player/gst/missing_plugin.py:88
 #, python-format
@@ -593,9 +594,8 @@ msgid ""
 "Exaile will not be able to play the current file. Please install the "
 "required software on your computer. See %s for details."
 msgstr ""
-"En GStreamer 1.x plugin till %s saknas. Utan denna mjukvara kommer Exaile "
-"inte kunna spela den aktuella filen. Vänligen installera nödvändig mjukvara "
-"på din dator. Se %s för detaljer."
+"En insticksmodul för %s saknas i GStreamer 1.x. Installera den för att kunna "
+"spela upp den aktuella filen i Exaile. Mer information finns på %s."
 
 #: ../xl/player/gst/sink.py:49 ../xl/player/gst/sink.py:165
 msgid "Automatic"
@@ -608,26 +608,26 @@ msgstr "Anpassad"
 #: ../xl/player/gst/sink.py:204
 #, python-format
 msgid "Could not create audiosink (device: %s, type: %s)"
-msgstr "Kunde inte skapa audiosink (enhet: %s, typ: %s)"
+msgstr "Det gick inte att skapa ljudutgången (enhet: %s, typ: %s)"
 
 #: ../xl/player/gst/sink.py:210
 msgid "No custom pipeline specified!"
-msgstr "Ingen anpassad pipeline specificerad!"
+msgstr "Ingen anpassad bearbetningskedja har angetts!"
 
 #: ../xl/player/gst/sink.py:215
 #, python-format
 msgid "Error creating custom audiosink '%s'"
-msgstr "Ett fel uppstod vid skapandet av en anpassad audiosink '%s'"
+msgstr "Det gick inte att skapa den anpassade ljudutgången ”%s”"
 
 #: ../xl/player/gst/sink.py:221
 #, python-format
 msgid "Invalid sink type '%s' specified"
-msgstr "Felaktig sinktyp '%s' angiven"
+msgstr "Ogiltig typ av ljudutgång: ”%s”"
 
 #: ../xl/player/gst/sink.py:225
 #, python-format
 msgid "Could not create sink type '%s'"
-msgstr "Kunde inte skapa sinktyp '%s'"
+msgstr "Det gick inte att skapa en ljudutgång av typen ”%s”"
 
 #: ../xl/playlist.py:151 ../xl/playlist.py:173
 msgid "Invalid playlist type."
@@ -655,7 +655,7 @@ msgstr "Ogiltigt format för %s."
 #: ../xl/playlist.py:570
 #, python-format
 msgid "Unsupported version %(version)s for %(type)s"
-msgstr "Ostödd version %(version)s för %(type)s"
+msgstr "%(type)s stöder inte version %(version)s"
 
 #: ../xl/playlist.py:630
 msgid "ASX Playlist"
@@ -667,7 +667,7 @@ msgstr "XSPF-spellista"
 
 #: ../xl/playlist.py:928
 msgid "Shuffle _Off"
-msgstr "Blanda a_v"
+msgstr "Blandning a_v"
 
 #: ../xl/playlist.py:929
 msgid "Shuffle _Tracks"
@@ -679,7 +679,7 @@ msgstr "Blanda a_lbum"
 
 #: ../xl/playlist.py:931
 msgid "_Random"
-msgstr "_Slumpa"
+msgstr "_Slumpmässig uppspelning"
 
 #: ../xl/playlist.py:936
 msgid "Repeat _Off"
@@ -691,44 +691,45 @@ msgstr "Upprepa _alla"
 
 #: ../xl/playlist.py:936
 msgid "Repeat O_ne"
-msgstr "Upprepa _enstaka"
+msgstr "Upprepa _ett spår"
 
 #: ../xl/playlist.py:940
 msgid "Dynamic _Off"
-msgstr "Dynamik _av"
+msgstr "Dynamisk uppspelning a_v"
 
 #: ../xl/playlist.py:940
 msgid "Dynamic by Similar _Artists"
-msgstr "Dynamik av liknande _artister"
+msgstr "Spela liknande _artister"
 
 #: ../xl/plugins.py:85
 msgid "Plugin is already loaded or has a conflicting name."
-msgstr "Pluginen är redan laddad eller har en namnkonflikt."
+msgstr ""
+"Insticksmodulen har redan lästs in eller har samma namn som en annan modul."
 
 #: ../xl/plugins.py:100
 msgid "Plugin archive is not in the correct format."
-msgstr "Insticksarkivet är inte i rätt format."
+msgstr "Insticksmodulens arkiv har fel format."
 
 #: ../xl/plugins.py:108
 #, python-format
 msgid "A plugin with the name \"%s\" is already installed."
-msgstr "En insticksmodul med namnet \"%s\" är redan installerat."
+msgstr "En insticksmodul med namnet ”%s” är redan installerad."
 
 #: ../xl/plugins.py:114
 msgid "Plugin archive contains an unsafe path."
-msgstr "Insticksarkivet innehåller en osäker sökväg."
+msgstr "Insticksmodulens arkiv innehåller en osäker sökväg."
 
 #: ../xl/settings.py:97
 msgid "Settings version is newer than current."
-msgstr "Inställningsversion är nyare än aktuell."
+msgstr "Inställningarna är sparade i ett nyare format."
 
 #: ../xl/transcoder.py:58
 msgid ""
 "Vorbis is an open source, lossy audio codec with high quality output at a "
 "lower file size than MP3."
 msgstr ""
-"Vorbis är en ljudkodek för förluster och öppen källkod men högkvalitativ "
-"utmatning vid lägre filstorlek än MP3."
+"Vorbis är en ljudkodek med öppen källkod. Den använder förstörande "
+"komprimering och ger hög ljudkvalitet med mindre filer än MP3."
 
 #: ../xl/transcoder.py:68
 msgid ""
@@ -743,24 +744,26 @@ msgid ""
 "Apple's proprietary lossy audio format that achieves better sound quality "
 "than MP3 at lower bitrates."
 msgstr ""
-"Apples proprietära ljudformat med förluster som ger bättre ljudkvalitet än "
-"MP3 vid lägre bitfrekvenser."
+"Apples proprietära ljudformat med förstörande komprimering. Det ger bättre "
+"ljudkvalitet än MP3 vid lägre bithastigheter."
 
 #: ../xl/transcoder.py:91
 msgid ""
 "A proprietary and older, but also popular, lossy audio format. VBR gives "
 "higher quality than CBR, but may be incompatible with some players."
 msgstr ""
-"Ett proprietärt och äldre, men också populärt, ljudformat med förluster. VBR "
-"ger högre kvalitet än CBR men kan vara inkompatibelt med vissa spelare."
+"Ett äldre men populärt proprietärt ljudformat med förstörande komprimering. "
+"Variabel bithastighet (VBR) ger högre ljudkvalitet än konstant bithastighet "
+"(CBR), men vissa spelare saknar stöd för VBR."
 
 #: ../xl/transcoder.py:102
 msgid ""
 "A proprietary and older, but also popular, lossy audio format. CBR gives "
 "less quality than VBR, but is compatible with any player."
 msgstr ""
-"Ett proprietärt och äldre, men också populärt, ljudformat med förluster. CBR "
-"ger mindre kvalitet än VBR men är kompatibelt med alla spelare."
+"Ett äldre men populärt proprietärt ljudformat med förstörande komprimering. "
+"Konstant bithastighet (CBR) ger lägre ljudkvalitet än variabel bithastighet "
+"(VBR), men fungerar med alla spelare."
 
 #: ../xl/transcoder.py:113
 msgid "A very fast Free lossless audio format with good compression."
@@ -769,7 +772,7 @@ msgstr ""
 
 #: ../xl/trax/track.py:71
 msgid "Various Artists"
-msgstr "Diverse artister"
+msgstr "Blandade artister"
 
 #. TRANSLATORS: String multiple tag values will be joined by
 #: ../xl/trax/track.py:74
@@ -780,19 +783,19 @@ msgstr " / "
 #: ../xl/trax/track.py:758 ../xl/trax/track.py:824
 #, python-format
 msgid "%dk"
-msgstr "%dk"
+msgstr "%d kbit/s"
 
 #: ../xl/trax/trackdb.py:181
 msgid "You did not specify a location to load the db from"
-msgstr "Du angav inte en plats att läsa in databasen från"
+msgstr "Du angav ingen plats att läsa in databasen från."
 
 #: ../xl/trax/trackdb.py:249
 msgid "You did not specify a location to save the db"
-msgstr "Du specifierade ingen plats att spara databasen på"
+msgstr "Du angav ingen plats att spara databasen på."
 
 #: ../xl/xldbus.py:131 ../xl/xldbus.py:523 ../xlgui/panel/lyrics.py:148
 msgid "Not playing."
-msgstr "Spelar inte."
+msgstr "Inget spelas upp."
 
 #: ../xl/xldbus.py:526
 #, python-format
@@ -801,32 +804,32 @@ msgid ""
 "length: %(length)s, position: %(progress)s%% [%(position)s]"
 msgstr ""
 "status: %(status)s, titel: %(title)s, artist: %(artist)s, album: %(album)s, "
-"speltid: %(length)s, position: %(progress)s%% [%(position)s]"
+"speltid: %(length)s, position: %(progress)s %% [%(position)s]"
 
 #: ../xlgui/__init__.py:316
 msgid "Scanning collection..."
-msgstr "Söker av samling..."
+msgstr "Söker igenom samlingen …"
 
 #: ../xlgui/__init__.py:398
 #, python-format
 msgid "Scanning %s..."
-msgstr "Söker igenom %s..."
+msgstr "Söker igenom %s …"
 
 #: ../xlgui/collection.py:116
 msgid "Add a Directory"
-msgstr "Lägg till en katalog"
+msgstr "Lägg till en mapp"
 
 #: ../xlgui/collection.py:150
 msgid "Directory not added."
-msgstr "Katalog läggs inte till."
+msgstr "Mappen lades inte till."
 
 #: ../xlgui/collection.py:152
 msgid ""
 "The directory is already in your collection or is a subdirectory of another "
 "directory in your collection."
 msgstr ""
-"Katalogen finns redan i din samling eller är den en underkatalog till en "
-"annan katalog i din samling."
+"Mappen finns redan i samlingen, antingen som egen mapp eller som undermapp "
+"till en annan mapp i samlingen."
 
 #: ../xlgui/cover.py:97
 #, python-brace-format
@@ -861,7 +864,7 @@ msgstr "Omslag för %s"
 #: ../xlgui/cover.py:878
 #, python-brace-format
 msgid "{width}x{height} pixels ({zoom}%)"
-msgstr "{width}x{height} pixlar ({zoom}%)"
+msgstr "{width} × {height} pixlar ({zoom} %)"
 
 #: ../xlgui/cover.py:929
 msgid "Save File"
@@ -870,25 +873,25 @@ msgstr "Spara fil"
 #: ../xlgui/cover.py:1027
 #, python-format
 msgid "Cover options for %(artist)s - %(album)s"
-msgstr "Omslagsalternativ för %(artist)s - %(album)s"
+msgstr "Omslagsalternativ för %(artist)s – %(album)s"
 
 #: ../xlgui/cover.py:1131
 msgid "No covers found."
-msgstr "Inga omslagsbilder hittades."
+msgstr "Inga omslag hittades."
 
 #: ../xlgui/cover.py:1133
 msgid ""
 "None of the enabled sources has a cover for this track, try enabling more "
 "sources."
 msgstr ""
-"Ingen av de aktiverade källorna har ett omslag för den här låten, försök att "
-"aktivera fler källor."
+"Ingen av de aktiverade källorna har något omslag för det här spåret. Prova "
+"att aktivera fler källor."
 
 #. TRANSLATORS: do not translate 'width' and 'height'
 #: ../xlgui/cover.py:1176 ../xlgui/properties.py:1106
 #, python-brace-format
 msgid "{width}x{height} pixels"
-msgstr "{width}x{height} pixlar"
+msgstr "{width} × {height} pixlar"
 
 #: ../xlgui/main.py:94
 msgid "$title (by $artist)"
@@ -896,23 +899,23 @@ msgstr "$title (av $artist)"
 
 #: ../xlgui/main.py:148
 msgid "Save currently selected playlist"
-msgstr "Spara den nu valda spellistan"
+msgstr "Spara den markerade spellistan"
 
 #: ../xlgui/main.py:153
 msgid "Save currently selected playlist under a custom name"
-msgstr "Spara den nu valda spellistan under ett anpassat namn"
+msgstr "Spara den markerade spellistan under ett annat namn"
 
 #: ../xlgui/main.py:158
 msgid "Focus filter in currently focused panel"
-msgstr "Fokusera filter i nuvarande panel"
+msgstr "Flytta fokus till filtret i den aktiva panelen"
 
 #: ../xlgui/main.py:163
 msgid "Focus playlist search"
-msgstr "Fokusera spellistesökning"
+msgstr "Flytta fokus till spellistans sökfält"
 
 #: ../xlgui/main.py:168
 msgid "Clear queue"
-msgstr "Rensa kö"
+msgstr "Töm uppspelningskön"
 
 #: ../xlgui/main.py:173 ../plugins/minimode/controls.py:270
 msgid "Start, pause or resume the playback"
@@ -920,19 +923,19 @@ msgstr "Starta, pausa eller återuppta uppspelningen"
 
 #: ../xlgui/main.py:178
 msgid "Seek to the right"
-msgstr "Sök åt höger"
+msgstr "Spola framåt"
 
 #: ../xlgui/main.py:183
 msgid "Seek to the left"
-msgstr "Sök åt vänster"
+msgstr "Spola bakåt"
 
 #: ../xlgui/main.py:188 ../xlgui/main.py:193
 msgid "Increase the volume"
-msgstr "Öka volym"
+msgstr "Höj volymen"
 
 #: ../xlgui/main.py:198
 msgid "Decrease the volume"
-msgstr "Sänk volym"
+msgstr "Sänk volymen"
 
 #: ../xlgui/main.py:201
 msgid "Switch to previous tab"
@@ -940,94 +943,94 @@ msgstr "Gå till föregående flik"
 
 #: ../xlgui/main.py:202
 msgid "Switch to next tab"
-msgstr "Byt till nästa flik"
+msgstr "Gå till nästa flik"
 
 #: ../xlgui/main.py:205
 msgid "Focus the playlist container"
-msgstr "Fokusera spellistecontainern"
+msgstr "Flytta fokus till spellistan"
 
 #: ../xlgui/main.py:212
 msgid "Focus the files panel"
-msgstr "Fokusera filpanelen"
+msgstr "Flytta fokus till filpanelen"
 
 #: ../xlgui/main.py:219
 msgid "Focus the radio panel"
-msgstr "Fokusera radiopanelen"
+msgstr "Flytta fokus till radiopanelen"
 
 #: ../xlgui/main.py:224
 msgid "Focus the playlists panel"
-msgstr "Fokusera spellistepanelen"
+msgstr "Flytta fokus till spellistepanelen"
 
 #: ../xlgui/main.py:227
 msgid "Focus the first tab"
-msgstr "Fokusera den första fliken"
+msgstr "Flytta fokus till den första fliken"
 
 #: ../xlgui/main.py:228
 msgid "Focus the second tab"
-msgstr "Fokusera den andra fliken"
+msgstr "Flytta fokus till den andra fliken"
 
 #: ../xlgui/main.py:229
 msgid "Focus the third tab"
-msgstr "Fokusera den tredje fliken"
+msgstr "Flytta fokus till den tredje fliken"
 
 #: ../xlgui/main.py:230
 msgid "Focus the fourth tab"
-msgstr "Fokusera den fjärde fliken"
+msgstr "Flytta fokus till den fjärde fliken"
 
 #: ../xlgui/main.py:231
 msgid "Focus the fifth tab"
-msgstr "Fokusera den femte fliken"
+msgstr "Flytta fokus till den femte fliken"
 
 #: ../xlgui/main.py:232
 msgid "Focus the sixth tab"
-msgstr "Fokusera den sjätte fliken"
+msgstr "Flytta fokus till den sjätte fliken"
 
 #: ../xlgui/main.py:233
 msgid "Focus the seventh tab"
-msgstr "Fokusera den sjunde fliken"
+msgstr "Flytta fokus till den sjunde fliken"
 
 #: ../xlgui/main.py:234
 msgid "Focus the eighth tab"
-msgstr "Fokusera den åttonde fliken"
+msgstr "Flytta fokus till den åttonde fliken"
 
 #: ../xlgui/main.py:235
 msgid "Focus the ninth tab"
-msgstr "Fokusera den nionde fliken"
+msgstr "Flytta fokus till den nionde fliken"
 
 #: ../xlgui/main.py:236
 msgid "Focus the tenth tab"
-msgstr "Fokusera den tionde fliken"
+msgstr "Flytta fokus till den tionde fliken"
 
 #: ../xlgui/main.py:596
 msgid "Toggle: Stop after Selected Track"
-msgstr "Stoppa efter valt spår"
+msgstr "Slå på eller av stopp efter det markerade spåret"
 
 #: ../xlgui/main.py:705 ../plugins/previewdevice/__init__.py:348
 msgid "Playback error encountered!"
-msgstr "Uppspelningsfel har uppstått!"
+msgstr "Ett fel uppstod vid uppspelningen!"
 
 #: ../xlgui/main.py:712
 #, python-format
 msgid "Buffering: %d%%..."
-msgstr "Buffrar: %d%%..."
+msgstr "Buffrar: %d %% …"
 
 #: ../xlgui/main.py:753 ../plugins/previewdevice/__init__.py:357
 msgid "Continue Playback"
-msgstr "Fortsätt uppspelning"
+msgstr "Fortsätt uppspelningen"
 
 #: ../xlgui/main.py:756 ../xlgui/main.py:922
 #: ../plugins/previewdevice/__init__.py:360
 msgid "Pause Playback"
-msgstr "Gör paus i uppspelning"
+msgstr "Pausa uppspelningen"
 
 #: ../xlgui/main.py:885 ../xlgui/menu.py:145
 msgid "Playlist export failed!"
-msgstr "Exportering av spellista misslyckades!"
+msgstr "Det gick inte att exportera spellistan!"
 
 #: ../xlgui/main.py:931 ../data/ui/main.ui:174
 #: ../plugins/previewdevice/__init__.py:342
 msgid "Start Playback"
-msgstr "Starta uppspelning"
+msgstr "Starta uppspelningen"
 
 #: ../xlgui/menu.py:62 ../xlgui/panel/menus.py:209
 #: ../xlgui/widgets/playlist.py:213
@@ -1040,19 +1043,19 @@ msgstr "_Öppna"
 
 #: ../xlgui/menu.py:92
 msgid "Open _URL"
-msgstr "Öppna _url"
+msgstr "Öppna _URL"
 
 #: ../xlgui/menu.py:114
 msgid "Open _Directories"
-msgstr "Öppna _Kataloger"
+msgstr "Öppna _mappar"
 
 #: ../xlgui/menu.py:126 ../xlgui/panel/menus.py:225
 msgid "_Import Playlist"
-msgstr "_Importera Spellista"
+msgstr "_Importera spellista"
 
 #: ../xlgui/menu.py:156
 msgid "E_xport Current Playlist"
-msgstr "E_xportera nuvarande spellista"
+msgstr "E_xportera aktuell spellista"
 
 #: ../xlgui/menu.py:166 ../xlgui/widgets/playlist.py:278
 msgid "Close _Tab"
@@ -1076,7 +1079,7 @@ msgstr "_Kö"
 
 #: ../xlgui/menu.py:237
 msgid "C_overs"
-msgstr "O_mslagsbilder"
+msgstr "O_mslag"
 
 #: ../xlgui/menu.py:253
 msgid "_Preferences"
@@ -1084,11 +1087,11 @@ msgstr "_Inställningar"
 
 #: ../xlgui/menu.py:278
 msgid "_Show Playing Track"
-msgstr "_Visa spelande spår"
+msgstr "_Visa spåret som spelas upp"
 
 #: ../xlgui/menu.py:302
 msgid "_Playlist Utilities Bar"
-msgstr "Verktygsrad för _spellista"
+msgstr "Verktygsrad för _spellistan"
 
 #: ../xlgui/menu.py:312
 msgid "C_olumns"
@@ -1096,7 +1099,7 @@ msgstr "K_olumner"
 
 #: ../xlgui/menu.py:323
 msgid "_Clear playlist"
-msgstr "_Rensa spellista"
+msgstr "_Töm spellistan"
 
 #: ../xlgui/menu.py:352
 msgid "_Device Manager"
@@ -1112,19 +1115,19 @@ msgstr "Sök igenom samlingen igen (_långsamt)"
 
 #: ../xlgui/menu.py:405
 msgid "User's Guide (website)"
-msgstr "Användarguide (Webbsida)"
+msgstr "Användarhandbok (webbplats)"
 
 #: ../xlgui/menu.py:408 ../data/ui/shortcuts_dialog.ui:21
 msgid "Shortcuts"
-msgstr "Genvägar"
+msgstr "Kortkommandon"
 
 #: ../xlgui/menu.py:415
 msgid "Report an issue (GitHub)"
-msgstr "Rapportera ett fel (Github)"
+msgstr "Rapportera ett fel (GitHub)"
 
 #: ../xlgui/menu.py:421
 msgid "Open error logs"
-msgstr "Öppna fellogg"
+msgstr "Öppna felloggarna"
 
 #: ../xlgui/menu.py:425
 msgid "_About"
@@ -1132,39 +1135,39 @@ msgstr "_Om"
 
 #: ../xlgui/panel/collection.py:127
 msgid "Album Artist"
-msgstr "Album Artist"
+msgstr "Albumartist"
 
 #: ../xlgui/panel/collection.py:133
 msgid "Genre - Artist"
-msgstr "Genre - Artist"
+msgstr "Genre – artist"
 
 #: ../xlgui/panel/collection.py:136
 msgid "Genre - Album Artist"
-msgstr "Genre - Album Artist"
+msgstr "Genre – albumartist"
 
 #: ../xlgui/panel/collection.py:139
 msgid "Genre - Album"
-msgstr "Genre - Album"
+msgstr "Genre – album"
 
 #: ../xlgui/panel/collection.py:142
 msgid "Date - Artist"
-msgstr "Datum - Artist"
+msgstr "Datum – artist"
 
 #: ../xlgui/panel/collection.py:145
 msgid "Date - Album Artist"
-msgstr "Datum - Album Artist"
+msgstr "Datum – albumartist"
 
 #: ../xlgui/panel/collection.py:148
 msgid "Date - Album"
-msgstr "Datum - Album"
+msgstr "Datum – album"
 
 #: ../xlgui/panel/collection.py:151
 msgid "Artist - (Date - Album)"
-msgstr "Artist - (Datum - Album)"
+msgstr "Artist – (datum – album)"
 
 #: ../xlgui/panel/collection.py:155
 msgid "Album Artist - (Date - Album)"
-msgstr "Album Artist - (Datum - Album)"
+msgstr "Albumartist – (datum – album)"
 
 #: ../xlgui/panel/collection.py:183 ../xlgui/preferences/collection.py:23
 msgid "Collection"
@@ -1202,7 +1205,7 @@ msgstr "%s kB"
 #. TRANSLATORS: Title of the track number column
 #: ../xlgui/panel/flatplaylist.py:93 ../xlgui/widgets/playlist_columns.py:270
 msgid "#"
-msgstr "nr."
+msgstr "Nr"
 
 #: ../xlgui/panel/lyrics.py:184
 msgid "No lyrics found."
@@ -1214,7 +1217,7 @@ msgstr "Källa: "
 
 #: ../xlgui/panel/lyrics.py:225
 msgid "Any source"
-msgstr "Alla källor"
+msgstr "Valfri källa"
 
 #: ../xlgui/panel/menus.py:217
 msgid "New _Smart Playlist"
@@ -1227,20 +1230,20 @@ msgstr "_Ny station"
 #: ../xlgui/panel/playlists.py:134
 #, python-format
 msgid "Delete the playlist \"%s\"?"
-msgstr "Ta bort spellista \"%s\"?"
+msgstr "Ta bort spellistan ”%s”?"
 
 #: ../xlgui/panel/playlists.py:151
 msgid "Enter the new name you want for your playlist"
-msgstr "Ange nya namnet för din spellista"
+msgstr "Ange ett nytt namn på spellistan"
 
 #: ../xlgui/panel/playlists.py:152
 msgid "Rename Playlist"
-msgstr "Byt namn på spellista"
+msgstr "Byt namn på spellistan"
 
 #: ../xlgui/panel/playlists.py:168 ../xlgui/widgets/dialogs.py:1781
 #: ../xlgui/widgets/smart_playlist_editor.py:393
 msgid "The playlist name you entered is already in use."
-msgstr "Namnet på spellistan som du angav används redan."
+msgstr "Det finns redan en spellista med det namnet."
 
 #: ../xlgui/panel/playlists.py:214
 #, python-format
@@ -1319,7 +1322,7 @@ msgstr "Ny spellista"
 
 #: ../xlgui/panels.py:97
 msgid "P_anels"
-msgstr "Paneler"
+msgstr "P_aneler"
 
 #: ../xlgui/playlist_container.py:71
 msgid "Drop here to create a new playlist"
@@ -1327,11 +1330,11 @@ msgstr "Släpp här för att skapa en ny spellista"
 
 #: ../xlgui/playlist_container.py:131
 msgid "_Clear Tab History"
-msgstr "Rensa flikhistorik"
+msgstr "_Rensa flikhistoriken"
 
 #: ../xlgui/playlist_container.py:143
 msgid "Recently Closed _Tabs"
-msgstr "Nyligen stängda flikar"
+msgstr "Nyligen stängda _flikar"
 
 #: ../xlgui/playlist_container.py:163
 msgid "Restore closed tab"
@@ -1345,18 +1348,16 @@ msgstr "Spellista %d"
 #: ../xlgui/playlist_container.py:386
 #, python-brace-format
 msgid "{playlist_name} ({track_count} tracks, closed {minutes} min ago)"
-msgstr ""
-"{playlist_name} ({track_count} spår, stängde för {minutes} minuter sedan)"
+msgstr "{playlist_name} ({track_count} spår, stängdes för {minutes} min sedan)"
 
 #: ../xlgui/playlist_container.py:394
 #, python-brace-format
 msgid "{playlist_name} ({track_count} tracks, closed {seconds} sec ago)"
-msgstr ""
-"{playlist_name} ({track_count} spår, stängde för {seconds} sekunder sedan)"
+msgstr "{playlist_name} ({track_count} spår, stängdes för {seconds} s sedan)"
 
 #: ../xlgui/playlist_container.py:546
 msgid "_Move to Other View"
-msgstr "Flytta till en annan vy"
+msgstr "_Flytta till den andra vyn"
 
 #: ../xlgui/preferences/__init__.py:113 ../xlgui/preferences/plugin.py:40
 msgid "Plugins"
@@ -1368,7 +1369,7 @@ msgstr "Utseende"
 
 #: ../xlgui/preferences/appearance.py:118
 msgid "Tray icons are not supported on your platform"
-msgstr "Meddelandefältsikoner stödjs inte på din plattform"
+msgstr "Ikoner i systembrickan stöds inte på din plattform"
 
 #. TRANSLATORS: Grammatical articles that are ignored while sorting the
 #. collection panel. For example, in French locales this could be
@@ -1385,11 +1386,11 @@ msgstr "Återställ till _standardvärden"
 
 #: ../xlgui/preferences/collection.py:130
 msgid "Migrating ratings to audio file metadata"
-msgstr "Migrera betyg till metadata för ljudfiler"
+msgstr "Överför betyg till ljudfilernas metadata"
 
 #: ../xlgui/preferences/collection.py:195
 msgid "Migrating metadata"
-msgstr "Migrera metadata"
+msgstr "Överför metadata"
 
 #: ../xlgui/preferences/cover.py:31 ../plugins/amazoncovers/PLUGININFO:5
 #: ../plugins/lastfmcovers/PLUGININFO:5
@@ -1412,30 +1413,30 @@ msgstr "Okategoriserade"
 
 #: ../xlgui/preferences/plugin.py:200
 msgid "Could not load plugin info!"
-msgstr "Det gick inte att läsa in insticksinformation!"
+msgstr "Det gick inte att läsa in information om insticksmodulerna."
 
 #: ../xlgui/preferences/plugin.py:201
 #, python-format
 msgid "Failed plugin: %s"
 msgid_plural "Failed plugins: %s"
-msgstr[0] "Misslyckad insticksmodul: %s"
-msgstr[1] "Misslyckade insticksmoduler: %s"
+msgstr[0] "Berörd insticksmodul: %s"
+msgstr[1] "Berörda insticksmoduler: %s"
 
 #: ../xlgui/preferences/plugin.py:239
 msgid "Do you really want to remove this plugin?"
-msgstr "Vill du verkligen ta bort denna plugin?"
+msgstr "Vill du verkligen ta bort den här insticksmodulen?"
 
 #: ../xlgui/preferences/plugin.py:249
 msgid "Could not remove plugin!"
-msgstr "Kunde inte ta bort plugin!"
+msgstr "Det gick inte att ta bort insticksmodulen."
 
 #: ../xlgui/preferences/plugin.py:265 ../xlgui/preferences/plugin.py:388
 msgid "Could not disable plugin!"
-msgstr "Det gick inte att inaktivera insticksmodul!"
+msgstr "Det gick inte att inaktivera insticksmodulen."
 
 #: ../xlgui/preferences/plugin.py:275 ../xlgui/preferences/plugin.py:382
 msgid "Could not enable plugin!"
-msgstr "Det gick inte att aktivera insticksmodul!"
+msgstr "Det gick inte att aktivera insticksmodulen."
 
 #: ../xlgui/preferences/plugin.py:284
 msgid "Choose a Plugin"
@@ -1443,7 +1444,7 @@ msgstr "Välj en insticksmodul"
 
 #: ../xlgui/preferences/plugin.py:295
 msgid "Plugin Archives"
-msgstr "Insticksarkiv"
+msgstr "Arkiv med insticksmoduler"
 
 #: ../xlgui/preferences/plugin.py:302 ../xlgui/widgets/dialogs.py:737
 #: ../xlgui/widgets/dialogs.py:913
@@ -1452,15 +1453,15 @@ msgstr "Alla filer"
 
 #: ../xlgui/preferences/plugin.py:321
 msgid "Plugin already exists!"
-msgstr "Pluginen finns redan!"
+msgstr "Insticksmodulen finns redan!"
 
 #: ../xlgui/preferences/plugin.py:322
 msgid "Do you want to override it?"
-msgstr "Vill du åsidosätta det?"
+msgstr "Vill du skriva över den?"
 
 #: ../xlgui/preferences/plugin.py:330
 msgid "Plugin file installation failed!"
-msgstr "Installation av insticksfil misslyckades!"
+msgstr "Det gick inte att installera insticksmodulen."
 
 #: ../xlgui/preferences/widgets.py:74
 msgid "Restart Exaile?"
@@ -1468,7 +1469,7 @@ msgstr "Starta om Exaile?"
 
 #: ../xlgui/preferences/widgets.py:77
 msgid "A restart is required for this change to take effect."
-msgstr "En omstart krävs för den här ändringen ska få effekt."
+msgstr "Starta om Exaile för att ändringen ska träda i kraft."
 
 #: ../xlgui/preferences/widgets.py:80
 msgid "Restart"
@@ -1480,11 +1481,11 @@ msgstr "Åtgärd"
 
 #: ../xlgui/preferences/widgets.py:751 ../data/ui/shortcuts_dialog.ui:79
 msgid "Shortcut"
-msgstr "Genväg"
+msgstr "Kortkommando"
 
 #: ../xlgui/properties.py:258
 msgid "Writing of tags failed"
-msgstr "Skrivandet av taggar misslyckades"
+msgstr "Det gick inte att skriva taggarna"
 
 #: ../xlgui/properties.py:260
 #, python-brace-format
@@ -1506,7 +1507,7 @@ msgstr "Är du säker på att du vill tillämpa ändringarna på alla spår?"
 
 #: ../xlgui/properties.py:443
 msgid "Apply changes before closing?"
-msgstr "Applicera ändringar innan du stänger?"
+msgstr "Vill du tillämpa ändringarna innan du stänger?"
 
 #: ../xlgui/properties.py:444
 msgid "Your changes will be lost if you do not apply them now."
@@ -1521,7 +1522,7 @@ msgstr "%s:"
 #. TRANSLATORS: Remove tag value
 #: ../xlgui/properties.py:633 ../plugins/developer/developer_window.ui:131
 msgid "Clear"
-msgstr "Klart"
+msgstr "Rensa"
 
 #. TRANSLATORS: This is the 'of' between numbers in fields like
 #. tracknumber, discnumber, etc. in the tagger.
@@ -1531,11 +1532,11 @@ msgstr "av:"
 
 #: ../xlgui/properties.py:961
 msgid "JPEG image"
-msgstr "JPEG bild"
+msgstr "JPEG-bild"
 
 #: ../xlgui/properties.py:966
 msgid "PNG image"
-msgstr "PNG bild"
+msgstr "PNG-bild"
 
 #: ../xlgui/properties.py:968
 msgid "Image"
@@ -1549,7 +1550,7 @@ msgstr "Länkad bild"
 #: ../xlgui/properties.py:1109
 #, python-brace-format
 msgid "{format} ({width}x{height} pixels)"
-msgstr "{format} ({width}x{height} pixlar)"
+msgstr "{format} ({width} × {height} pixlar)"
 
 #: ../xlgui/properties.py:1123
 msgid "Select image to set as cover"
@@ -1557,20 +1558,20 @@ msgstr "Välj omslagsbild"
 
 #: ../xlgui/properties.py:1136
 msgid "Supported image formats"
-msgstr "Stödda bildformat"
+msgstr "Bildformat som stöds"
 
 #: ../xlgui/properties.py:1219
 msgid "Open Directory"
-msgstr "Öppna katalog"
+msgstr "Öppna mapp"
 
 #: ../xlgui/properties.py:1269
 msgid "Apply current value to all tracks"
-msgstr "Verkställ aktuellt värde till alla spår"
+msgstr "Använd det aktuella värdet för alla spår"
 
 #: ../xlgui/properties.py:1288 ../xlgui/widgets/dialogs.py:1564
 #, python-format
 msgid "Saved %(count)s of %(total)s."
-msgstr "Sparat %(count)s av %(total)s."
+msgstr "Sparade %(count)s av %(total)s."
 
 #: ../xlgui/tray.py:203 ../data/exaile.desktop.in:6
 msgid "Exaile Music Player"
@@ -1578,7 +1579,7 @@ msgstr "Musikspelaren Exaile"
 
 #: ../xlgui/widgets/dialogs.py:371
 msgid "Enter the URL to open"
-msgstr "Ange URL:en att öppna"
+msgstr "Ange adressen som ska öppnas"
 
 #: ../xlgui/widgets/dialogs.py:371
 msgid "Open URL"
@@ -1586,11 +1587,11 @@ msgstr "Öppna URL"
 
 #: ../xlgui/widgets/dialogs.py:658
 msgid "Select File Type (by Extension)"
-msgstr "Välj filtyp (av filändelse)"
+msgstr "Välj filtyp (efter filändelse)"
 
 #: ../xlgui/widgets/dialogs.py:716
 msgid "Choose Media to Open"
-msgstr "Välj media att öppna"
+msgstr "Välj mediefiler att öppna"
 
 #: ../xlgui/widgets/dialogs.py:731
 msgid "Supported Files"
@@ -1606,7 +1607,7 @@ msgstr "Spellistefiler"
 
 #: ../xlgui/widgets/dialogs.py:819
 msgid "Choose Directory to Open"
-msgstr "Välj katalog att öppna"
+msgstr "Välj mapp att öppna"
 
 #: ../xlgui/widgets/dialogs.py:896
 msgid "Import Playlist"
@@ -1614,7 +1615,7 @@ msgstr "Importera spellista"
 
 #: ../xlgui/widgets/dialogs.py:1011
 msgid "Export Current Playlist"
-msgstr "Exportera nuvarande spellista"
+msgstr "Exportera aktuell spellista"
 
 #: ../xlgui/widgets/dialogs.py:1029
 msgid "Use relative paths to tracks"
@@ -1623,7 +1624,7 @@ msgstr "Använd relativa sökvägar till spår"
 #: ../xlgui/widgets/dialogs.py:1090
 #, python-format
 msgid "Playlist saved as <b>%s</b>."
-msgstr "Spelista sparad som <b>%s</b>."
+msgstr "Spellistan har sparats som <b>%s</b>."
 
 #: ../xlgui/widgets/dialogs.py:1105
 #, python-format
@@ -1633,7 +1634,7 @@ msgstr "Stäng %s"
 #: ../xlgui/widgets/dialogs.py:1106
 #, python-format
 msgid "<b>Save changes to %s before closing?</b>"
-msgstr "<b>Spara ändringar till %s innan stängning?</b>"
+msgstr "<b>Vill du spara ändringarna i %s innan du stänger?</b>"
 
 #: ../xlgui/widgets/dialogs.py:1108
 msgid "Your changes will be lost if you don't save them"
@@ -1654,12 +1655,12 @@ msgstr "Nej till alla"
 #: ../xlgui/widgets/dialogs.py:1681 ../xlgui/widgets/dialogs.py:1698
 #, python-format
 msgid "Error occurred while copying %s: %s"
-msgstr "Fel inträffade vid kopiering av %s: %s"
+msgstr "Ett fel uppstod när %s kopierades: %s"
 
 #: ../xlgui/widgets/dialogs.py:1708
 #, python-format
 msgid "File exists, overwrite %s ?"
-msgstr "Filen existerar, skriva över %s ?"
+msgstr "Filen finns redan. Vill du skriva över %s?"
 
 #: ../xlgui/widgets/dialogs.py:1764
 msgid "Playlist name:"
@@ -1672,7 +1673,7 @@ msgstr "Lägg till ny spellista..."
 #: ../xlgui/widgets/dialogs.py:1778
 #: ../xlgui/widgets/smart_playlist_editor.py:385
 msgid "You did not enter a name for your playlist"
-msgstr "Du angav inte ett namn för din spellista"
+msgstr "Du angav inget namn på spellistan"
 
 #: ../xlgui/widgets/dialogs.py:1787
 msgid "Save As"
@@ -1685,7 +1686,7 @@ msgstr "Exporterar %s"
 
 #: ../xlgui/widgets/dialogs.py:1861
 msgid "Choose directory to export files to"
-msgstr "Välj katalog för att exportera filer till"
+msgstr "Välj en mapp att exportera filerna till"
 
 #: ../xlgui/widgets/info.py:62
 msgid ""
@@ -1710,27 +1711,27 @@ msgstr "%d i samlingen"
 #, python-format
 msgid "%d showing"
 msgid_plural "%d showing"
-msgstr[0] "%d visar"
-msgstr[1] "%d visar"
+msgstr[0] "%d visas"
+msgstr[1] "%d visas"
 
 #: ../xlgui/widgets/info.py:449 ../xlgui/widgets/info.py:459
 #, python-format
 msgid "%d selected"
 msgid_plural "%d selected"
-msgstr[0] "%d markerad"
-msgstr[1] "%d markerade"
+msgstr[0] "%d spår markerat"
+msgstr[1] "%d spår markerade"
 
 #: ../xlgui/widgets/menuitems.py:117
 msgid "En_queue"
-msgstr "Kö_lägg"
+msgstr "Lägg i _kön"
 
 #: ../xlgui/widgets/menuitems.py:153
 msgid "_Replace Current"
-msgstr "_Ersätt nuvarande"
+msgstr "_Ersätt aktuell spellista"
 
 #: ../xlgui/widgets/menuitems.py:164
 msgid "_Append to Current"
-msgstr "_Lägg till i aktuell"
+msgstr "_Lägg till sist i aktuell spellista"
 
 #: ../xlgui/widgets/menuitems.py:182 ../xlgui/widgets/playlist.py:418
 msgid "_Track Properties"
@@ -1738,7 +1739,7 @@ msgstr "_Spåregenskaper"
 
 #: ../xlgui/widgets/menuitems.py:201
 msgid "_Open Directory"
-msgstr "_Öppna katalog"
+msgstr "_Öppna mapp"
 
 #: ../xlgui/widgets/menuitems.py:238
 msgid ""
@@ -1766,7 +1767,7 @@ msgstr "Ex_portera spellista"
 
 #: ../xlgui/widgets/menuitems.py:323
 msgid "Export _Files"
-msgstr "Exportera _Filer"
+msgstr "Exportera _filer"
 
 #: ../xlgui/widgets/menuitems.py:333
 msgid "_Delete Playlist"
@@ -1779,7 +1780,7 @@ msgstr "Stäng flik"
 #: ../xlgui/widgets/playback.py:828
 #, python-format
 msgid "Seeking: %s"
-msgstr "Söker: %s"
+msgstr "Spolar: %s"
 
 #: ../xlgui/widgets/playback.py:1178
 msgid "Move"
@@ -1795,7 +1796,7 @@ msgstr "_Hoppa till"
 
 #: ../xlgui/widgets/playback.py:1390
 msgid "_Remove Marker"
-msgstr "_Ta bort tagg"
+msgstr "_Ta bort markör"
 
 #: ../xlgui/widgets/playback.py:1433
 msgid "Muted"
@@ -1813,7 +1814,7 @@ msgstr "Full volym"
 
 #: ../xlgui/widgets/playback.py:1563
 msgid "_Pause"
-msgstr "_Paus"
+msgstr "_Pausa"
 
 #: ../xlgui/widgets/playback.py:1566
 msgid "P_lay"
@@ -1846,15 +1847,15 @@ msgstr "_Dynamisk"
 
 #: ../xlgui/widgets/playlist.py:146
 msgid "Remove _Current Track From Playlist"
-msgstr "Ta bort _nuvarande spår från spellista"
+msgstr "Ta bort _aktuellt spår från spellistan"
 
 #: ../xlgui/widgets/playlist.py:179
 msgid "R_andomize Playlist"
-msgstr "B_landa spellistan"
+msgstr "Slumpa o_rdningen i spellistan"
 
 #: ../xlgui/widgets/playlist.py:182
 msgid "R_andomize Selection"
-msgstr "S_lumpad selektion"
+msgstr "Slumpa o_rdningen på markerade spår"
 
 #: ../xlgui/widgets/playlist.py:224 ../data/ui/trackproperties_dialog.ui:298
 msgid "_Save"
@@ -1866,27 +1867,27 @@ msgstr "Spara _som"
 
 #: ../xlgui/widgets/playlist.py:257
 msgid "_Clear"
-msgstr "Rensa"
+msgstr "_Rensa"
 
 #: ../xlgui/widgets/playlist.py:325
 msgid "_Stop Playback After This Track"
-msgstr "_Stoppa uppspelning efter detta spår"
+msgstr "_Stoppa uppspelningen efter detta spår"
 
 #: ../xlgui/widgets/playlist.py:332
 msgid "_Continue Playback After This Track"
-msgstr "_Fortsätt uppspelning efter detta spår"
+msgstr "_Fortsätt uppspelningen efter detta spår"
 
 #: ../xlgui/widgets/playlist.py:386
 msgid "_Remove from Playlist"
-msgstr "_Ta bort från spellista"
+msgstr "_Ta bort från spellistan"
 
 #: ../xlgui/widgets/playlist.py:758
 msgid "Requires plugins providing dynamic playlists"
-msgstr "Erfodrar insticksmoduler som tillhandahåller dynamiska spellistor"
+msgstr "Kräver en insticksmodul för dynamiska spellistor"
 
 #: ../xlgui/widgets/playlist.py:762 ../data/ui/playlist.ui:99
 msgid "Dynamically add similar tracks to the playlist"
-msgstr "Lägg dynamiskt till liknande spår till spellistan"
+msgstr "Lägg automatiskt till liknande spår i spellistan"
 
 #: ../xlgui/widgets/playlist.py:804
 msgid "Loading"
@@ -1913,36 +1914,36 @@ msgstr "År"
 
 #: ../xlgui/widgets/playlist_columns.py:457
 msgid "Playcount"
-msgstr "Spelräknare"
+msgstr "Antal uppspelningar"
 
 #: ../xlgui/widgets/playlist_columns.py:506
 msgid "Schedule"
-msgstr "Schema"
+msgstr "Beräknad starttid"
 
 #: ../xlgui/widgets/playlist_columns.py:675
 msgid "Start Offset"
-msgstr "Starta offset"
+msgstr "Startposition"
 
 #: ../xlgui/widgets/playlist_columns.py:686
 msgid "Stop Offset"
-msgstr "Stoppa offset"
+msgstr "Slutposition"
 
 #: ../xlgui/widgets/playlist_columns.py:847
 msgid "_Resizable"
-msgstr "_Storleksändringsbar"
+msgstr "_Justerbar bredd"
 
 #: ../xlgui/widgets/playlist_columns.py:858
 msgid "_Autosize"
-msgstr "_Automatisk storlek"
+msgstr "_Automatisk bredd"
 
 #: ../xlgui/widgets/queue.py:79
 msgid "Queue"
-msgstr "Kö"
+msgstr "Uppspelningskö"
 
 #: ../xlgui/widgets/queue.py:81
 #, python-format
 msgid "Queue (%d)"
-msgstr "Kölägg (%d)"
+msgstr "Uppspelningskö (%d)"
 
 #: ../xlgui/widgets/rating.py:265
 msgid "Rating:"
@@ -1991,13 +1992,13 @@ msgstr "är inte"
 #. to compare to __null__)
 #: ../xlgui/widgets/smart_playlist_editor.py:211
 msgid "is set"
-msgstr "är inställd"
+msgstr "har ett värde"
 
 #. TRANSLATORS: True if the specified tag is not present (uses the NullField
 #. to compare to __null__)
 #: ../xlgui/widgets/smart_playlist_editor.py:214
 msgid "is not set"
-msgstr "är inte inställd"
+msgstr "saknar värde"
 
 #. TRANSLATORS: True if haystack contains needle
 #: ../xlgui/widgets/smart_playlist_editor.py:216
@@ -2012,22 +2013,22 @@ msgstr "innehåller inte"
 #. TRANSLATORS: True if haystack contains whole word
 #: ../xlgui/widgets/smart_playlist_editor.py:220
 msgid "contains word"
-msgstr "innehåller ord"
+msgstr "innehåller ordet"
 
 #. TRANSLATORS: True if haystack does not contain whole word
 #: ../xlgui/widgets/smart_playlist_editor.py:222
 msgid "does not contain word"
-msgstr "innehåller inte ord"
+msgstr "innehåller inte ordet"
 
 #. TRANSLATORS: True if haystack matches regular expression
 #: ../xlgui/widgets/smart_playlist_editor.py:224
 msgid "regex"
-msgstr "regex"
+msgstr "matchar det reguljära uttrycket"
 
 #. TRANSLATORS: True if haystack does not match regular expression
 #: ../xlgui/widgets/smart_playlist_editor.py:226
 msgid "not regex"
-msgstr ""
+msgstr "matchar inte det reguljära uttrycket"
 
 #. TRANSLATORS: Example: rating >= 5
 #: ../xlgui/widgets/smart_playlist_editor.py:228
@@ -2037,7 +2038,7 @@ msgstr "minst"
 #. TRANSLATORS: Example: rating <= 3
 #: ../xlgui/widgets/smart_playlist_editor.py:230
 msgid "at most"
-msgstr "som mest"
+msgstr "högst"
 
 #. TRANSLATORS: Example: year < 1999
 #: ../xlgui/widgets/smart_playlist_editor.py:232
@@ -2074,15 +2075,13 @@ msgstr "inte de senaste"
 
 #. TRANSLATORS: True if a track is contained in the specified playlist
 #: ../xlgui/widgets/smart_playlist_editor.py:244
-#, fuzzy
 msgid "Track is in"
-msgstr "Spåralternativ"
+msgstr "Spåret finns i"
 
 #. TRANSLATORS: True if a track is not contained in the specified playlist
 #: ../xlgui/widgets/smart_playlist_editor.py:246
-#, fuzzy
 msgid "Track not in"
-msgstr "Spåralternativ"
+msgstr "Spåret finns inte i"
 
 #: ../xlgui/widgets/smart_playlist_editor.py:299
 msgid "Add Smart Playlist"
@@ -2093,9 +2092,8 @@ msgid "Edit Smart Playlist"
 msgstr "Redigera smart spellista"
 
 #: ../xlgui/widgets/smart_playlist_editor.py:421
-#, fuzzy
 msgid "Sort by:"
-msgstr "Importsökväg: "
+msgstr "Sortera efter:"
 
 #: ../xlgui/widgets/smart_playlist_editor.py:436
 msgid "Ascending"
@@ -2111,27 +2109,35 @@ msgstr "Om Exaile"
 
 #: ../data/ui/about_dialog.ui:13
 msgid "© 2009–2020 Various Contributors"
-msgstr ""
+msgstr "© 2009–2020 Flera bidragsgivare"
 
 #. TRANSLATORS: Add your own name here. Separate translator names with newlines.
 #: ../data/ui/about_dialog.ui:26
 msgctxt "About dialog translator credits"
 msgid "translator-credits"
 msgstr ""
+"Daniel Nylander\n"
+"Gustaf Gustafsson\n"
+"Michal Čihař\n"
+"Kristoffer Grundström\n"
+"Henrik Johansson\n"
+"Anders Jonsson\n"
+"Linus Mannervik\n"
+"Luna Jernberg\n"
+"Daniel Wiik\n"
+"Jonatan Nyberg"
 
 #: ../data/ui/collection_manager.ui:39
 msgid "Collection Manager"
 msgstr "Samlingshanterare"
 
 #: ../data/ui/collection_manager.ui:54
-#, fuzzy
-#| msgid "Cancel"
 msgid "_Cancel"
-msgstr "Avbryt"
+msgstr "_Avbryt"
 
 #: ../data/ui/collection_manager.ui:71
 msgid "_Apply"
-msgstr ""
+msgstr "_Verkställ"
 
 #: ../data/ui/collection_manager.ui:131
 msgid "Monitored"
@@ -2139,21 +2145,19 @@ msgstr "Övervakad"
 
 #: ../data/ui/collection_manager.ui:144
 msgid "Scan At Startup"
-msgstr ""
+msgstr "Sök igenom vid start"
 
 #: ../data/ui/collection_manager.ui:174
 msgid "Add _Folder"
-msgstr ""
+msgstr "Lägg till _mapp"
 
 #: ../data/ui/collection_manager.ui:191
-#, fuzzy
-#| msgid "Remove Cover"
 msgid "_Remove Folder"
-msgstr "Ta bort omslag"
+msgstr "_Ta bort mapp"
 
 #: ../data/ui/collection_manager.ui:209
 msgid "Rescan _Collection"
-msgstr "Sök igenom _samlingen"
+msgstr "Sök igenom _samlingen igen"
 
 #: ../data/ui/coverchooser.ui:28
 msgid "Cover Finder"
@@ -2161,13 +2165,11 @@ msgstr "Hitta omslagsbild"
 
 #: ../data/ui/coverchooser.ui:125
 msgid "The origin of this cover"
-msgstr ""
+msgstr "Var omslagsbilden kommer ifrån"
 
 #: ../data/ui/coverchooser.ui:159
-#, fuzzy
-#| msgid "_About"
 msgid "_Abort"
-msgstr "_Om"
+msgstr "_Avbryt"
 
 #: ../data/ui/coverchooser.ui:177
 msgid "_Set as Cover"
@@ -2187,25 +2189,23 @@ msgstr "_Stäng"
 
 #: ../data/ui/covermanager.ui:150
 msgid "_Fetch Covers"
-msgstr ""
+msgstr "_Hämta omslagsbilder"
 
 #: ../data/ui/coverwindow.ui:40
 msgid "Zoom _In"
-msgstr "Zooma _In"
+msgstr "Zooma _in"
 
 #: ../data/ui/coverwindow.ui:54
 msgid "Zoom _Out"
-msgstr "Zooma _Ut"
+msgstr "Zooma _ut"
 
 #: ../data/ui/coverwindow.ui:68
-#, fuzzy
-#| msgid "Original date"
 msgid "_Original Size"
-msgstr "Ursprungligt datum"
+msgstr "_Ursprunglig storlek"
 
 #: ../data/ui/coverwindow.ui:82
 msgid "_Best Fit"
-msgstr ""
+msgstr "_Anpassa till fönstret"
 
 #: ../data/ui/device_manager.ui:37
 msgid "Device Manager"
@@ -2225,13 +2225,11 @@ msgstr "Drivrutin"
 
 #: ../data/ui/device_manager.ui:115
 msgid "_Connect"
-msgstr ""
+msgstr "_Anslut"
 
 #: ../data/ui/device_manager.ui:133
-#, fuzzy
-#| msgid "Disconnect from Server"
 msgid "_Disconnect"
-msgstr "Koppla ifrån server"
+msgstr "_Koppla från"
 
 #: ../data/ui/main.ui:24
 msgid "_File"
@@ -2259,9 +2257,10 @@ msgid ""
 "\n"
 "Right Click for Stop After Track Feature"
 msgstr ""
-"Stoppa uppspelning\n"
+"Stoppa uppspelningen\n"
 "\n"
-"Högerklicka för att stoppa efter spåret"
+"Högerklicka för att välja om uppspelningen ska stoppas efter det markerade "
+"spåret"
 
 #: ../data/ui/main.ui:221
 msgid "Next Track"
@@ -2285,11 +2284,11 @@ msgid ""
 "(Hold Shift key to rescan the collection)"
 msgstr ""
 "Uppdatera samlingsvyn\n"
-"(Håll ner Skift-tangenten för att uppdatera samlingen)"
+"(Håll ned Skift för att söka igenom samlingen på nytt)"
 
 #: ../data/ui/panel/collection.ui:130 ../data/ui/panel/files.ui:170
 msgid "Clear search field"
-msgstr "Rensa sökfält"
+msgstr "Rensa sökfältet"
 
 #: ../data/ui/panel/collection.ui:131 ../data/ui/panel/files.ui:171
 #: ../data/ui/playlist.ui:128 ../plugins/icecast/__init__.py:333
@@ -2298,35 +2297,35 @@ msgstr "Sök"
 
 #: ../data/ui/panel/files.ui:29
 msgid "Previous visited directory"
-msgstr "Föregående besökta katalog"
+msgstr "Föregående besökta mapp"
 
 #: ../data/ui/panel/files.ui:51
 msgid "Next visited directory"
-msgstr "Nästa besökta katalog"
+msgstr "Nästa besökta mapp"
 
 #: ../data/ui/panel/files.ui:72
 msgid "Up one directory"
-msgstr "Upp en katalog"
+msgstr "Upp en mappnivå"
 
 #: ../data/ui/panel/files.ui:93
 msgid "Refresh directory listing"
-msgstr "Uppdatera kataloglistning"
+msgstr "Uppdatera mappens innehåll"
 
 #: ../data/ui/panel/files.ui:114
 msgid "Home directory"
-msgstr "Hemkatalog"
+msgstr "Hemmapp"
 
 #: ../data/ui/panel/flatplaylist.ui:21
 msgid "Append All Tracks to Playlist"
-msgstr "Lägg till alla spår till spellista"
+msgstr "Lägg till alla spår sist i spellistan"
 
 #: ../data/ui/panel/flatplaylist.ui:44
 msgid "Import CD"
-msgstr "Importera CD"
+msgstr "Importera cd"
 
 #: ../data/ui/panel/lyrics.ui:24
 msgid "Refresh Lyrics"
-msgstr "Uppdatera låttext"
+msgstr "Uppdatera låttexten"
 
 #: ../data/ui/panel/radio.ui:18
 msgid "_Add Station"
@@ -2338,7 +2337,7 @@ msgstr "Blanda uppspelningsordningen"
 
 #: ../data/ui/playlist.ui:76
 msgid "Repeat playback"
-msgstr "Upprepa uppspelning"
+msgstr "Upprepa uppspelningen"
 
 #: ../data/ui/preferences/appearance.ui:20
 msgid "Left"
@@ -2358,15 +2357,15 @@ msgstr "Nederkant"
 
 #: ../data/ui/preferences/appearance.ui:52
 msgid "Show info area"
-msgstr "Visa infoyta"
+msgstr "Visa informationsfältet"
 
 #: ../data/ui/preferences/appearance.ui:56
 msgid "The info area contains the cover art and track information"
-msgstr "Infoytan innehåller skivomslag och spårinformation"
+msgstr "Informationsfältet visar skivomslaget och information om spåret"
 
 #: ../data/ui/preferences/appearance.ui:68
 msgid "Show cover art in info area"
-msgstr ""
+msgstr "Visa skivomslaget i informationsfältet"
 
 #: ../data/ui/preferences/appearance.ui:83
 msgid "Always show tab bar"
@@ -2374,27 +2373,25 @@ msgstr "Visa alltid flikraden"
 
 #: ../data/ui/preferences/appearance.ui:101
 msgid "Tab placement:"
-msgstr "Flikplacering:"
+msgstr "Flikarnas placering:"
 
 #: ../data/ui/preferences/appearance.ui:141
 msgid "Playlist font:"
-msgstr ""
+msgstr "Typsnitt för spellistan:"
 
 #: ../data/ui/preferences/appearance.ui:154
-#, fuzzy
-#| msgid "Never"
 msgid "_Revert"
-msgstr "Aldrig"
+msgstr "_Återställ"
 
 #: ../data/ui/preferences/appearance.ui:158 ../data/ui/preferences/lyrics.ui:47
 #: ../plugins/grouptagger/gt_prefs.ui:67
 msgid "Reset to the system font"
-msgstr ""
+msgstr "Återställ till systemets typsnitt"
 
 #: ../data/ui/preferences/appearance.ui:196
 #: ../data/ui/preferences/appearance.ui:385
 msgid "Display track counts in collection"
-msgstr "Visa spårantal i samling"
+msgstr "Visa antal spår i samlingen"
 
 #. TRANSLATORS: Remark at the alpha transparency option
 #: ../data/ui/preferences/appearance.ui:210
@@ -2412,7 +2409,7 @@ msgstr ""
 
 #: ../data/ui/preferences/appearance.ui:230
 msgid "Alpha transparency"
-msgstr "Allfagenomskinlighet"
+msgstr "Alfagenomskinlighet"
 
 #: ../data/ui/preferences/appearance.ui:241
 msgid "Show tray icon"
@@ -2420,20 +2417,20 @@ msgstr "Visa ikon i systembrickan"
 
 #: ../data/ui/preferences/appearance.ui:259
 msgid "Minimize to tray"
-msgstr "Minimera till aktivitetsfält"
+msgstr "Minimera till systembrickan"
 
 #: ../data/ui/preferences/appearance.ui:273
 msgid "Close to tray"
-msgstr "Stäng till notifieringsyta"
+msgstr "Minimera till systembrickan när fönstret stängs"
 
 #. TRANSLATORS: Keep the current track visible in playlist
 #: ../data/ui/preferences/appearance.ui:287
 msgid "Jump to current song on track change"
-msgstr "Hoppa till aktuell låt vid spårbyte"
+msgstr "Hoppa till det aktuella spåret vid spårbyte"
 
 #: ../data/ui/preferences/appearance.ui:303
 msgid "Show splash screen on startup"
-msgstr "Visa uppstartsbild vid uppstart"
+msgstr "Visa startbild vid programstart"
 
 #: ../data/ui/preferences/appearance.ui:330
 msgid ""
@@ -2442,14 +2439,19 @@ msgid ""
 "href=\"https://extensions.gnome.org/extension/495/topicons/\">\"TopIcons\" "
 "extension</a> (or a similar one) installed."
 msgstr ""
+"Vissa plattformar, framför allt Wayland, saknar stöd för ikoner i "
+"systembrickan. Om du använder GNOME Shell 3.26 eller senare med Xorg måste "
+"du installera <a href=\"https://extensions.gnome.org/extension/495/topicons/"
+"\">tillägget TopIcons</a> eller ett liknande tillägg för att ikonerna ska "
+"fungera."
 
 #: ../data/ui/preferences/appearance.ui:343
 msgid "Note:"
-msgstr ""
+msgstr "Obs!"
 
 #: ../data/ui/preferences/appearance.ui:355
 msgid "Prefer dark theme"
-msgstr ""
+msgstr "Föredra mörkt tema"
 
 #. TRANSLATORS: "Checked" here refers to checkbox state.
 #: ../data/ui/preferences/appearance.ui:359
@@ -2457,48 +2459,48 @@ msgid ""
 "If not checked, will not specify a preference to GTK. May not work on some "
 "platforms."
 msgstr ""
+"Om du lämnar rutan omarkerad får GTK inget önskemål om tema. På vissa "
+"plattformar kan inställningen sakna effekt."
 
 #: ../data/ui/preferences/appearance.ui:370
 msgid "Show Status Bar"
-msgstr ""
+msgstr "Visa statusfältet"
 
 #: ../data/ui/preferences/appearance.ui:374
 msgid ""
 "Show or hide the status bar. The status bar will always be shown if a plugin "
 "requests it."
 msgstr ""
+"Visa eller dölj statusfältet. Det visas alltid när en insticksmodul begär "
+"det."
 
 #: ../data/ui/preferences/appearance.ui:399
-#, fuzzy
-#| msgid "_Show Playing Track"
 msgid "Show playlist track count"
-msgstr "_Visa spelande spår"
+msgstr "Visa antalet spår i spellistan"
 
 #: ../data/ui/preferences/appearance.ui:413
-#, fuzzy
-#| msgid "Playlist button"
 msgid "Show playlist duration"
-msgstr "Spellisteknapp"
+msgstr "Visa spellistans speltid"
 
 #: ../data/ui/preferences/collection.ui:14
 msgid ""
 "Words to strip from the beginning of artist tags when sorting (space "
 "separated):"
 msgstr ""
-"Ord att bortse från i början av artisttaggar vid sortering (mellanslag "
-"separerar):"
+"Ord som ska ignoreras i början av artistnamn vid sortering (åtskilda med "
+"mellanslag):"
 
 #: ../data/ui/preferences/collection.ui:45
 msgid "(Right click to reset to defaults)"
-msgstr "(Högerklicka för att återställa)"
+msgstr "(Högerklicka och välj att återställa standardvärdena)"
 
 #: ../data/ui/preferences/collection.ui:58
 msgid "Use file-based compilation detection"
-msgstr "Använd fil-baserad samlingsdetektering"
+msgstr "Identifiera samlingsalbum utifrån filerna i samma mapp"
 
 #: ../data/ui/preferences/collection.ui:72
 msgid "Read and write ratings additionally in audio file metadata"
-msgstr ""
+msgstr "Läs och skriv även betyg i ljudfilernas metadata"
 
 #: ../data/ui/preferences/collection.ui:87
 msgid ""
@@ -2506,18 +2508,21 @@ msgid ""
 "metadata additionally to database, if possible.\n"
 "This feature should work for MP3, MP4, FLAC and OGG. "
 msgstr ""
+"Den här experimentella funktionen läser och skriver betyg både i databasen "
+"och i ljudfilernas metadata när det är möjligt.\n"
+"Funktionen bör fungera med MP3, MP4, FLAC och OGG. "
 
 #: ../data/ui/preferences/collection.ui:105
 msgid "Use e-mail for Popularimeter (MP3 only):"
-msgstr ""
+msgstr "E-postadress för betygstaggen Popularimeter (endast MP3):"
 
 #: ../data/ui/preferences/collection.ui:131
 msgid "Write existing ratings to track files now"
-msgstr ""
+msgstr "Skriv befintliga betyg till ljudfilerna nu"
 
 #: ../data/ui/preferences/collection.ui:156
 msgid "Use legacy tag mapping"
-msgstr ""
+msgstr "Använd äldre taggmappning"
 
 #: ../data/ui/preferences/collection.ui:171
 msgid ""
@@ -2525,10 +2530,14 @@ msgid ""
 "tags. From Exaile 4.1.3 the mapping is equivalent to MusicBrainz.\n"
 "Your can start migration here. After migration this feature will be disabled."
 msgstr ""
+"Använd den äldre mappningen för kommentar- och tempotaggar (BPM) i Ogg "
+"Vorbis- och FLAC-filer. Från och med Exaile 4.1.3 används samma mappning som "
+"i MusicBrainz.\n"
+"Du kan starta konverteringen här. När den är klar stängs alternativet av."
 
 #: ../data/ui/preferences/collection.ui:186
 msgid "Migrate existing tempo and comment tags now"
-msgstr ""
+msgstr "Konvertera befintliga tempo- och kommentartaggar nu"
 
 #: ../data/ui/preferences/cover.ui:12
 msgid "Use covers from local files"
@@ -2539,20 +2548,20 @@ msgid ""
 "This option will search for cover image files in \n"
 "the same folder as the music file."
 msgstr ""
-"Det här alternativet kommer söka efter omslagsbilder i \n"
-"samma mapp som musikfilen finns."
+"Sök efter omslagsbilder i samma mapp\n"
+"som musikfilen."
 
 #: ../data/ui/preferences/cover.ui:30
 msgid "Preferred file names:"
-msgstr ""
+msgstr "Föredragna filnamn:"
 
 #: ../data/ui/preferences/cover.ui:46
 msgid "A comma-separated list of file names without file extensions"
-msgstr ""
+msgstr "En kommaseparerad lista med filnamn utan filändelser"
 
 #: ../data/ui/preferences/cover.ui:58
 msgid "Fetch covers automatically on playback start"
-msgstr "Hämta automatiskt omslagsbilder vid uppspelning"
+msgstr "Hämta omslagsbilder automatiskt när uppspelningen börjar"
 
 #: ../data/ui/preferences/cover.ui:76
 msgid "Cover Search Order:"
@@ -2560,7 +2569,7 @@ msgstr "Sökordning för omslag:"
 
 #: ../data/ui/preferences/cover.ui:118
 msgid "(drag to reorder)"
-msgstr "(dra för att sortera)"
+msgstr "(dra för att ändra ordningen)"
 
 #: ../data/ui/preferences/cover.ui:130
 msgid "Use covers embedded in tags"
@@ -2568,7 +2577,7 @@ msgstr "Använd omslagsbilder inbäddade i taggar"
 
 #: ../data/ui/preferences/lyrics.ui:15
 msgid "Lyrics font:"
-msgstr ""
+msgstr "Typsnitt för låttexter:"
 
 #: ../data/ui/preferences/playback.ui:32
 #: ../plugins/previewdevice/previewprefs.ui:27
@@ -2578,20 +2587,20 @@ msgstr "GStreamer"
 #: ../data/ui/preferences/playback.ui:62
 #: ../plugins/previewdevice/previewprefs.ui:192
 msgid "Audio Sink:  "
-msgstr "Ljudsink:  "
+msgstr "Ljudutgång:  "
 
 #: ../data/ui/preferences/playback.ui:98
 msgid "Audio Device: "
-msgstr "Ljud enhet "
+msgstr "Ljudenhet: "
 
 #: ../data/ui/preferences/playback.ui:134
 #: ../plugins/previewdevice/previewprefs.ui:254
 msgid "Custom sink pipeline:"
-msgstr "Egen bakände:"
+msgstr "Egen GStreamer-kedja för ljudutgången:"
 
 #: ../data/ui/preferences/playback.ui:160
 msgid "Show hidden devices"
-msgstr ""
+msgstr "Visa dolda enheter"
 
 #: ../data/ui/preferences/playback.ui:176
 msgid "Resume playback on start"
@@ -2599,69 +2608,71 @@ msgstr "Återuppta uppspelning vid start"
 
 #: ../data/ui/preferences/playback.ui:192
 msgid "Resume playback in paused state"
-msgstr "Återuppta uppspelning i pausat tillstånd"
+msgstr "Återuppta uppspelningen i pausat läge"
 
 #: ../data/ui/preferences/playback.ui:207
 msgid "Adding an item to an empty queue begins playback"
-msgstr ""
+msgstr "Starta uppspelningen när ett spår läggs till i en tom kö"
 
 #: ../data/ui/preferences/playback.ui:222
 #: ../plugins/quickbuttons/__init__.py:56
 #: ../plugins/quickbuttons/qb_prefs.ui:42
 msgid "Remove track from queue upon playback"
-msgstr ""
+msgstr "Ta bort spåret från kön när uppspelningen börjar"
 
 #: ../data/ui/preferences/playback.ui:237
 msgid "Remove track from queue after playback"
-msgstr ""
+msgstr "Ta bort spåret från kön när det har spelats klart"
 
 #: ../data/ui/preferences/playback.ui:252
 #: ../plugins/quickbuttons/__init__.py:47
 #: ../plugins/quickbuttons/qb_prefs.ui:27
 msgid "Disallow playing new tracks when another track is playing"
-msgstr ""
+msgstr "Hindra nya spår från att starta medan ett annat spår spelas"
 
 #: ../data/ui/preferences/playback.ui:256
 msgid ""
 "If a track is currently playing, do not allow new tracks to be started, "
 "except when clicking the playback controls"
 msgstr ""
+"Om ett spår redan spelas kan du bara starta ett nytt genom att klicka på "
+"uppspelningsknapparna."
 
 #: ../data/ui/preferences/playback.ui:268
 #: ../plugins/quickbuttons/__init__.py:65
 #: ../plugins/quickbuttons/qb_prefs.ui:57
 msgid "Automatically advance to the next track"
-msgstr ""
+msgstr "Gå automatiskt vidare till nästa spår"
 
 #: ../data/ui/preferences/playback.ui:285
 msgid "Delay between tracks (ms):"
-msgstr ""
+msgstr "Väntetid mellan spår (ms):"
 
 #: ../data/ui/preferences/playback.ui:299
 msgid "Only works when crossfading not enabled"
-msgstr ""
+msgstr "Fungerar bara när korstoning är avstängd"
 
 #: ../data/ui/preferences/playback.ui:331
 msgid "Crossfade duration (ms):"
-msgstr "Korstoningslängd (ms):"
+msgstr "Tid för korstoning (ms):"
 
 #: ../data/ui/preferences/playback.ui:343
 #: ../plugins/previewdevice/previewprefs.ui:125
 msgid "Use crossfading (EXPERIMENTAL)"
-msgstr "Använd korstoning (EXPERIMENTIELL)"
+msgstr "Använd korstoning (experimentellt)"
 
 #: ../data/ui/preferences/playback.ui:347
 msgid "Forces automatically advancing to the next track"
-msgstr ""
+msgstr "Gör att uppspelningen alltid går vidare till nästa spår automatiskt"
 
 #: ../data/ui/preferences/playback.ui:377
 msgid "Fade duration (ms):"
-msgstr "Toningslängd (ms):"
+msgstr "Toningstid (ms):"
 
 #: ../data/ui/preferences/playback.ui:389
 #: ../plugins/previewdevice/previewprefs.ui:85
 msgid "Use fade transitions on user actions"
-msgstr "Använd toningsövergångar vid användaråtgärder"
+msgstr "Tona ljudet när du använder uppspelningsreglagen"
 
 #: ../data/ui/preferences/playback.ui:407
 #: ../plugins/previewdevice/previewprefs.ui:57
@@ -2669,39 +2680,37 @@ msgid "Playback engine: "
 msgstr "Uppspelningsmotor: "
 
 #: ../data/ui/preferences/playback.ui:440
-#, fuzzy
-#| msgid "Repeat playback"
 msgid "Enable gapless playback"
-msgstr "Upprepa uppspelning"
+msgstr "Aktivera uppspelning utan mellanrum"
 
 #: ../data/ui/preferences/playback.ui:444
 msgid ""
 "Gapless playback means to play tracks without inserting silence between them."
-msgstr ""
+msgstr "Vid uppspelning utan mellanrum spelas spåren utan tystnad mellan dem."
 
 #: ../data/ui/preferences/playlists.ui:12
 msgid "Open last playlists on startup"
-msgstr "Öppna senaste spellistorna vid uppstart"
+msgstr "Öppna de senaste spellistorna vid start"
 
 #: ../data/ui/preferences/playlists.ui:25
 msgid "Prompt for saving custom playlists on close"
-msgstr "Fråga om att spara anpassade spellistor vid stängning"
+msgstr "Fråga om egna spellistor ska sparas när de stängs"
 
 #: ../data/ui/preferences/playlists.ui:38
 msgid "Replace content on side pane double click"
-msgstr "Ersätt innehåll vid dubbelklick i sidopanel"
+msgstr "Ersätt spellistans innehåll vid dubbelklick i sidopanelen"
 
 #: ../data/ui/preferences/playlists.ui:42
 msgid ""
 "Instead of appending, tracks added via double click in the panes will "
 "replace the content of the current playlist."
 msgstr ""
-"Istället för att lägga till, kommer spår tillagda via dubbelklick att "
-"ersätta innehållet i den nuvarande spellistan."
+"När du dubbelklickar på spår i sidopanelerna ersätter de innehållet i den "
+"aktuella spellistan i stället för att läggas till sist."
 
 #: ../data/ui/preferences/playlists.ui:52
 msgid "Appending/replacing via menu item triggers playback"
-msgstr ""
+msgstr "Starta uppspelningen när spår läggs till eller ersätts via menyn"
 
 #: ../data/ui/preferences/playlists.ui:56
 msgid ""
@@ -2709,18 +2718,22 @@ msgid ""
 "if there is track currently playing. This option was the default behavior "
 "before Exaile 0.3.3"
 msgstr ""
+"Om inget spår spelas startar uppspelningen när du lägger till eller ersätter "
+"spår i spellistan via menyn. Detta var standard före Exaile 0.3.3."
 
 #: ../data/ui/preferences/playlists.ui:66
 #: ../plugins/quickbuttons/__init__.py:38
 #: ../plugins/quickbuttons/qb_prefs.ui:12
 msgid "Queue tracks by default instead of playing them"
-msgstr ""
+msgstr "Lägg som standard spår i kön i stället för att spela dem direkt"
 
 #: ../data/ui/preferences/playlists.ui:70
 msgid ""
 "When you double click or press enter to play a track in a playlist, queue "
 "the track instead of playing it"
 msgstr ""
+"När du dubbelklickar på ett spår i en spellista eller trycker på Retur läggs "
+"spåret i kön i stället för att spelas direkt."
 
 #: ../data/ui/preferences/plugin.ui:66
 msgid "Plugin"
@@ -2728,7 +2741,7 @@ msgstr "Insticksmodul"
 
 #: ../data/ui/preferences/plugin.ui:78
 msgid "Status"
-msgstr ""
+msgstr "Status"
 
 #: ../data/ui/preferences/plugin.ui:90
 #: ../data/ui/preferences/widgets/selection_list_preference.ui:38
@@ -2737,19 +2750,16 @@ msgid "Enabled"
 msgstr "Aktiverad"
 
 #: ../data/ui/preferences/plugin.ui:112
-#, fuzzy
 msgid "Show incompatible plugins"
-msgstr "Det gick inte att inaktivera insticksmodul!"
+msgstr "Visa inkompatibla insticksmoduler"
 
 #: ../data/ui/preferences/plugin.ui:130
 msgid "No Plugin Selected"
 msgstr "Ingen insticksmodul vald"
 
 #: ../data/ui/preferences/plugin.ui:179
-#, fuzzy
-#| msgid "Install Plugin File"
 msgid "Add _Plugin File"
-msgstr "Installera insticksfil"
+msgstr "Lägg till en _insticksmodul från fil"
 
 #: ../data/ui/preferences/preferences_dialog.ui:24
 msgid "Preferences"
@@ -2777,11 +2787,11 @@ msgstr "ab → A_b"
 
 #: ../data/ui/trackproperties_dialog.ui:131
 msgid "Uppercase first letter of all tags"
-msgstr "Gör första bokstaven till versal i alla taggar"
+msgstr "Skriv första bokstaven med versal i alla taggar"
 
 #: ../data/ui/trackproperties_dialog.ui:228
 msgid "File Properties"
-msgstr "Fil Egenskaper"
+msgstr "Filegenskaper"
 
 #: ../data/ui/trackproperties_dialog.ui:249
 msgid "_Previous"
@@ -2793,83 +2803,83 @@ msgstr "_Nästa"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:20
 msgid "Other"
-msgstr ""
+msgstr "Annan"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:24
 msgid "32x32 pixels 'file icon' (PNG only)"
-msgstr ""
+msgstr "Filikon på 32 × 32 pixlar (endast PNG)"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:28
 msgid "Other file icon"
-msgstr ""
+msgstr "Annan filikon"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:32
 msgid "Cover (front)"
-msgstr ""
+msgstr "Omslag (framsida)"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:36
 msgid "Cover (back)"
-msgstr ""
+msgstr "Omslag (baksida)"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:40
 msgid "Leaflet page"
-msgstr ""
+msgstr "Sida ur texthäftet"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:44
 msgid "Media (e.g. label side of CD)"
-msgstr ""
+msgstr "Skiva (t.ex. etikettsidan på en cd)"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:48
 msgid "Lead artist/lead performer/soloist"
-msgstr ""
+msgstr "Huvudartist/huvudmusiker/solist"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:52
 msgid "Artist/performer"
-msgstr ""
+msgstr "Artist/musiker"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:60
 msgid "Band/Orchestra"
-msgstr "Band/Orkester"
+msgstr "Band/orkester"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:68
 msgid "Lyricist/text writer"
-msgstr ""
+msgstr "Textförfattare"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:72
 msgid "Recording Location"
-msgstr ""
+msgstr "Inspelningsplats"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:76
 msgid "During recording"
-msgstr ""
+msgstr "Under inspelning"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:80
 msgid "During performance"
-msgstr ""
+msgstr "Under framträdande"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:84
 msgid "Movie/video screen capture"
-msgstr ""
+msgstr "Skärmbild från film eller video"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:88
 msgid "A bright coloured fish"
-msgstr ""
+msgstr "En fisk i klara färger"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:92
 msgid "Illustration"
-msgstr ""
+msgstr "Illustration"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:96
 msgid "Band/artist logotype"
-msgstr ""
+msgstr "Bandets eller artistens logotyp"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:100
 msgid "Publisher/Studio logotype"
-msgstr ""
+msgstr "Utgivarens eller studions logotyp"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:115
 msgid "Click or drag files here to change the cover image"
-msgstr ""
+msgstr "Klicka här eller dra hit filer för att byta omslagsbild"
 
 #: ../data/ui/trackproperties_dialog_cover_row.ui:139
 msgid "Description:"
@@ -2881,11 +2891,11 @@ msgstr "Typ:"
 
 #: ../data/ui/widgets/filter_dialog.ui:137
 msgid "Match any of the criteria"
-msgstr "Matchar något av kriterierna"
+msgstr "Matcha något av kriterierna"
 
 #: ../data/ui/widgets/filter_dialog.ui:151
 msgid "Randomize results"
-msgstr "Slumpmässiga resultat"
+msgstr "Slumpa resultatens ordning"
 
 #: ../data/ui/widgets/filter_dialog.ui:165
 msgid "Add"
@@ -2894,11 +2904,11 @@ msgstr "Lägg till"
 #. This is a check box in the Add Smart Playlist dialog. If checked, a numeric text entry becomes active and it specifies a limit on the number of tracks the resulting playlist contains.
 #: ../data/ui/widgets/filter_dialog.ui:194
 msgid "Maximum number of tracks:"
-msgstr ""
+msgstr "Högsta antal spår:"
 
 #: ../data/ui/widgets/info_dialog.ui:20
 msgid "Don't show this message again"
-msgstr ""
+msgstr "Visa inte detta meddelande igen"
 
 #: ../data/ui/widgets/info_dialog.ui:79
 msgid ""
@@ -2925,6 +2935,29 @@ msgid ""
 "There is also a tool to migrate legacy tags to the modern one. \n"
 "\n"
 msgstr ""
+"<span font-size=\"x-large\" font-weight=\"bold\">Välkommen till Exaile "
+"4.1.3</span>\n"
+"\n"
+"Den här versionen innehåller två viktiga ändringar i hur Exaile hanterar "
+"taggar i mediefiler.\n"
+"\n"
+"<b>Spara spårbetyg i mediefilerna</b>\n"
+"Med den här experimentella funktionen kan du spara stjärnbetyg direkt i "
+"mediefilerna.\n"
+"Om du vill prova den går du till Inställningar > Samling och markerar ”Läs "
+"och skriv även betyg i ljudfilernas metadata”.\n"
+"Där finns också ett verktyg som kopierar redan sparade betyg till "
+"mediefilerna.\n"
+"\n"
+"<b>Uppdaterade taggar för FLAC- och Ogg-filer</b>\n"
+"För att vara kompatibelt med MusicBrainz kan Exaile nu använda taggen bpm "
+"för tempo och taggen comment för kommentarer i FLAC- och Ogg-filer.\n"
+"Om du vill använda de nya taggarna går du till Inställningar > Samling och "
+"avmarkerar ”Använd äldre taggmappning”. Om du använder Exaile för första "
+"gången är rutan redan avmarkerad.\n"
+"Där finns också ett verktyg som överför värden från de gamla taggarna till "
+"de nya. \n"
+"\n"
 
 #: ../data/ui/widgets/progress.ui:20
 msgid "Cancel"
@@ -2932,7 +2965,7 @@ msgstr "Avbryt"
 
 #: ../data/ui/widgets/volume_control.ui:20
 msgid "Toggle mute"
-msgstr ""
+msgstr "Slå av eller på ljudet"
 
 #: ../data/ui/widgets/volume_control.ui:51 ../plugins/minimode/controls.py:447
 msgid "Volume"
@@ -2940,19 +2973,19 @@ msgstr "Volym"
 
 #: ../plugins/abrepeat/__init__.py:57
 msgid "Repeat Segment"
-msgstr "Upprepningssegment"
+msgstr "Upprepa avsnitt"
 
 #: ../plugins/abrepeat/__init__.py:64
 msgid "Repeat Beginning"
-msgstr "Upprepa början"
+msgstr "Avsnittets början"
 
 #: ../plugins/abrepeat/__init__.py:68
 msgid "Repeat End"
-msgstr "Upprepa slut"
+msgstr "Avsnittets slut"
 
 #: ../plugins/alarmclock/acprefs.py:21 ../plugins/alarmclock/PLUGININFO:3
 msgid "Alarm Clock"
-msgstr "Alarmklocka"
+msgstr "Väckarklocka"
 
 #: ../plugins/amazoncovers/amazonprefs.py:21
 #: ../plugins/amazoncovers/PLUGININFO:3
@@ -2960,14 +2993,12 @@ msgid "Amazon Covers"
 msgstr "Omslag från Amazon"
 
 #: ../plugins/audioscrobbler/__init__.py:97
-#, fuzzy
-#| msgid "AudioScrobbler"
 msgid "Toggle AudioScrobbler submit"
-msgstr "AudioScrobbler"
+msgstr "Slå av eller på rapportering till AudioScrobbler"
 
 #: ../plugins/audioscrobbler/__init__.py:145
 msgid "Enable audioscrobbling"
-msgstr "Aktivera audioscrobbling"
+msgstr "Aktivera skrobbling"
 
 #: ../plugins/audioscrobbler/asprefs.py:29
 #: ../plugins/audioscrobbler/PLUGININFO:3
@@ -2976,16 +3007,16 @@ msgstr "AudioScrobbler"
 
 #: ../plugins/audioscrobbler/asprefs.py:111
 msgid "Verification successful"
-msgstr ""
+msgstr "Verifieringen lyckades"
 
 #: ../plugins/audioscrobbler/asprefs.py:115
 msgid "Verification failed"
-msgstr ""
+msgstr "Verifieringen misslyckades"
 
 #: ../plugins/audioscrobbler/asprefs.py:116
 #: ../plugins/lastfmlove/lastfmlove_preferences.py:80
 msgid "Please make sure the entered data is correct."
-msgstr "Var säker på att inmatad data är korrekt."
+msgstr "Kontrollera att uppgifterna du angav stämmer."
 
 #: ../plugins/bookmarks/__init__.py:208
 msgid "_Bookmark This Track"
@@ -3005,43 +3036,41 @@ msgstr "_Bokmärken"
 
 #: ../plugins/bpm/__init__.py:67 ../plugins/bpm/__init__.py:213
 msgid "Autodetect BPM"
-msgstr ""
+msgstr "Identifiera tempo automatiskt"
 
 #: ../plugins/bpm/__init__.py:137
 #, python-format
 msgid "Set BPM of %d on %s?"
-msgstr ""
+msgstr "Ange tempot %d slag per minut för ”%s”?"
 
 #: ../plugins/bpm/__init__.py:191 ../plugins/bpm/bpm_prefs.py:5
 #: ../plugins/bpm/bpm.ui:59 ../plugins/bpm/PLUGININFO:3
 msgid "BPM Counter"
-msgstr ""
+msgstr "BPM-räknare"
 
 #: ../plugins/bpm/__init__.py:342 ../plugins/bpm/bpm.ui:31
 msgid "Update"
-msgstr "Uppdatering"
+msgstr "Uppdatera"
 
 #: ../plugins/cd/__init__.py:163 ../plugins/cd/__init__.py:267
 msgid "Audio Disc"
 msgstr "Ljudskiva"
 
 #: ../plugins/cd/_cdguipanel.py:96
-#, fuzzy
-#| msgid "Unknown"
 msgid "Unknown disc"
-msgstr "Okänd"
+msgstr "Okänd skiva"
 
 #: ../plugins/cd/_cdguipanel.py:112
 msgid "Importing CD..."
-msgstr "Importerar CD..."
+msgstr "Importerar cd …"
 
 #: ../plugins/cd/_cdguipanel.py:186
 msgid "Finished transcoding files"
-msgstr ""
+msgstr "Filerna har omkodats"
 
 #: ../plugins/cd/_cdguipanel.py:191
 msgid "Error transcoding files from CD."
-msgstr ""
+msgstr "Det gick inte att koda om filerna från cd:n."
 
 #: ../plugins/cd/cdprefs.py:33
 msgid "CD"
@@ -3057,19 +3086,19 @@ msgstr "Skivnummer"
 
 #: ../plugins/cd/cdprefs.py:125 ../plugins/minimode/minimode_preferences.py:118
 msgid "Play count"
-msgstr "Spelräknare"
+msgstr "Antal uppspelningar"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:10
 msgid "Custom Collections"
-msgstr ""
+msgstr "Egna sorteringsordningar för samlingen"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:85
 msgid "Really delete this order?"
-msgstr ""
+msgstr "Vill du ta bort den här sorteringsordningen?"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:98
 msgid "Add or edit custom order"
-msgstr ""
+msgstr "Lägg till eller ändra en egen sorteringsordning"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:110
 msgid ""
@@ -3077,6 +3106,9 @@ msgid ""
 "it's not possible to use more than one tag per node.\n"
 "Every tag can be used."
 msgstr ""
+"Ange de taggar som ska bilda nivåerna i trädvyn, åtskilda med kommatecken. "
+"För närvarande går det bara att använda en tagg per nivå.\n"
+"Du kan använda vilken tagg som helst."
 
 #: ../plugins/customcollectionorders/cco_prefs.py:114
 msgid ""
@@ -3084,18 +3116,21 @@ msgid ""
 "leaves in the tree. Tags are joined with a hyphen.\n"
 "Every tag can be used."
 msgstr ""
+"Ange de taggar som ska visas för enskilda spår längst ut i trädet, åtskilda "
+"med kommatecken. Taggarna visas med bindestreck mellan sig.\n"
+"Du kan använda vilken tagg som helst."
 
 #: ../plugins/customcollectionorders/cco_prefs.py:118
 msgid "Name of your order"
-msgstr ""
+msgstr "Namn på sorteringsordningen"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:119
 msgid "Tree Levels:"
-msgstr ""
+msgstr "Nivåer i trädet:"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:120
 msgid "Display:"
-msgstr ""
+msgstr "Visning:"
 
 #: ../plugins/daapclient/__init__.py:264 ../plugins/history/__init__.py:199
 #: ../plugins/history/__init__.py:247
@@ -3109,7 +3144,7 @@ msgstr "Manuellt..."
 
 #: ../plugins/daapclient/__init__.py:326
 msgid "Enter IP address and port for share"
-msgstr "Ange IP-adress och port för utdelning"
+msgstr "Ange IP-adress och port för den delade samlingen"
 
 #: ../plugins/daapclient/__init__.py:326
 msgid "Enter IP address and port."
@@ -3120,20 +3155,20 @@ msgid ""
 "This server does not support multiple connections.\n"
 "You must stop playback before downloading songs."
 msgstr ""
-"Denna server saknar stöd för flera anslutningar.\n"
-"Du måste stoppa uppspelningen innan låtar hämtas ner."
+"Servern stöder bara en anslutning åt gången.\n"
+"Du måste stoppa uppspelningen innan du kan hämta låtar."
 
 #: ../plugins/daapclient/__init__.py:656
 msgid "Refresh Server List"
-msgstr "Uppdatera serverlista"
+msgstr "Uppdatera serverlistan"
 
 #: ../plugins/daapclient/__init__.py:664
 msgid "Disconnect from Server"
-msgstr "Koppla ifrån server"
+msgstr "Koppla från servern"
 
 #: ../plugins/daapclient/__init__.py:685
 msgid "Select a Location for Saving"
-msgstr "Välj en plats för sparning"
+msgstr "Välj var filerna ska sparas"
 
 #: ../plugins/daapclient/__init__.py:738
 msgid "Connect to DAAP..."
@@ -3164,61 +3199,56 @@ msgstr "_Equalizer"
 
 #: ../plugins/grouptagger/__init__.py:95
 msgid "_Get all tags from collection"
-msgstr ""
+msgstr "_Hämta alla taggar från samlingen"
 
 #: ../plugins/grouptagger/__init__.py:104
-#, fuzzy
 msgid "_Import tags from directory"
-msgstr "Ange datakatalog"
+msgstr "_Importera taggar från en mapp"
 
 #: ../plugins/grouptagger/__init__.py:113
 msgid "_Mass rename/delete tags"
-msgstr ""
+msgstr "_Byt namn på eller ta bort flera taggar"
 
 #: ../plugins/grouptagger/__init__.py:122
 msgid "E_xport collection tags to JSON"
-msgstr ""
+msgstr "_Exportera samlingens taggar till JSON"
 
 #: ../plugins/grouptagger/__init__.py:129
 msgid "_GroupTagger"
-msgstr ""
+msgstr "_Grupptaggning"
 
 #: ../plugins/grouptagger/__init__.py:141
 msgid "Show tracks with all tags"
-msgstr ""
+msgstr "Visa spår med alla taggar"
 
 #: ../plugins/grouptagger/__init__.py:151
 msgid "Show tracks with tags (custom)"
-msgstr ""
+msgstr "Visa spår med taggar (anpassat urval)"
 
 #: ../plugins/grouptagger/__init__.py:163
 #: ../plugins/grouptagger/gt_widgets.py:934
-#, fuzzy
-#| msgid "Add Station"
 msgid "Add tags to all"
-msgstr "Lägg till station"
+msgstr "Lägg till taggar för alla valda spår"
 
 #: ../plugins/grouptagger/__init__.py:174
 #: ../plugins/grouptagger/gt_widgets.py:936
-#, fuzzy
-#| msgid "_Remove tag"
 msgid "Remove tags from all"
-msgstr "_Ta bort tagg"
+msgstr "Ta bort taggar från alla valda spår"
 
 #: ../plugins/grouptagger/__init__.py:183 ../plugins/grouptagger/gt_prefs.py:20
 #: ../plugins/grouptagger/gt_widgets.py:684
 #: ../plugins/playlistanalyzer/analyzer_dialog.py:105
 msgid "GroupTagger"
-msgstr ""
+msgstr "Grupptaggning"
 
 #: ../plugins/grouptagger/__init__.py:323
 #: ../plugins/grouptagger/__init__.py:338
 msgid "No categorization tags found in selected tracks"
-msgstr ""
+msgstr "Inga kategoritaggar hittades i de valda spåren"
 
 #: ../plugins/grouptagger/gt_export.py:54
 msgid "Export tags to JSON"
-msgstr ""
+msgstr "Exportera taggar till JSON"
 
 #: ../plugins/grouptagger/gt_import.py:58
 msgid "Importing tracks"
@@ -3234,55 +3264,53 @@ msgstr "Uppdaterar grupper"
 
 #: ../plugins/grouptagger/gt_import.py:265
 msgid "Select directory to import grouping tags from"
-msgstr ""
+msgstr "Välj vilken mapp grupptaggarna ska importeras från"
 
 #: ../plugins/grouptagger/gt_mass.py:117
-#, fuzzy, python-brace-format
-#| msgid "0 tracks found"
+#, python-brace-format
 msgid "{amount} track found"
 msgid_plural "{amount} tracks found"
-msgstr[0] "0 spår hittades"
-msgstr[1] "0 spår hittades"
+msgstr[0] "{amount} spår hittades"
+msgstr[1] "{amount} spår hittades"
 
 #: ../plugins/grouptagger/gt_mass.py:130
 #, python-brace-format
 msgid "Replace '{old_tag}' with '{new_tag}' on {amount} track?"
 msgid_plural "Replace '{old_tag}' with '{new_tag}' on {amount} tracks?"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Vill du ersätta ”{old_tag}” med ”{new_tag}” på {amount} spår?"
+msgstr[1] "Vill du ersätta ”{old_tag}” med ”{new_tag}” på {amount} spår?"
 
 #: ../plugins/grouptagger/gt_mass.py:140
-#, fuzzy, python-brace-format
-#| msgid "Delete '%s' from %s tracks?"
+#, python-brace-format
 msgid "Delete '{tag}' from {amount} track?"
 msgid_plural "Delete '{tag}' from {amount} tracks?"
-msgstr[0] "Ta bort '%s' från %s spår?"
-msgstr[1] "Ta bort '%s' från %s spår?"
+msgstr[0] "Vill du ta bort ”{tag}” från {amount} spår?"
+msgstr[1] "Vill du ta bort ”{tag}” från {amount} spår?"
 
 #: ../plugins/grouptagger/gt_mass.py:166
 msgid ""
 "You should rescan your collection before using mass tag rename to ensure "
 "that all tags are up to date. Rescan now?"
 msgstr ""
+"Sök igenom samlingen igen innan du byter namn på flera taggar så att alla "
+"taggar är aktuella. Vill du söka igenom samlingen nu?"
 
 #: ../plugins/grouptagger/gt_widgets.py:71
 msgid "Show tracks with selected"
-msgstr ""
+msgstr "Visa spår med valda taggar"
 
 #: ../plugins/grouptagger/gt_widgets.py:73
 #, python-format
 msgid "Show tracks tagged with \"%s\""
-msgstr ""
+msgstr "Visa spår med taggen ”%s”"
 
 #: ../plugins/grouptagger/gt_widgets.py:75
 msgid "Show tracks with all selected"
-msgstr ""
+msgstr "Visa spår med alla valda taggar"
 
 #: ../plugins/grouptagger/gt_widgets.py:153
-#, fuzzy
-#| msgid "Tags"
 msgid "Tag"
-msgstr "Taggar"
+msgstr "Tagg"
 
 #: ../plugins/grouptagger/gt_widgets.py:168
 msgid "Add new tag"
@@ -3302,15 +3330,15 @@ msgstr "Ta bort kategori"
 
 #: ../plugins/grouptagger/gt_widgets.py:208
 msgid "Show tracks with selected (custom)"
-msgstr ""
+msgstr "Visa spår med valda taggar (anpassat urval)"
 
 #: ../plugins/grouptagger/gt_widgets.py:305
 msgid "New tag value?"
-msgstr ""
+msgstr "Nytt taggvärde?"
 
 #: ../plugins/grouptagger/gt_widgets.py:305
 msgid "Enter new tag value"
-msgstr ""
+msgstr "Ange ett nytt taggvärde"
 
 #: ../plugins/grouptagger/gt_widgets.py:338
 msgid "New Category?"
@@ -3318,11 +3346,11 @@ msgstr "Ny kategori?"
 
 #: ../plugins/grouptagger/gt_widgets.py:338
 msgid "Enter new category name"
-msgstr "Ange nytt kategori namn"
+msgstr "Ange ett nytt kategorinamn"
 
 #: ../plugins/grouptagger/gt_widgets.py:554
 msgid "Add Tag"
-msgstr ""
+msgstr "Lägg till tagg"
 
 #: ../plugins/grouptagger/gt_widgets.py:706
 #: ../plugins/grouptagger/gt_widgets.py:810
@@ -3331,31 +3359,31 @@ msgstr "Grupp"
 
 #: ../plugins/grouptagger/gt_widgets.py:741
 msgid "Get all tags from collection"
-msgstr ""
+msgstr "Hämta alla taggar från samlingen"
 
 #: ../plugins/grouptagger/gt_widgets.py:762
 msgid "Add selected to choices"
-msgstr ""
+msgstr "Lägg till de valda taggarna bland alternativen"
 
 #: ../plugins/grouptagger/gt_widgets.py:787
 msgid "Show tracks with groups"
-msgstr ""
+msgstr "Visa spår med grupper"
 
 #: ../plugins/grouptagger/gt_widgets.py:799
 msgid "Must have this tag [AND]"
-msgstr ""
+msgstr "Måste ha taggen [OCH]"
 
 #: ../plugins/grouptagger/gt_widgets.py:800
 msgid "May have this tag [OR]"
-msgstr ""
+msgstr "Får ha taggen [ELLER]"
 
 #: ../plugins/grouptagger/gt_widgets.py:801
 msgid "Must not have this tag [NOT]"
-msgstr ""
+msgstr "Får inte ha taggen [INTE]"
 
 #: ../plugins/grouptagger/gt_widgets.py:802
 msgid "Ignored"
-msgstr "Ignorerad"
+msgstr "Ignorera"
 
 #: ../plugins/grouptagger/gt_widgets.py:811
 msgid "Selected Tracks"
@@ -3363,19 +3391,19 @@ msgstr "Valda spår"
 
 #: ../plugins/history/__init__.py:77
 msgid "Playback history"
-msgstr ""
+msgstr "Uppspelningshistorik"
 
 #: ../plugins/history/__init__.py:122
 msgid "Erase stored history?"
-msgstr ""
+msgstr "Vill du rensa den sparade historiken?"
 
 #: ../plugins/history/__init__.py:229
 msgid "Save History"
-msgstr "Spara Historik"
+msgstr "Spara historik"
 
 #: ../plugins/history/__init__.py:238
 msgid "_Clear History"
-msgstr "_Rensa Historik"
+msgstr "_Rensa historik"
 
 #: ../plugins/icecast/__init__.py:134 ../plugins/icecast/__init__.py:230
 #: ../plugins/icecast/__init__.py:339
@@ -3389,34 +3417,31 @@ msgstr "Fel vid anslutning till Icecast-servern."
 
 #: ../plugins/icecast/__init__.py:148
 msgid "Parsing stations XML..."
-msgstr ""
+msgstr "Läser stationslistan i XML-format …"
 
 #: ../plugins/icecast/__init__.py:160
-#, fuzzy
-#| msgid "Retrieving song data..."
 msgid "Retrieving stations..."
-msgstr "Hämtar låtdata..."
+msgstr "Hämtar stationer …"
 
 #: ../plugins/icecast/__init__.py:273
 msgid "Enter the search keywords"
-msgstr "Ange sökordet"
+msgstr "Ange sökord"
 
 #: ../plugins/icecast/__init__.py:273
 msgid "Icecast Search"
-msgstr "Icecast Sök"
+msgstr "Sök i Icecast"
 
 #: ../plugins/icecast/__init__.py:297
-#, fuzzy
 msgid "No Stations Found"
-msgstr "Ny station"
+msgstr "Inga stationer hittades"
 
 #: ../plugins/icecast/__init__.py:300
 msgid "Icecast Search Results"
-msgstr "Icecast Sökresultat"
+msgstr "Sökresultat från Icecast"
 
 #: ../plugins/icecast/__init__.py:352
 msgid "Parsing genre list..."
-msgstr ""
+msgstr "Läser genrelistan …"
 
 #: ../plugins/icecast/__init__.py:373
 #: ../plugins/developer/developer_window.ui:59
@@ -3429,46 +3454,49 @@ msgstr "Format"
 
 #: ../plugins/ipconsole/__init__.py:155
 msgid "IPython Console - Exaile"
-msgstr "IPython-konsoll - Exaile"
+msgstr "IPython-konsol – Exaile"
 
 #: ../plugins/ipconsole/__init__.py:213
 msgid "Show _IPython Console"
-msgstr "Visa _IPython-konsoll"
+msgstr "Visa _IPython-konsolen"
 
 #: ../plugins/ipconsole/ipconsoleprefs.py:23 ../plugins/ipconsole/PLUGININFO:3
 msgid "IPython Console"
-msgstr "IPython-konsoll"
+msgstr "IPython-konsol"
 
 #: ../plugins/ipconsole/ipconsoleprefs.py:40
 msgid "Opacity cannot be set on Windows due to a bug in Gtk+"
 msgstr ""
+"På grund av ett fel i GTK+ går det inte att ställa in opaciteten i Windows"
 
 #: ../plugins/keybinder/__init__.py:49
 msgid ""
 "Keybinder is not supported on this platform! It is only supported on X "
 "servers."
 msgstr ""
+"Keybinder stöds bara på X-servrar och kan därför inte användas på den här "
+"plattformen."
 
 #: ../plugins/lastfmlove/__init__.py:66
 msgid "Loved"
-msgstr "Älskad"
+msgstr "Favorit"
 
 #: ../plugins/lastfmlove/__init__.py:67
 msgid "Last.fm Loved"
-msgstr ""
+msgstr "Favorit på Last.fm"
 
 #: ../plugins/lastfmlove/__init__.py:157
 msgid "_Love This Track"
-msgstr "_Älska denna sång"
+msgstr "Markera spåret som _favorit"
 
 #: ../plugins/lastfmlove/__init__.py:178
 msgid "Unlove This Track"
-msgstr ""
+msgstr "Ta bort spåret från favoriter"
 
 #: ../plugins/lastfmlove/lastfmlove_preferences.py:31
 #: ../plugins/lastfmlove/PLUGININFO:3
 msgid "Last.fm Loved Tracks"
-msgstr ""
+msgstr "Favoritspår på Last.fm"
 
 #: ../plugins/lastfmlove/lastfmlove_preferences.py:59
 msgid "The API key is invalid."
@@ -3476,7 +3504,7 @@ msgstr "API-nyckeln är ogiltig."
 
 #: ../plugins/lastfmlove/lastfmlove_preferences.py:93
 msgid "Could not start web browser"
-msgstr "Kunde in starta webbläsare"
+msgstr "Det gick inte att öppna webbläsaren"
 
 #: ../plugins/lastfmlove/lastfmlove_preferences.py:95
 #, python-brace-format
@@ -3484,12 +3512,12 @@ msgid ""
 "Please copy the following URL and open it with your web browser:\n"
 "<b><a href=\"{url}\">{url}</a></b>"
 msgstr ""
-"Kopiera följande URL och öppna den med din webbläsare:\n"
+"Kopiera följande adress och öppna den i din webbläsare:\n"
 "<b><a href=\"{url}\">{url}</a></b>"
 
 #: ../plugins/mainmenubutton/__init__.py:59
 msgid "This plugin needs at least one visible panel"
-msgstr ""
+msgstr "Den här insticksmodulen kräver minst en synlig panel"
 
 #: ../plugins/mainmenubutton/__init__.py:79
 #: ../plugins/mainmenubutton/__init__.py:85
@@ -3528,7 +3556,7 @@ msgstr "Nästa spår"
 
 #: ../plugins/minimode/controls.py:269
 msgid "Play/Pause"
-msgstr "Spela/Paus"
+msgstr "Spela upp/pausa"
 
 #: ../plugins/minimode/controls.py:290
 msgid "Start playback"
@@ -3540,7 +3568,7 @@ msgstr "Fortsätt uppspelning"
 
 #: ../plugins/minimode/controls.py:297
 msgid "Pause playback"
-msgstr "Gör paus i uppspelning"
+msgstr "Pausa uppspelningen"
 
 #: ../plugins/minimode/controls.py:337
 msgid "Stop"
@@ -3552,7 +3580,7 @@ msgstr "Stoppa uppspelningen"
 
 #: ../plugins/minimode/controls.py:374
 msgid "Continue playback after current track"
-msgstr "Fortsätt uppspelning efter nuvarande spår"
+msgstr "Fortsätt uppspelningen efter det aktuella spåret"
 
 #: ../plugins/minimode/controls.py:448
 msgid "Change the volume"
@@ -3568,11 +3596,11 @@ msgstr "Återställ huvudfönstret"
 
 #: ../plugins/minimode/controls.py:523
 msgid "Restore main window"
-msgstr "Återställ huvudfönster"
+msgstr "Återställ huvudfönstret"
 
 #: ../plugins/minimode/controls.py:556
 msgid "Select rating of the current track"
-msgstr "Välj betyg för nuvarande spår"
+msgstr "Välj betyg för det aktuella spåret"
 
 #: ../plugins/minimode/controls.py:574
 msgid "Track selector"
@@ -3580,7 +3608,7 @@ msgstr "Spårväljare"
 
 #: ../plugins/minimode/controls.py:575
 msgid "Simple track list selector"
-msgstr "Enkel spårlisteväljare"
+msgstr "Välj ett spår i den aktuella spellistan"
 
 #. TRANSLATORS: Mini mode track selector title preset
 #: ../plugins/minimode/controls.py:721 ../plugins/minimode/controls.py:969
@@ -3595,7 +3623,7 @@ msgstr "Spellisteknapp"
 
 #: ../plugins/minimode/controls.py:728
 msgid "Access the current playlist"
-msgstr "Kom åt nuvarande spellista"
+msgstr "Visa den aktuella spellistan"
 
 #: ../plugins/minimode/controls.py:1012
 msgid "$title ($current_time / $total_time)"
@@ -3603,11 +3631,12 @@ msgstr "$title ($current_time / $total_time)"
 
 #: ../plugins/minimode/controls.py:1035
 msgid "Progress button"
-msgstr "Förloppknapp"
+msgstr "Förloppsknapp"
 
 #: ../plugins/minimode/controls.py:1036
 msgid "Playback progress and access to the current playlist"
-msgstr "Uppspelningsförlopp och åtkomst till nuvarande spellista"
+msgstr ""
+"Visar uppspelningsförloppet och ger tillgång till den aktuella spellistan"
 
 #: ../plugins/minimode/controls.py:1110
 msgid "Progress bar"
@@ -3615,7 +3644,7 @@ msgstr "Förloppsmätare"
 
 #: ../plugins/minimode/controls.py:1111
 msgid "Playback progress and seeking"
-msgstr "Uppspelningsförlopp och sökning"
+msgstr "Visar uppspelningsförloppet och låter dig hoppa till en annan position"
 
 #. TRANSLATORS: Mini mode track selector title preset
 #: ../plugins/minimode/minimode_preferences.py:126
@@ -3637,7 +3666,7 @@ msgstr "{minutes}:{seconds:02}"
 #: ../plugins/moodbar/__init__.py:204
 #, python-brace-format
 msgid "{current} / {remaining}"
-msgstr "{current}/{remaining}"
+msgstr "{current} / {remaining}"
 
 #: ../plugins/moodbar/prefs.py:25 ../plugins/moodbar/PLUGININFO:3
 msgid "Moodbar"
@@ -3646,7 +3675,7 @@ msgstr "Stämningsrad"
 #: ../plugins/multialarmclock/macprefs.py:22
 #: ../plugins/multialarmclock/PLUGININFO:3
 msgid "Multi-Alarm Clock"
-msgstr "Alarmklocka"
+msgstr "Väckarklocka med flera larm"
 
 #: ../plugins/notify/__init__.py:46
 #, python-brace-format
@@ -3659,22 +3688,21 @@ msgid "by {artist}"
 msgstr "av {artist}"
 
 #: ../plugins/notify/__init__.py:48
-#, fuzzy, python-brace-format
-#| msgid "from %(album)s"
+#, python-brace-format
 msgid "from {album}"
-msgstr "från %(album)s"
+msgstr "från {album}"
 
 #: ../plugins/notify/notifyprefs.py:22 ../plugins/notify/PLUGININFO:3
 msgid "Notify"
-msgstr "Notifiera"
+msgstr "Aviseringar"
 
 #: ../plugins/osd/__init__.py:356
 msgid "No track played yet"
-msgstr ""
+msgstr "Inget spår har spelats ännu"
 
 #: ../plugins/osd/__init__.py:396
 msgid "Move or resize OSD"
-msgstr ""
+msgstr "Flytta skärmtexten eller ändra dess storlek"
 
 #: ../plugins/osd/osd_preferences.py:23 ../plugins/osd/PLUGININFO:3
 msgid "On Screen Display"
@@ -3691,9 +3719,8 @@ msgstr ""
 "från $album"
 
 #: ../plugins/playlistanalyzer/__init__.py:54
-#, fuzzy
 msgid "Analyze playlists"
-msgstr "_Rensa spellista"
+msgstr "Analysera spellistor"
 
 #: ../plugins/playlistanalyzer/__init__.py:62
 #: ../plugins/playlistanalyzer/analyzer.ui:55
@@ -3701,14 +3728,13 @@ msgid "Analyze playlist"
 msgstr "Analysera spellista"
 
 #: ../plugins/playlistanalyzer/analyzer_dialog.py:193
-#, fuzzy
 msgid "Modulus this number"
-msgstr "Skivnummer"
+msgstr "Avrunda nedåt till närmaste multipel av detta tal"
 
 #: ../plugins/playlistanalyzer/analyzer_dialog.py:211
 #, python-format
 msgid "Tag %s"
-msgstr ""
+msgstr "Tagg %s"
 
 #: ../plugins/playlistanalyzer/analyzer_dialog.py:337
 msgid "Save analysis"
@@ -3732,7 +3758,7 @@ msgstr "Ta bort"
 
 #: ../plugins/podcasts/__init__.py:121
 msgid "Enter the URL of the podcast to add"
-msgstr "Ange URL:en för poddsändningen att lägga till"
+msgstr "Ange webbadressen till poddsändningen du vill lägga till"
 
 #: ../plugins/podcasts/__init__.py:121
 msgid "Open Podcast"
@@ -3753,7 +3779,7 @@ msgstr "Läser in poddsändningar..."
 
 #: ../plugins/podcasts/__init__.py:205
 msgid "No configuration present yet"
-msgstr ""
+msgstr "Det finns ännu inga inställningar"
 
 #: ../plugins/podcasts/__init__.py:238
 msgid "Could not save podcast file"
@@ -3761,54 +3787,46 @@ msgstr "Kunde inte spara poddsändningsfilen"
 
 #: ../plugins/previewdevice/__init__.py:147
 msgid "Preview Player"
-msgstr ""
+msgstr "Spelare för förhandslyssning"
 
 #: ../plugins/previewdevice/__init__.py:157
 msgid "Preview"
-msgstr ""
+msgstr "Förhandslyssna"
 
 #: ../plugins/previewdevice/__init__.py:334
 msgid "Pause Playback (double click to stop)"
-msgstr ""
+msgstr "Pausa uppspelningen (dubbelklicka för att stoppa)"
 
 #: ../plugins/previewdevice/previewprefs.py:32
 #: ../plugins/quickbuttons/__init__.py:101
 #: ../plugins/previewdevice/PLUGININFO:3
 msgid "Preview Device"
-msgstr ""
+msgstr "Enhet för förhandslyssning"
 
 #: ../plugins/quickbuttons/__init__.py:37
-#, fuzzy
-#| msgid "En_queue"
 msgid "Enqueue"
-msgstr "Kö_lägg"
+msgstr "Lägg i kö"
 
 #: ../plugins/quickbuttons/__init__.py:46
-#, fuzzy
-#| msgid "Not playing."
 msgid "Keep playing"
-msgstr "Spelar inte."
+msgstr "Fortsätt spela"
 
 #: ../plugins/quickbuttons/__init__.py:55
-#, fuzzy
-#| msgid "_Remove"
 msgid "Auto-Remove"
-msgstr "_Ta bort"
+msgstr "Ta bort automatiskt"
 
 #: ../plugins/quickbuttons/__init__.py:64
-#, fuzzy
-#| msgid "Advanced"
 msgid "Auto-Advance"
-msgstr "Avancerat"
+msgstr "Gå vidare automatiskt"
 
 #: ../plugins/quickbuttons/__init__.py:73
 #: ../plugins/quickbuttons/__init__.py:74
 msgid "Delay between tracks (in seconds):"
-msgstr ""
+msgstr "Väntetid mellan spår (i sekunder):"
 
 #: ../plugins/quickbuttons/__init__.py:82
 msgid "EQ"
-msgstr ""
+msgstr "EQ"
 
 #: ../plugins/quickbuttons/__init__.py:83 ../plugins/equalizer/equalizer.ui:109
 #: ../plugins/equalizer/PLUGININFO:3
@@ -3816,23 +3834,21 @@ msgid "Equalizer"
 msgstr "Equalizer"
 
 #: ../plugins/quickbuttons/__init__.py:92
-#, fuzzy
-#| msgid "Device"
 msgid "Main Device"
-msgstr "Enhet"
+msgstr "Huvudenhet"
 
 #: ../plugins/quickbuttons/__init__.py:93
 #: ../plugins/quickbuttons/qb_prefs.ui:101
 msgid "Select main audio device"
-msgstr ""
+msgstr "Välj huvudenhet för ljuduppspelning"
 
 #: ../plugins/quickbuttons/__init__.py:102
 msgid "Select preview audio device"
-msgstr ""
+msgstr "Välj ljudenhet för förhandslyssning"
 
 #: ../plugins/quickbuttons/qb_prefs.py:5
 msgid "Quickbuttons"
-msgstr ""
+msgstr "Snabbknappar"
 
 #: ../plugins/replaygain/replaygainprefs.py:31
 #: ../plugins/replaygain/PLUGININFO:3
@@ -3842,78 +3858,77 @@ msgstr "ReplayGain"
 #: ../plugins/screensaverpause/prefs.py:5
 #: ../plugins/screensaverpause/PLUGININFO:3
 msgid "Pause on Screensaver"
-msgstr "Paus vid skärmsläckare"
+msgstr "Pausa när skärmsläckaren startar"
 
 #: ../plugins/shutdown/__init__.py:47
 msgid "Close Exaile after Playback"
-msgstr ""
+msgstr "Avsluta Exaile efter uppspelning"
 
 #: ../plugins/shutdown/__init__.py:60 ../plugins/shutdown/PLUGININFO:3
 msgid "Shutdown after Playback"
-msgstr "Stäng av efter uppspelning"
+msgstr "Stäng av datorn efter uppspelning"
 
 #: ../plugins/shutdown/__init__.py:81
 msgid "Close scheduled"
-msgstr ""
+msgstr "Exaile avslutas efter uppspelning"
 
 #: ../plugins/shutdown/__init__.py:82
 msgid "Exaile will be closed at the end of playback."
-msgstr ""
+msgstr "Exaile avslutas när uppspelningen är klar."
 
 #: ../plugins/shutdown/__init__.py:88
 msgid "Shutdown scheduled"
-msgstr "Avstängning planerad"
+msgstr "Avstängning schemalagd"
 
 #: ../plugins/shutdown/__init__.py:89
 msgid "Computer will be shutdown at the end of playback."
-msgstr "Datorn kommer att stängas av efter avslutad uppspelning."
+msgstr "Datorn stängs av när uppspelningen är klar."
 
 #: ../plugins/shutdown/__init__.py:121
 msgid "Imminent Closing"
-msgstr ""
+msgstr "Exaile avslutas snart"
 
 #: ../plugins/shutdown/__init__.py:123
 msgid "Imminent Shutdown"
-msgstr "Omedelbar avstängning"
+msgstr "Datorn stängs snart av"
 
 #: ../plugins/shutdown/__init__.py:145
 #, python-format
 msgid "Exaile will be closed in %d seconds."
-msgstr ""
+msgstr "Exaile avslutas om %d sekunder."
 
 #: ../plugins/shutdown/__init__.py:147
 #, python-format
 msgid "The computer will be shut down in %d seconds."
-msgstr "Datorn kommer att stängas av om %d sekunder."
+msgstr "Datorn stängs av om %d sekunder."
 
 #: ../plugins/shutdown/__init__.py:192
 msgid "Shutdown failed"
-msgstr "Avstängning misslyckades"
+msgstr "Avstängningen misslyckades"
 
 #: ../plugins/shutdown/__init__.py:193
 msgid "Computer could not be shutdown using D-Bus."
-msgstr "Det gick inte att stänga av datorn med hjälp av D-Bus."
+msgstr "Det gick inte att stänga av datorn via D-Bus."
 
 #: ../plugins/shutdown/shutdown_preferences.py:5
 msgid "Shutdown"
-msgstr ""
+msgstr "Avstängning"
 
 #: ../plugins/somafm/__init__.py:81 ../plugins/somafm/__init__.py:176
 msgid "Contacting SomaFM server..."
-msgstr "Kontaktar SomaFM-server..."
+msgstr "Kontaktar SomaFM-servern …"
 
 #: ../plugins/somafm/__init__.py:93 ../plugins/somafm/__init__.py:96
 msgid "Error connecting to SomaFM server."
-msgstr "Fel vid anslutning till SomaFM-servern."
+msgstr "Det gick inte att ansluta till SomaFM-servern."
 
 #: ../plugins/somafm/__init__.py:180
-#, fuzzy
 msgid "Error importing playlist"
-msgstr "Fel vid inläsning av poddsändning."
+msgstr "Det gick inte att importera spellistan"
 
 #: ../plugins/streamripper/__init__.py:79
 msgid "Error executing streamripper"
-msgstr "Fel verkställande streamripper"
+msgstr "Det gick inte att köra streamripper"
 
 #: ../plugins/streamripper/srprefs.py:21 ../plugins/streamripper/PLUGININFO:3
 msgid "Streamripper"
@@ -3926,11 +3941,11 @@ msgstr "Wikipedia"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:52
 msgid "<b>Alarm Time</b>"
-msgstr "<b>AlarmTid</b>"
+msgstr "<b>Larmtid</b>"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:121
 msgid "<b>Alarm Days</b>"
-msgstr "<b>Alarmdagar</b>"
+msgstr "<b>Larmdagar</b>"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:132
 msgid "Monday"
@@ -3962,27 +3977,27 @@ msgstr "Söndag"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:237
 msgid "Use Fading"
-msgstr "Använd toning"
+msgstr "Höj volymen gradvis"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:255
 msgid "<b>Audio Preferences</b>"
-msgstr "<b>Ljud Inställningar</b>"
+msgstr "<b>Ljudinställningar</b>"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:269
 msgid "Minimum volume:"
-msgstr ""
+msgstr "Lägsta volym:"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:294
 msgid "Maximum volume:"
-msgstr ""
+msgstr "Högsta volym:"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:319
 msgid "Increment:"
-msgstr "Ökning:"
+msgstr "Volymökning per steg:"
 
 #: ../plugins/alarmclock/acprefs_pane.ui:344
 msgid "Time step:"
-msgstr ""
+msgstr "Tid mellan stegen:"
 
 #: ../plugins/amazoncovers/amazonprefs_pane.ui:15
 #: ../plugins/lastfmlove/lastfmlove_preferences.ui:20
@@ -3992,10 +4007,9 @@ msgstr "API-nyckel:"
 #: ../plugins/amazoncovers/amazonprefs_pane.ui:39
 #: ../plugins/lastfmlove/lastfmlove_preferences.ui:43
 msgid "Secret:"
-msgstr "Hemlighet:"
+msgstr "Hemlig nyckel:"
 
 #: ../plugins/amazoncovers/amazonprefs_pane.ui:62
-#, fuzzy
 msgid ""
 "<i>To sign up for an Amazon AWS account and get this information\n"
 "visit <a href=\"https://aws.amazon.com/\">https://aws.amazon.com/</a>.\n"
@@ -4003,21 +4017,25 @@ msgid ""
 "You may also need to <a href=\"https://affiliate-program.amazon.com/gp/flex/"
 "advertising/api/sign-in.html\">activate the Product Advertising API</a></i>."
 msgstr ""
-"<i>För att registrera ett Amazon AWS-konto och få \n"
-"den här informationen, besök <a href=\"http://aws.amazon.com/\">http://"
-"aws.amazon.com/</a>.</i>"
+"<i>Besök <a href=\"https://aws.amazon.com/\">https://aws.amazon.com/</a> för "
+"att skapa ett AWS-konto hos Amazon och få de här uppgifterna.\n"
+"\n"
+"Du kan också behöva <a href=\"https://affiliate-program.amazon.com/gp/flex/"
+"advertising/api/sign-in.html\">aktivera Product Advertising API</a></i>."
 
 #: ../plugins/audioscrobbler/asprefs_pane.ui:17
 msgid "Submit tracks using Audioscrobbler"
-msgstr "Skicka in spår med Audioscrobbler"
+msgstr "Skicka lyssningshistorik med Audioscrobbler"
 
 #: ../plugins/audioscrobbler/asprefs_pane.ui:34
 msgid "Show menuitem to toggle submission"
-msgstr "Visa menypost för att växla inskickande"
+msgstr "Visa ett menyalternativ för att slå på eller av rapporteringen"
 
 #: ../plugins/audioscrobbler/asprefs_pane.ui:51
 msgid "Submit streamed tracks (e.g. DAAP, Shoutcast radio etc.)"
 msgstr ""
+"Skicka även lyssningshistorik för strömmade spår (t.ex. från DAAP eller "
+"Shoutcast-radio)"
 
 #: ../plugins/audioscrobbler/asprefs_pane.ui:70
 msgid "Username:"
@@ -4029,23 +4047,23 @@ msgstr "Lösenord:"
 
 #: ../plugins/audioscrobbler/asprefs_pane.ui:143
 msgid "_Verify Login Data"
-msgstr ""
+msgstr "_Kontrollera inloggningsuppgifterna"
 
 #: ../plugins/bpm/bpm.ui:42
 msgid "Apply BPM"
-msgstr ""
+msgstr "Använd uppmätt tempo"
 
 #: ../plugins/bpm/bpm_prefs.ui:12
 msgid "Enable confirmation dialog after manually setting bpm"
-msgstr ""
+msgstr "Be om bekräftelse när tempot ställs in manuellt"
 
 #: ../plugins/bpm/msg.ui:7
 msgid "Set BPM?"
-msgstr ""
+msgstr "Ange tempo?"
 
 #: ../plugins/bpm/msg.ui:63
 msgid "Set autodetected BPM on %s?"
-msgstr ""
+msgstr "Ange det automatiskt uppmätta tempot för ”%s”?"
 
 #: ../plugins/bpm/msg.ui:78 ../plugins/bpm/msg.ui:94 ../plugins/bpm/msg.ui:110
 msgid "0"
@@ -4077,27 +4095,23 @@ msgstr "WavPack"
 
 #: ../plugins/cd/cdprefs_pane.ui:56
 msgid "Fetch metadata from internet servers"
-msgstr ""
+msgstr "Hämta metadata från servrar på internet"
 
 #: ../plugins/cd/cdprefs_pane.ui:69
 msgid "Disc metadata"
-msgstr ""
+msgstr "Skivans metadata"
 
 #: ../plugins/cd/cdprefs_pane.ui:101
-#, fuzzy
-#| msgid "Format"
 msgid "Format: "
-msgstr "Format"
+msgstr "Format: "
 
 #: ../plugins/cd/cdprefs_pane.ui:131
-#, fuzzy
-#| msgid "Import quality: "
 msgid "Quality: "
-msgstr "Importkvalitet: "
+msgstr "Kvalitet: "
 
 #: ../plugins/cd/cdprefs_pane.ui:160
 msgid "Path: "
-msgstr ""
+msgstr "Sökväg: "
 
 #: ../plugins/cd/cdprefs_pane.ui:201
 #: ../plugins/minimode/minimode_preferences.ui:131
@@ -4105,33 +4119,33 @@ msgid ""
 "Every tag can be used with <b>$tag</b> or <b>${tag}</b>. Internal tags like "
 "<b>$__length</b> need to be specified with two leading underscores."
 msgstr ""
+"Alla taggar kan anges som <b>$tag</b> eller <b>${tag}</b>. Interna taggar "
+"som <b>$__length</b> måste börja med två understreck."
 
 #: ../plugins/cd/cdprefs_pane.ui:218
-#, fuzzy
-#| msgid "Importing tracks"
 msgid "Import tracks to disk"
-msgstr "Importerar spår"
+msgstr "Importera spår till disk"
 
 #. Window title
 #: ../plugins/console/console_window.ui:8
 msgid "Simple Console"
-msgstr "Enkel Konsol"
+msgstr "Enkel konsol"
 
 #: ../plugins/customcollectionorders/cco_pane.ui:51
 msgid "Custom orders"
-msgstr ""
+msgstr "Egna sorteringsordningar"
 
 #: ../plugins/customcollectionorders/cco_pane.ui:77
 msgid "Add _Order"
-msgstr ""
+msgstr "Lägg till _sorteringsordning"
 
 #: ../plugins/daapclient/daapclient_prefs.ui:12
 msgid "Show IPv6 servers"
-msgstr "Visa IPv6 servrar"
+msgstr "Visa IPv6-servrar"
 
 #: ../plugins/daapclient/daapclient_prefs.ui:27
 msgid "Remember recent DAAP servers"
-msgstr ""
+msgstr "Kom ihåg senast använda DAAP-servrar"
 
 #: ../plugins/daapserver/daapserver_prefs.ui:21
 msgid "Server name:"
@@ -4147,7 +4161,7 @@ msgstr "Port:"
 
 #: ../plugins/daapserver/daapserver_prefs.ui:90
 msgid "Server enabled"
-msgstr "Server aktiverad"
+msgstr "Servern är aktiverad"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:35
 msgid "Top left"
@@ -4167,15 +4181,15 @@ msgstr "Nederst till höger"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:61
 msgid "Note: Desktop Cover positioning is not supported on Wayland."
-msgstr ""
+msgstr "Obs! Wayland stöder inte placering av skivomslag på skrivbordet."
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:74
 msgid "Anchor:"
-msgstr "Ankare:"
+msgstr "Förankringspunkt:"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:106
 msgid "X offset:"
-msgstr "X-offset:"
+msgstr "Förskjutning i x-led:"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:134
 #: ../plugins/desktopcover/desktopcover_preferences.ui:173
@@ -4185,7 +4199,7 @@ msgstr "bildpunkter"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:147
 msgid "Y offset:"
-msgstr "Y-offset:"
+msgstr "Förskjutning i y-led:"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:183
 msgid "Override cover size"
@@ -4201,7 +4215,7 @@ msgstr "Använd toning"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:255
 msgid "Fading duration:"
-msgstr "Varaktighet för toning:"
+msgstr "Toningstid:"
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:280
 msgid "ms"
@@ -4209,19 +4223,19 @@ msgstr "ms"
 
 #: ../plugins/developer/developer_window.ui:21
 msgid "Exaile Developer Tools"
-msgstr "Exaile Utvecklarverktyg"
+msgstr "Utvecklarverktyg för Exaile"
 
 #: ../plugins/developer/developer_window.ui:75
 msgid "Count"
-msgstr ""
+msgstr "Antal"
 
 #: ../plugins/developer/developer_window.ui:106
 msgid "Filter event types"
-msgstr ""
+msgstr "Filtrera händelsetyper"
 
 #: ../plugins/developer/developer_window.ui:156
 msgid "Events"
-msgstr ""
+msgstr "Händelser"
 
 #: ../plugins/equalizer/equalizer.ui:123
 #: ../plugins/multialarmclock/malrmclk.ui:94
@@ -4235,7 +4249,7 @@ msgstr "_Ta bort"
 
 #: ../plugins/equalizer/equalizer.ui:206
 msgid "pre"
-msgstr "för"
+msgstr "Förförst."
 
 #: ../plugins/equalizer/equalizer.ui:356
 msgid "29"
@@ -4263,45 +4277,43 @@ msgstr "947"
 
 #: ../plugins/equalizer/equalizer.ui:518
 msgid "1.9K"
-msgstr "1,9K"
+msgstr "1,9k"
 
 #: ../plugins/equalizer/equalizer.ui:545
 msgid "3.8K"
-msgstr "3,8K"
+msgstr "3,8k"
 
 #: ../plugins/equalizer/equalizer.ui:572
 msgid "7.5K"
-msgstr "7,5K"
+msgstr "7,5k"
 
 #: ../plugins/equalizer/equalizer.ui:599
 msgid "15K"
-msgstr "15K"
+msgstr "15k"
 
 #: ../plugins/grouptagger/gt_import.ui:19
-#, fuzzy
 msgid "Import Tags"
-msgstr "Importera"
+msgstr "Importera taggar"
 
 #: ../plugins/grouptagger/gt_import.ui:55
 msgid "Import"
 msgstr "Importera"
 
 #: ../plugins/grouptagger/gt_import.ui:81
-#, fuzzy
 msgid "Current Groups"
-msgstr "Aktuell låt"
+msgstr "Befintliga grupper"
 
 #: ../plugins/grouptagger/gt_import.ui:93
 msgid "New Groups"
-msgstr ""
+msgstr "Nya grupper"
 
 #: ../plugins/grouptagger/gt_import.ui:119
 msgid "Import Type:"
-msgstr "Import typ:"
+msgstr "Typ av import:"
 
 #: ../plugins/grouptagger/gt_import.ui:129
 msgid "Merge"
-msgstr ""
+msgstr "Slå ihop"
 
 #: ../plugins/grouptagger/gt_import.ui:144
 msgid "Replace"
@@ -4309,25 +4321,23 @@ msgstr "Ersätt"
 
 #: ../plugins/grouptagger/gt_mass.ui:35
 msgid "Mass Rename/Delete Tags"
-msgstr ""
+msgstr "Byt namn på eller ta bort flera taggar"
 
 #: ../plugins/grouptagger/gt_mass.ui:99
 msgid "If empty, matches all tracks"
-msgstr ""
+msgstr "Lämna fältet tomt för att söka bland alla spår"
 
 #: ../plugins/grouptagger/gt_mass.ui:101
-#, fuzzy
 msgid "Search Tag"
-msgstr "Sök: "
+msgstr "Sök efter tagg"
 
 #: ../plugins/grouptagger/gt_mass.ui:112
 msgid "Use the empty string to delete the tag"
-msgstr ""
+msgstr "Lämna fältet tomt för att ta bort taggen"
 
 #: ../plugins/grouptagger/gt_mass.ui:114
-#, fuzzy
 msgid "Replace Tag"
-msgstr "Ersätt nuvarande"
+msgstr "Ersätt med"
 
 #: ../plugins/grouptagger/gt_mass.ui:219
 msgid "0 tracks found"
@@ -4335,29 +4345,31 @@ msgstr "0 spår hittades"
 
 #: ../plugins/grouptagger/gt_prefs.ui:41
 msgid "Group/categories font:"
-msgstr ""
+msgstr "Typsnitt för grupper och kategorier:"
 
 #: ../plugins/grouptagger/gt_prefs.ui:86
 msgid "Categorization tag name"
-msgstr ""
+msgstr "Tagg för kategorisering"
 
 #: ../plugins/grouptagger/gt_prefs.ui:97
 msgid ""
 "'grouping' and 'comment' are probably the best supported choices. Other "
 "choices may only work with certain file formats."
 msgstr ""
+"”grouping” och ”comment” har troligen bredast stöd. Andra taggar kan vara "
+"begränsade till vissa filformat."
 
 #: ../plugins/history/history_preferences.ui:18
 msgid "Persist history after player exits"
-msgstr ""
+msgstr "Behåll historiken när spelaren avslutas"
 
 #: ../plugins/history/history_preferences.ui:36
 msgid "History length:"
-msgstr ""
+msgstr "Historikens längd:"
 
 #: ../plugins/ipconsole/ipconsole_prefs.ui:23
 msgid "Terminal opacity:"
-msgstr "Terminalopacitet:"
+msgstr "Terminalens opacitet:"
 
 #: ../plugins/ipconsole/ipconsole_prefs.ui:49
 msgid "Font:"
@@ -4372,13 +4384,12 @@ msgid "Background Color:"
 msgstr "Bakgrundsfärg:"
 
 #: ../plugins/ipconsole/ipconsole_prefs.ui:121
-#, fuzzy
 msgid "Launch IPython console when Exaile starts"
-msgstr "IPython-konsoll - Exaile"
+msgstr "Öppna IPython-konsolen när Exaile startar"
 
 #: ../plugins/lastfmlove/lastfmlove_preferences.ui:63
 msgid "_Request Access Permission"
-msgstr ""
+msgstr "_Begär åtkomst"
 
 #. TRANSLATORS: Get the link title from the Last.fm page title
 #: ../plugins/lastfmlove/lastfmlove_preferences.ui:95
@@ -4388,6 +4399,10 @@ msgid ""
 "you have entered these, <b>request access permission</b> and confirm to "
 "complete the setup."
 msgstr ""
+"Gå till <b><a href=\"http://www.last.fm/api/account\">ditt API-konto</a></b> "
+"för att hämta en <b>API-nyckel</b> och en <b>hemlig nyckel</b>. Ange båda "
+"här. Välj sedan <b>Begär åtkomst</b> och bekräfta för att slutföra "
+"inställningarna."
 
 #. TRANSLATORS: Minimode window decoration option
 #: ../plugins/minimode/minimode_preferences.ui:15
@@ -4404,14 +4419,16 @@ msgid ""
 "The order of controls can be changed by simply dragging them up or down. (Or "
 "press Alt+Up/Down.)"
 msgstr ""
+"Dra reglagen uppåt eller nedåt för att ändra ordningen. Du kan också trycka "
+"på Alt+uppåtpil eller Alt+nedåtpil."
 
 #: ../plugins/minimode/minimode_preferences.ui:84
 msgid "Controls"
-msgstr ""
+msgstr "Reglage"
 
 #: ../plugins/minimode/minimode_preferences.ui:149
 msgid "Track Title Format"
-msgstr ""
+msgstr "Format för spårtitlar"
 
 #: ../plugins/minimode/minimode_preferences.ui:165
 msgid "Always on top"
@@ -4419,7 +4436,7 @@ msgstr "Alltid överst"
 
 #: ../plugins/minimode/minimode_preferences.ui:179
 msgid "Show in tasklist"
-msgstr "Visa i uppgiftlista"
+msgstr "Visa i fönsterlistan"
 
 #: ../plugins/minimode/minimode_preferences.ui:193
 msgid "Show on all desktops"
@@ -4439,27 +4456,27 @@ msgstr "Alternativ"
 
 #: ../plugins/moodbar/prefs.ui:11
 msgid "Waveform view"
-msgstr ""
+msgstr "Visa vågform"
 
 #: ../plugins/moodbar/prefs.ui:25
 msgid "Color tint"
-msgstr ""
+msgstr "Färgton"
 
 #: ../plugins/multialarmclock/malrmclk.ui:59
 msgid "<b>Alarms</b>"
-msgstr "<b>Alarm</b>"
+msgstr "<b>Larm</b>"
 
 #: ../plugins/multialarmclock/malrmclk.ui:136
 msgid "<b>Playback</b>"
-msgstr ""
+msgstr "<b>Uppspelning</b>"
 
 #: ../plugins/multialarmclock/malrmclk.ui:147
 msgid "Restart playlist"
-msgstr "Starta om spellista"
+msgstr "Starta om spellistan"
 
 #: ../plugins/multialarmclock/malrmclk.ui:161
 msgid "Enable volume fade-in"
-msgstr ""
+msgstr "Höj volymen gradvis"
 
 #. Audio settings for alarm
 #: ../plugins/multialarmclock/malrmclk.ui:178
@@ -4468,19 +4485,19 @@ msgstr "<b>Ljud</b>"
 
 #: ../plugins/multialarmclock/malrmclk.ui:192
 msgid "Fade start volume:"
-msgstr ""
+msgstr "Startvolym:"
 
 #: ../plugins/multialarmclock/malrmclk.ui:233
 msgid "Fade stop volume:"
-msgstr ""
+msgstr "Slutvolym:"
 
 #: ../plugins/multialarmclock/malrmclk.ui:272
 msgid "Fade Increment:"
-msgstr ""
+msgstr "Volymökning per steg:"
 
 #: ../plugins/multialarmclock/malrmclk.ui:297
 msgid "Fade Time:"
-msgstr ""
+msgstr "Tid för intoning:"
 
 #: ../plugins/notify/notifyprefs_pane.ui:12
 msgid "Resize displayed covers"
@@ -4488,7 +4505,7 @@ msgstr "Ändra storlek på visade omslag"
 
 #: ../plugins/notify/notifyprefs_pane.ui:33
 msgid "Display"
-msgstr "Visa"
+msgstr "Visning"
 
 #: ../plugins/notify/notifyprefs_pane.ui:61
 msgid "Icons"
@@ -4500,21 +4517,19 @@ msgstr "Använd omslagsbilder som ikoner"
 
 #: ../plugins/notify/notifyprefs_pane.ui:89
 msgid "Use media icons for pause, stop and resume"
-msgstr "Använd mediaikoner för pause, stopp och återuppta"
+msgstr "Använd medieikoner för paus, stopp och fortsatt uppspelning"
 
 #: ../plugins/notify/notifyprefs_pane.ui:104
-#, fuzzy
-#| msgid "On playback start, pause or stop"
 msgid "On playback pause, resume and stop"
-msgstr "Vid start, pause och stopp av uppspelning"
+msgstr "När uppspelningen pausas, återupptas eller stoppas"
 
 #: ../plugins/notify/notifyprefs_pane.ui:119
 msgid "On tray icon hover"
-msgstr "Vid fokusering av notifieringsikon"
+msgstr "När pekaren hålls över ikonen i systembrickan"
 
 #: ../plugins/notify/notifyprefs_pane.ui:134
 msgid "When main window is focused"
-msgstr "När huvudfönstret är fokuserat"
+msgstr "När huvudfönstret har fokus"
 
 #: ../plugins/osd/osd_preferences.ui:69
 msgid ""
@@ -4523,57 +4538,61 @@ msgid ""
 "<a href=\"https://developer.gnome.org/pango/stable/"
 "PangoMarkupFormat.html\">Pango Text Attribute Markup</a> is supported."
 msgstr ""
+"Alla taggar kan anges som <b>$tag</b> eller <b>${tag}</b>. Interna taggar "
+"som <b>$__length</b> måste börja med två understreck.\n"
+"<a href=\"https://developer.gnome.org/pango/stable/PangoMarkupFormat.html\">"
+"Pangos märkspråk för textformatering</a> kan användas."
 
 #: ../plugins/osd/osd_preferences.ui:87
 msgid "Display Format"
-msgstr ""
+msgstr "Visningsformat"
 
 #: ../plugins/osd/osd_preferences.ui:106
 msgid "Display duration:"
-msgstr ""
+msgstr "Visningstid:"
 
 #: ../plugins/osd/osd_preferences.ui:142
 msgid "Background:"
-msgstr ""
+msgstr "Bakgrund:"
 
 #: ../plugins/osd/osd_preferences.ui:166
 msgid "Border radius:"
-msgstr ""
+msgstr "Hörnradie:"
 
 #: ../plugins/osd/osd_preferences.ui:188
 msgid "Show progress bar"
-msgstr ""
+msgstr "Visa förloppsindikator"
 
 #: ../plugins/osd/osd_preferences.ui:271
 msgid ""
 "As long as this preferences page is open, you can move and resize the OSD."
 msgstr ""
+"Så länge den här inställningssidan är öppen kan du flytta skärmtexten och "
+"ändra dess storlek."
 
 #: ../plugins/playlistanalyzer/analyzer.ui:73
 msgid "Presets"
-msgstr ""
+msgstr "Förinställningar"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:199
-#, fuzzy
 msgid "<none selected>"
-msgstr "%d markerad"
+msgstr "<inget valt>"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:420
 msgid "Select analysis"
-msgstr ""
+msgstr "Välj analys"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:438
-#, fuzzy
 msgid "Playlist(s) to analyze"
-msgstr "Spellisteknapp"
+msgstr "Spellistor att analysera"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:490
 msgid "Output Title"
-msgstr ""
+msgstr "Titel på resultatet"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:501
 msgid "Defaults to the playlist name"
-msgstr ""
+msgstr "Spellistans namn används som standard"
 
 #: ../plugins/playlistanalyzer/analyzer.ui:522
 msgid "_Generate!"
@@ -4584,47 +4603,44 @@ msgid "Generate"
 msgstr "Generera"
 
 #: ../plugins/podcasts/podcasts.ui:18
-#, fuzzy
-#| msgid "Add Podcast"
 msgid "_Add Podcast"
-msgstr "Lägg till poddsändning"
+msgstr "_Lägg till poddsändning"
 
 #: ../plugins/previewdevice/previewprefs.ui:103
-#, fuzzy
-#| msgid "Fading duration:"
 msgid "Fade duration:"
-msgstr "Varaktighet för toning:"
+msgstr "Toningstid:"
 
 #: ../plugins/previewdevice/previewprefs.ui:143
-#, fuzzy
-#| msgid "Crossfade duration (ms):"
 msgid "Crossfade duration:"
-msgstr "Korstoningslängd (ms):"
+msgstr "Tid för korstoning:"
 
 #: ../plugins/previewdevice/previewprefs.ui:223
 msgid "Audio Device:"
-msgstr "Ljud enhet:"
+msgstr "Ljudenhet:"
 
 #: ../plugins/quickbuttons/qb_prefs.ui:72
 msgid "Delay between tracks (in seconds)"
-msgstr ""
+msgstr "Paus mellan spåren (i sekunder)"
 
 #: ../plugins/quickbuttons/qb_prefs.ui:87
 msgid "Equalizer (depends on Equalizer Plugin)"
-msgstr ""
+msgstr "Equalizer (kräver insticksmodulen Equalizer)"
 
 #: ../plugins/quickbuttons/qb_prefs.ui:115
 msgid "Select preview audio device (depends on previewdevice plugin)"
 msgstr ""
+"Välj ljudenhet för förhandslyssning (kräver insticksmodulen previewdevice)"
 
 #. Prefer to use ReplayGain's album correction instead of track correction if possible. If unchecked, track correction will be preferred instead.
 #: ../plugins/replaygain/replaygainprefs_pane.ui:24
 msgid "Prefer per-album correction"
-msgstr "Föredra per-album-korrektion"
+msgstr "Föredra volymjustering per album"
 
 #: ../plugins/replaygain/replaygainprefs_pane.ui:28
 msgid "Prefer ReplayGain's per-album correction over per-track correction."
-msgstr "Föredra ReplayGains per-album-korrektion framför per-spår-korrektion."
+msgstr ""
+"Använd helst ReplayGains volymjustering för hela albumet i stället för "
+"justeringen för enskilda spår."
 
 #. Prevents clipping of audio due to amplification.
 #: ../plugins/replaygain/replaygainprefs_pane.ui:39
@@ -4633,45 +4649,41 @@ msgstr "Använd klippskydd"
 
 #: ../plugins/replaygain/replaygainprefs_pane.ui:43
 msgid "Protect against noise caused by over-amplification"
-msgstr "Skydda mot dåligt ljud orsakat av över-förstärkning"
+msgstr "Skydda mot störningar som uppstår vid för kraftig förstärkning"
 
 #. This is an additional amplification applied to all files prior to correction.
 #: ../plugins/replaygain/replaygainprefs_pane.ui:56
-#, fuzzy
-#| msgid "Additional amplification (dB):"
 msgid "Additional amplification:"
-msgstr "Ytterligare förstärkning (dB):"
+msgstr "Extra förstärkning:"
 
 #. This is the fallback correction for files that don't contain ReplayGain information.
 #: ../plugins/replaygain/replaygainprefs_pane.ui:90
-#, fuzzy
-#| msgid "Fallback correction level (dB):"
 msgid "Fallback correction level:"
-msgstr "Korrektionsnivå (dB) för räddningsmetod:"
+msgstr "Justering när ReplayGain-värde saknas:"
 
 #: ../plugins/screensaverpause/prefs.ui:12
 msgid "Unpause when screensaver ends"
-msgstr ""
+msgstr "Återuppta uppspelningen när skärmsläckaren avslutas"
 
 #: ../plugins/shutdown/shutdown_preferences.ui:20
 msgid "Timeout (in s):"
-msgstr ""
+msgstr "Tidsgräns (i sekunder):"
 
 #: ../plugins/shutdown/shutdown_preferences.ui:48
 msgid "Activate \"Close Exaile after Playback\" automatically"
-msgstr ""
+msgstr "Aktivera ”Avsluta Exaile efter uppspelning” automatiskt"
 
 #: ../plugins/streamripper/streamripper.ui:15
 msgid "Save location:"
-msgstr "Plats att spara:"
+msgstr "Spara i:"
 
 #: ../plugins/streamripper/streamripper.ui:39
 msgid "Relay port:"
-msgstr "Relä-port:"
+msgstr "Reläport:"
 
 #: ../plugins/streamripper/streamripper.ui:60
 msgid "Rip to single file"
-msgstr "Rippa till enstaka fil"
+msgstr "Spela in till en enda fil"
 
 #: ../plugins/streamripper/streamripper.ui:74
 msgid "Delete incomplete files"
@@ -4684,6 +4696,8 @@ msgstr "Språk:"
 #: ../plugins/wikipedia/data/preferences.ui:30
 msgid "Shortcode of the Wikipedia language version (en, de, fr, ...)"
 msgstr ""
+"Språkkod för den språkversion av Wikipedia som ska användas (sv, en, de, fr "
+"…)"
 
 #: ../plugins/wikipedia/data/wikipanel.ui:24
 #: ../plugins/wikipedia/data/wikipanel.ui:25
@@ -4700,11 +4714,11 @@ msgstr "Framåt"
 
 #: ../plugins/abrepeat/PLUGININFO:3
 msgid "A-B Repeat"
-msgstr "A-B upprepning"
+msgstr "A–B-upprepning"
 
 #: ../plugins/abrepeat/PLUGININFO:4
 msgid "Continuously repeats a segment of a track."
-msgstr "Upprepar kontinuerligt en del av ett spår."
+msgstr "Upprepar en del av ett spår tills du stänger av funktionen."
 
 #: ../plugins/abrepeat/PLUGININFO:5 ../plugins/equalizer/PLUGININFO:5
 #: ../plugins/karaoke/PLUGININFO:5 ../plugins/mono/PLUGININFO:5
@@ -4713,24 +4727,15 @@ msgid "Effect"
 msgstr "Effekt"
 
 #: ../plugins/alarmclock/PLUGININFO:4
-#, fuzzy
-#| msgid ""
-#| "Plays music at a specific time.\n"
-#| "\n"
-#| "Note that when the specified time arrives, Exaile will just act like you "
-#| "pressed the play button, so be sure you have the music you want to hear "
-#| "in your playlist"
 msgid ""
 "Plays music at a specific time.\n"
 "\n"
 "Note that when the specified time arrives, Exaile will play the songs in the "
 "queue."
 msgstr ""
-"Spelar musik på en särskild tidpunkt.\n"
+"Spelar musik vid en viss tidpunkt.\n"
 "\n"
-"Observera att när den angivna tiden kommer, kommer Exaile reagera precis som "
-"om du tryckte på Play-knappen, så se till att du har musiken du vill lyssna "
-"på i din spellista"
+"När den angivna tiden är inne spelar Exaile upp låtarna i kön."
 
 #: ../plugins/alarmclock/PLUGININFO:5 ../plugins/bookmarks/PLUGININFO:5
 #: ../plugins/bpm/PLUGININFO:5 ../plugins/history/PLUGININFO:5
@@ -4746,23 +4751,23 @@ msgid ""
 "\n"
 "To be able to use this plugin, an AWS API key and secret key are required."
 msgstr ""
-"Söker på Amazon efter omslag\n"
+"Söker efter skivomslag på Amazon.\n"
 "\n"
-"För att kunna använda denna insticksmodul krävs en nyckel till AWS API och "
-"ett lösenord."
+"För att använda insticksmodulen behöver du en API-nyckel för AWS och "
+"tillhörande hemlig nyckel."
 
 #: ../plugins/audioscrobbler/PLUGININFO:4
 msgid ""
 "Submits listening information to Last.fm and similar services supporting "
 "AudioScrobbler"
 msgstr ""
-"Skickar in låtinformation  till Last.fm och liknande tjänster som har stöd "
-"för AudioScrobbler"
+"Skickar information om vad du lyssnar på till Last.fm och liknande tjänster "
+"med stöd för AudioScrobbler"
 
 #: ../plugins/audioscrobbler/PLUGININFO:5 ../plugins/currentsong/PLUGININFO:5
 #: ../plugins/notify/PLUGININFO:5 ../plugins/osd/PLUGININFO:5
 msgid "Notifications"
-msgstr ""
+msgstr "Aviseringar"
 
 #: ../plugins/bookmarks/PLUGININFO:3
 msgid "Bookmarks"
@@ -4770,13 +4775,17 @@ msgstr "Bokmärken"
 
 #: ../plugins/bookmarks/PLUGININFO:4
 msgid "Allows saving/resuming bookmark positions in audio files."
-msgstr "Möjliggör att spara och fortsätta från punkter i ljudfiler."
+msgstr ""
+"Låter dig spara bokmärken i ljudfiler och återuppta uppspelningen därifrån."
 
 #: ../plugins/bpm/PLUGININFO:4
 msgid ""
 "Provides a manual BPM counter, and BPM autodetection when the bpmdetect "
 "plugin from gst-plugins-bad is installed"
 msgstr ""
+"Låter dig mäta tempot i slag per minut (BPM) manuellt. Om insticksmodulen "
+"bpmdetect från gst-plugins-bad är installerad kan tempot även mätas "
+"automatiskt."
 
 #: ../plugins/cd/PLUGININFO:3
 msgid "CD Playback"
@@ -4791,6 +4800,11 @@ msgid ""
 "Requires python-libdiscid (%s) and python-musicbrainzngs (%s) to look up "
 "tags."
 msgstr ""
+"Lägger till stöd för att spela upp ljud-cd-skivor.\n"
+"\n"
+"UDisks2 krävs för att upptäcka skivor automatiskt.\n"
+"För att hämta taggar krävs python-libdiscid (%s) och python-musicbrainzngs "
+"(%s)."
 
 #: ../plugins/cd/PLUGININFO:5 ../plugins/massstorage/PLUGININFO:5
 msgid "Devices"
@@ -4802,7 +4816,7 @@ msgstr "Enkel konsol"
 
 #: ../plugins/console/PLUGININFO:4
 msgid "Simple console to interact with the Exaile API"
-msgstr ""
+msgstr "Enkel konsol där du kan använda Exailes API"
 
 #: ../plugins/console/PLUGININFO:5 ../plugins/developer/PLUGININFO:5
 #: ../plugins/helloworld/PLUGININFO:5 ../plugins/ipconsole/PLUGININFO:5
@@ -4814,30 +4828,26 @@ msgid "Current Song in Pidgin"
 msgstr "Aktuell låt i Pidgin"
 
 #: ../plugins/currentsong/PLUGININFO:4
-#, fuzzy
-#| msgid ""
-#| "Sets the currently playing status in Pidgin. Check the Pidgin FAQ to find "
-#| "out the suppported services."
 msgid ""
 "Sets the currently playing status in Pidgin. Check the Pidgin FAQ to find "
 "out the supported services."
 msgstr ""
-"Ställer in spelar nu-status i Pidgin. Läs Pidgins FAQ för att se vilka "
-"tjänster som stöds."
+"Visar i din Pidgin-status vilken låt du lyssnar på. I Pidgins vanliga frågor "
+"kan du se vilka tjänster som stöds."
 
 #: ../plugins/customcollectionorders/PLUGININFO:3
 msgid "Custom Collection Orders"
-msgstr ""
+msgstr "Egna sorteringsordningar för samlingen"
 
 #: ../plugins/customcollectionorders/PLUGININFO:4
 msgid "Users can add custom order to the collection panel"
-msgstr ""
+msgstr "Låter dig lägga till egna sorteringsordningar i samlingspanelen"
 
 #: ../plugins/customcollectionorders/PLUGININFO:5
 #: ../plugins/desktopcover/PLUGININFO:5 ../plugins/mainmenubutton/PLUGININFO:5
 #: ../plugins/minimode/PLUGININFO:5 ../plugins/moodbar/PLUGININFO:5
 msgid "GUI"
-msgstr "GUI"
+msgstr "Grafiskt gränssnitt"
 
 #: ../plugins/daapclient/PLUGININFO:4
 msgid ""
@@ -4846,28 +4856,28 @@ msgid ""
 "Requires: spydaap\n"
 "Optional: python-zeroconf"
 msgstr ""
+"Ger åtkomst till musik som delas via DAAP med hjälp av biblioteket spydaap. "
+"Med python-zeroconf kan delade musiksamlingar också upptäckas automatiskt.\n"
+"Kräver: spydaap\n"
+"Valfritt: python-zeroconf"
 
 #: ../plugins/daapclient/PLUGININFO:5 ../plugins/daapserver/PLUGININFO:5
 #: ../plugins/icecast/PLUGININFO:5 ../plugins/librivox/PLUGININFO:5
 #: ../plugins/podcasts/PLUGININFO:5 ../plugins/somafm/PLUGININFO:5
 msgid "Media Sources"
-msgstr "Mediakällor"
+msgstr "Mediekällor"
 
 #: ../plugins/daapserver/PLUGININFO:4
-#, fuzzy, python-format
-#| msgid ""
-#| "This plugin integrates spydaap (%s) into Exaile so a collection can be "
-#| "shared over DAAP."
+#, python-format
 msgid ""
 "This plugin integrates Spydaap (%s) into Exaile, so that a collection can be "
 "shared over DAAP."
 msgstr ""
-"Den här insticksmodulen integrerar spydaap (%s) med Exaile så att en samling "
-"kan delas över DAAP."
+"Integrerar Spydaap (%s) i Exaile så att du kan dela din samling via DAAP."
 
 #: ../plugins/desktopcover/PLUGININFO:4
 msgid "Displays the current album cover on the desktop"
-msgstr "Visar den aktuella omslagsbilden för albumet på skrivbordet"
+msgstr "Visar det aktuella skivomslaget på skrivbordet"
 
 #: ../plugins/developer/PLUGININFO:3
 msgid "Developer"
@@ -4875,25 +4885,27 @@ msgstr "Utvecklare"
 
 #: ../plugins/developer/PLUGININFO:4
 msgid "Provides diagnostic information for Exaile developers"
-msgstr ""
+msgstr "Visar diagnostikinformation för Exailes utvecklare"
 
 #: ../plugins/equalizer/PLUGININFO:4
 msgid "A 10-band equalizer"
-msgstr "En 10-bands equalizer"
+msgstr "En equalizer med tio frekvensband"
 
 #: ../plugins/grouptagger/PLUGININFO:3
 msgid "Group Tagger"
-msgstr ""
+msgstr "Grupptaggning"
 
 #: ../plugins/grouptagger/PLUGININFO:4
 msgid ""
 "Facilitates categorizing your music by managing the grouping/category tag in "
 "audio files"
 msgstr ""
+"Gör det lättare att kategorisera musik genom att hantera taggen för grupp "
+"eller kategori i ljudfilerna"
 
 #: ../plugins/grouptagger/PLUGININFO:5 ../plugins/lastfmlove/PLUGININFO:5
 msgid "Tagging"
-msgstr ""
+msgstr "Taggning"
 
 #: ../plugins/helloworld/PLUGININFO:3
 msgid "Hello World"
@@ -4902,16 +4914,15 @@ msgstr "Hej världen"
 #: ../plugins/helloworld/PLUGININFO:4
 msgid "A simple plugin for testing the basic plugin system"
 msgstr ""
-"En enkel insticksmodul för att testa det grundläggande systemet för "
-"insticksmoduler"
+"En enkel insticksmodul för att testa hur Exailes insticksmoduler fungerar"
 
 #: ../plugins/inhibitsuspend/PLUGININFO:3
 msgid "Inhibit Suspend"
-msgstr ""
+msgstr "Förhindra viloläge"
 
 #: ../plugins/inhibitsuspend/PLUGININFO:4
 msgid "Prevents User Session from suspending while music is playing"
-msgstr ""
+msgstr "Förhindrar att datorn går in i viloläge medan musik spelas"
 
 #: ../plugins/ipconsole/PLUGININFO:4
 msgid "Provides an IPython console that can be used to manipulate Exaile."
@@ -4929,7 +4940,7 @@ msgstr "Tar bort röster från ljudet"
 
 #: ../plugins/keybinder/PLUGININFO:2
 msgid "Keybinder-based multimedia keys"
-msgstr ""
+msgstr "Multimediatangenter via Keybinder"
 
 #: ../plugins/keybinder/PLUGININFO:4
 msgid ""
@@ -4937,11 +4948,14 @@ msgid ""
 "\n"
 "Requires: libkeybinder3 and its typelib file"
 msgstr ""
+"Ger stöd för multimediatangenter via libkeybinder3.\n"
+"\n"
+"Kräver libkeybinder3 och tillhörande typelib-fil."
 
 #: ../plugins/keybinder/PLUGININFO:5 ../plugins/mpris2/PLUGININFO:5
 #: ../plugins/winmmkeys/PLUGININFO:5
 msgid "External Control"
-msgstr ""
+msgstr "Extern styrning"
 
 #: ../plugins/lastfmcovers/PLUGININFO:3
 msgid "Last.fm Covers"
@@ -4957,11 +4971,11 @@ msgstr "Dynamiska Last.fm-spellistor"
 
 #: ../plugins/lastfmdynamic/PLUGININFO:4
 msgid "The Last.fm backend for dynamic playlists"
-msgstr "Bakänden Last.fm för dynamiska spellistor"
+msgstr "Använder Last.fm för att skapa dynamiska spellistor"
 
 #: ../plugins/lastfmdynamic/PLUGININFO:5
 msgid "Dynamic Playlists"
-msgstr "Dynamiska Spellistor"
+msgstr "Dynamiska spellistor"
 
 #: ../plugins/lastfmlove/PLUGININFO:4
 msgid ""
@@ -4971,6 +4985,13 @@ msgid ""
 "\n"
 "Depends on the plugin \"AudioScrobbler\" for username and password."
 msgstr ""
+"Visar vilka spår du har markerat som favoriter och låter dig lägga till "
+"fler.\n"
+"\n"
+"Ange en giltig API-nyckel och tillhörande hemlig nyckel i insticksmodulens "
+"inställningar.\n"
+"\n"
+"Användarnamnet och lösenordet hämtas från insticksmodulen AudioScrobbler."
 
 #: ../plugins/librivox/PLUGININFO:3
 msgid "Librivox"
@@ -4990,27 +5011,27 @@ msgstr ""
 
 #: ../plugins/mainmenubutton/PLUGININFO:3
 msgid "Main Menu Button"
-msgstr ""
+msgstr "Knapp för huvudmenyn"
 
 #: ../plugins/mainmenubutton/PLUGININFO:4
 msgid "Moves the main menu into a button on top of the panels."
-msgstr ""
+msgstr "Samlar huvudmenyn under en knapp ovanför panelerna."
 
 #: ../plugins/massstorage/PLUGININFO:3
 msgid "USB Mass Storage Media Player Support"
-msgstr "USB-stöd för masslagrings-mediaspelare"
+msgstr "Stöd för bärbara spelare med USB-masslagring"
 
 #: ../plugins/massstorage/PLUGININFO:4
 msgid ""
 "Support for accessing portable media players using the USB Mass Storage "
 "protocol"
 msgstr ""
-"Stöd för tillgång till portabla mediaspelare som använder USB-protokollet "
-"för masslagring"
+"Ger åtkomst till bärbara mediespelare som använder protokollet för USB-"
+"masslagring"
 
 #: ../plugins/minimode/PLUGININFO:4
 msgid "Compact mode for Exaile with a configurable interface"
-msgstr "Kompakt läge för Exaile med ett konfigurerbart utseende"
+msgstr "Kompakt läge för Exaile med ett anpassningsbart gränssnitt"
 
 #: ../plugins/mono/PLUGININFO:3
 msgid "Mono"
@@ -5018,7 +5039,7 @@ msgstr "Mono"
 
 #: ../plugins/mono/PLUGININFO:4
 msgid "Downmixes audio to one channel."
-msgstr ""
+msgstr "Mixar ned ljudet till en kanal."
 
 #: ../plugins/moodbar/PLUGININFO:4
 msgid ""
@@ -5026,6 +5047,9 @@ msgid ""
 "\n"
 "Requires: moodbar"
 msgstr ""
+"Visar ett färgdiagram längs spårets tidslinje.\n"
+"\n"
+"Kräver: moodbar"
 
 #: ../plugins/mpris2/PLUGININFO:3
 msgid "MPRIS 2"
@@ -5037,6 +5061,9 @@ msgid ""
 "2.2, allowing you to control Exaile from supporting clients, for example "
 "GNOME Shell"
 msgstr ""
+"Ger delvis stöd för MPRIS (Media Player Remote Interfacing Specification) "
+"2.2, så att du kan styra Exaile från program som stöder protokollet, till "
+"exempel GNOME Shell."
 
 #: ../plugins/multialarmclock/PLUGININFO:4
 msgid ""
@@ -5046,15 +5073,15 @@ msgid ""
 "pressed the play button, so be sure you have the music you want to hear in "
 "your playlist"
 msgstr ""
-"Spelar musik på särskilda tidpunkter och dagar.\n"
+"Spelar musik på valda dagar och tider.\n"
 "\n"
-"Observera att när den angivna tiden kommer, kommer Exaile reagera precis som "
-"om du tryckte på Play-knappen, så se till att du har musiken du vill lyssna "
-"på i din spellista"
+"När det är dags startar Exaile uppspelningen precis som när du trycker på "
+"uppspelningsknappen. Se därför till att låtarna du vill höra finns i "
+"spellistan."
 
 #: ../plugins/musicbrainzcovers/PLUGININFO:3
 msgid "MusicBrainz Covers"
-msgstr ""
+msgstr "Omslag från MusicBrainz"
 
 #: ../plugins/musicbrainzcovers/PLUGININFO:4
 msgid ""
@@ -5062,30 +5089,38 @@ msgid ""
 "\n"
 "Requires: musicbrainzngs"
 msgstr ""
+"Söker efter skivomslag via MusicBrainz.\n"
+"\n"
+"Kräver: musicbrainzngs"
 
 #: ../plugins/notify/PLUGININFO:4
-#, fuzzy
 msgid ""
 "Pops up a notification when playback of a track starts or (optionally) if it "
 "is paused/resumed/stopped. Requires libnotify and its typelib file"
-msgstr "Visar en notifiering när uppspelningen av ett spår startas"
+msgstr ""
+"Visar en avisering när ett spår börjar spelas. Du kan också få aviseringar "
+"när uppspelningen pausas, återupptas eller stoppas. Kräver libnotify och "
+"tillhörande typelib-fil."
 
 #: ../plugins/osd/PLUGININFO:4
 msgid ""
 "A popup window showing information of the currently playing track.\n"
 "This plugin is not available on Wayland."
 msgstr ""
+"Visar ett popupfönster med information om spåret som spelas.\n"
+"Insticksmodulen kan inte användas på Wayland."
 
 #: ../plugins/playlistanalyzer/PLUGININFO:3
-#, fuzzy
 msgid "Playlist Analyzer"
-msgstr "Spellistefiler"
+msgstr "Spellisteanalys"
 
 #: ../plugins/playlistanalyzer/PLUGININFO:4
 msgid ""
 "Tool to help generate HTML5 visualizations of your playlists using d3.js. "
 "Optimized for Chrome."
 msgstr ""
+"Skapar HTML5-visualiseringar av dina spellistor med hjälp av d3.js. "
+"Verktyget är optimerat för Chrome."
 
 #: ../plugins/playlistanalyzer/PLUGININFO:5 ../plugins/wikipedia/PLUGININFO:5
 msgid "Information"
@@ -5093,26 +5128,30 @@ msgstr "Information"
 
 #: ../plugins/podcasts/PLUGININFO:4
 msgid "Adds Simple Podcast Support"
-msgstr "Ger basalt stöd för Poddradio"
+msgstr "Ger grundläggande stöd för poddsändningar"
 
 #: ../plugins/previewdevice/PLUGININFO:4
 msgid ""
 "Allows playing audio over a secondary device (right click on playlist and "
 "select 'preview'). Useful for DJs."
 msgstr ""
+"Låter dig spela upp ljud via en andra ljudenhet. Högerklicka i spellistan "
+"och välj ”Förhandslyssna”. Praktiskt för dig som är DJ."
 
 #: ../plugins/previewdevice/PLUGININFO:5 ../plugins/streamripper/PLUGININFO:5
 msgid "Output"
-msgstr ""
+msgstr "Ljudutgång"
 
 #: ../plugins/quickbuttons/PLUGININFO:3
 msgid "Quick Settings Buttons"
-msgstr ""
+msgstr "Knappar för snabbinställningar"
 
 #: ../plugins/quickbuttons/PLUGININFO:4
 msgid ""
 "Provides buttons on bottom of the playlist to quickly change some settings"
 msgstr ""
+"Lägger till knappar längst ned i spellistan så att du snabbt kan ändra vissa "
+"inställningar"
 
 #: ../plugins/replaygain/PLUGININFO:4
 msgid "Enables ReplayGain support"
@@ -5125,10 +5164,15 @@ msgid ""
 "Requires: GNOME, MATE, Cinnamon, XFCE, or KDE Screensaver (does not support "
 "XScreenSaver nor XLockMore)"
 msgstr ""
+"Pausar uppspelningen när skärmsläckaren aktiveras och kan återuppta den när "
+"skärmsläckaren avslutas.\n"
+"\n"
+"Kräver skärmsläckaren i GNOME, MATE, Cinnamon, XFCE eller KDE. XScreenSaver "
+"och XLockMore stöds inte."
 
 #: ../plugins/shutdown/PLUGININFO:4
 msgid "Allows for shutdown of the computer at the end of playback."
-msgstr "Möjliggör att stänga av datorn när uppspelningen är färdig."
+msgstr "Låter dig stänga av datorn när uppspelningen är klar."
 
 #: ../plugins/somafm/PLUGININFO:3
 msgid "SomaFM Radio"
@@ -5137,7 +5181,7 @@ msgstr "SomaFM Radio"
 #: ../plugins/somafm/PLUGININFO:4
 #, python-format
 msgid "SomaFM Radio list%s%s"
-msgstr "SomaFM Radio lista%s%s"
+msgstr "SomaFM:s kanallista%s%s"
 
 #: ../plugins/streamripper/PLUGININFO:4
 msgid ""
@@ -5145,7 +5189,7 @@ msgid ""
 "Depends: streamripper"
 msgstr ""
 "Låter dig spela in strömmar med streamripper.\n"
-"Beroende av: streamripper"
+"Kräver: streamripper"
 
 #: ../plugins/wikipedia/PLUGININFO:4
 msgid ""
@@ -5153,6 +5197,9 @@ msgid ""
 "\n"
 "Requires: webkit2gtk and its typelib file"
 msgstr ""
+"Visar information från Wikipedia om artisten som spelas.\n"
+"\n"
+"Kräver webkit2gtk och tillhörande typelib-fil."
 
 #: ../plugins/winmmkeys/PLUGININFO:2
 msgid "Multimedia keys for Windows"
@@ -5169,24 +5216,29 @@ msgid ""
 "the Windows session, which may cause some security software to detect Exaile "
 "as a keylogger."
 msgstr ""
+"Ger stöd för tangentbordets multimediatangenter i Windows.\n"
+"\n"
+"Kräver pynput (%s), som ingår i Exailes installationsprogram.\n"
+"\n"
+"Varning: När insticksmodulen är aktiverad behandlar Exaile alla "
+"tangenttryckningar och knappsläpp i Windows-sessionen. Det kan göra att "
+"vissa säkerhetsprogram identifierar Exaile som en tangentloggare."
 
 #: ../data/exaile.desktop.in:4 ../data/exaile.appdata.xml.in:6
 msgid "Exaile"
 msgstr "Exaile"
 
 #: ../data/exaile.desktop.in:5
-#, fuzzy
-#| msgid "Exaile Music Player"
 msgid "Music Player"
 msgstr "Musikspelare"
 
 #: ../data/exaile.desktop.in:7 ../data/exaile.appdata.xml.in:7
 msgid "Listen to, explore, or manage your audio collection"
-msgstr "Spela, utforska och hantera din musiksamling"
+msgstr "Lyssna på, utforska och hantera din ljudsamling"
 
 #: ../data/exaile.desktop.in:13
 msgid "Music;Player;Library;Collection;MP3;OGG;FLAC;MP4"
-msgstr ""
+msgstr "Musik;Spelare;Bibliotek;Samling;MP3;OGG;FLAC;MP4"
 
 #: ../data/exaile.appdata.xml.in:9
 msgid ""
@@ -5195,6 +5247,10 @@ msgid ""
 "lyrics fetching, streaming internet radio, tabbed playlists, smart playlists "
 "with extensive filtering/search capabilities, and much more."
 msgstr ""
+"Exaile är en musikspelare med ett enkelt gränssnitt och många sätt att "
+"organisera musiken. Den kan hämta skivomslag och låttexter, spela "
+"internetradio och visa spellistor i flikar. Du kan också skapa smarta "
+"spellistor med många sök- och filtreringsmöjligheter."
 
 #: ../data/exaile.appdata.xml.in:15
 msgid ""
@@ -5204,14 +5260,20 @@ msgid ""
 "players, podcasts, internet radio such as icecast and Soma.FM, ReplayGain, "
 "output via a secondary output device (great for DJs!), and much more."
 msgstr ""
+"Exaile är skrivet i Python med GTK+ och kan byggas ut med insticksmoduler. "
+"Fler än 50 följer med programmet. De ger bland annat avancerad spårtaggning, "
+"rapportering av vad du lyssnar på till Last.fm, stöd för bärbara "
+"mediespelare, poddsändningar, internetradio som Icecast och SomaFM samt "
+"volymjustering med ReplayGain. Du kan också spela upp ljud via en andra "
+"ljudutgång, vilket är praktiskt för dig som är DJ."
 
 #: ../data/exaile.appdata.xml.in:26
 msgid "Logo"
-msgstr ""
+msgstr "Logotyp"
 
 #: ../data/exaile.appdata.xml.in:38
 msgid "The Exaile Team"
-msgstr ""
+msgstr "Gruppen bakom Exaile"
 
 #~ msgid ""
 #~ "Exaile is not yet finished loading. Perhaps you should listen for the "

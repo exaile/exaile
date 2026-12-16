@@ -8,16 +8,16 @@ msgstr ""
 "Project-Id-Version: exaile\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-21 14:03+1100\n"
-"PO-Revision-Date: 2023-01-14 05:48+0000\n"
-"Last-Translator: slundi <slundi@gmail.com>\n"
-"Language-Team: French <https://hosted.weblate.org/projects/exaile/master/fr/"
-">\n"
+"PO-Revision-Date: 2026-12-17 01:51+0000\n"
+"Last-Translator: Arka Khorchidian <arkakhorchidianbrand@gmail.com>\n"
+"Language-Team: French <https://hosted.weblate.org/projects/exaile/master/fr/>"
+"\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.15.1-dev\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 "X-Launchpad-Export-Date: 2014-08-12 06:25+0000\n"
 
 #: ../xl/covers.py:523 ../data/ui/trackproperties_dialog.ui:183
@@ -1401,11 +1401,11 @@ msgstr "Rétablir les paramètres par _défaut"
 
 #: ../xlgui/preferences/collection.py:130
 msgid "Migrating ratings to audio file metadata"
-msgstr ""
+msgstr "Migration des notes vers les métadonnées des fichiers audio"
 
 #: ../xlgui/preferences/collection.py:195
 msgid "Migrating metadata"
-msgstr ""
+msgstr "Migration des métadonnées"
 
 #: ../xlgui/preferences/cover.py:31 ../plugins/amazoncovers/PLUGININFO:5
 #: ../plugins/lastfmcovers/PLUGININFO:5
@@ -1439,7 +1439,7 @@ msgstr[1] "Échec greffons : %s"
 
 #: ../xlgui/preferences/plugin.py:239
 msgid "Do you really want to remove this plugin?"
-msgstr ""
+msgstr "Voulez-vous vraiment supprimer ce greffon ?"
 
 #: ../xlgui/preferences/plugin.py:249
 #, fuzzy
@@ -1470,11 +1470,11 @@ msgstr "Tous les fichiers"
 
 #: ../xlgui/preferences/plugin.py:321
 msgid "Plugin already exists!"
-msgstr ""
+msgstr "Ce greffon existe déjà !"
 
 #: ../xlgui/preferences/plugin.py:322
 msgid "Do you want to override it?"
-msgstr ""
+msgstr "Voulez-vous le remplacer ?"
 
 #: ../xlgui/preferences/plugin.py:330
 msgid "Plugin file installation failed!"
@@ -2508,7 +2508,7 @@ msgstr "Détecter les compilations en se basant sur les fichiers"
 
 #: ../data/ui/preferences/collection.ui:72
 msgid "Read and write ratings additionally in audio file metadata"
-msgstr ""
+msgstr "Lire et écrire aussi les notes dans les métadonnées des fichiers audio"
 
 #: ../data/ui/preferences/collection.ui:87
 msgid ""
@@ -2516,18 +2516,21 @@ msgid ""
 "metadata additionally to database, if possible.\n"
 "This feature should work for MP3, MP4, FLAC and OGG. "
 msgstr ""
+"Utilisez cette fonction expérimentale pour lire et écrire les notes dans les "
+"métadonnées des fichiers audio en plus de la base de données, si possible.\n"
+"Cette fonction devrait marcher pour les fichiers MP3, MP4, FLAC et OGG. "
 
 #: ../data/ui/preferences/collection.ui:105
 msgid "Use e-mail for Popularimeter (MP3 only):"
-msgstr ""
+msgstr "Utiliser l'e-mail pour Popularimeter (MP3 uniquement) :"
 
 #: ../data/ui/preferences/collection.ui:131
 msgid "Write existing ratings to track files now"
-msgstr ""
+msgstr "Écrire maintenant les notes existantes dans les fichiers des pistes"
 
 #: ../data/ui/preferences/collection.ui:156
 msgid "Use legacy tag mapping"
-msgstr ""
+msgstr "Utiliser l'ancienne correspondance des étiquettes"
 
 #: ../data/ui/preferences/collection.ui:171
 msgid ""
@@ -2535,10 +2538,15 @@ msgid ""
 "tags. From Exaile 4.1.3 the mapping is equivalent to MusicBrainz.\n"
 "Your can start migration here. After migration this feature will be disabled."
 msgstr ""
+"Utiliser l'ancienne correspondance des étiquettes comment et bpm pour les "
+"fichiers Ogg Vorbis et FLAC. Depuis Exaile 4.1.3, la correspondance est "
+"équivalente à celle de MusicBrainz.\n"
+"Vous pouvez lancer la migration ici. Après la migration, cette fonction sera "
+"désactivée."
 
 #: ../data/ui/preferences/collection.ui:186
 msgid "Migrate existing tempo and comment tags now"
-msgstr ""
+msgstr "Migrer maintenant les étiquettes de tempo et de commentaire existantes"
 
 #: ../data/ui/preferences/cover.ui:12
 msgid "Use covers from local files"
@@ -2603,7 +2611,7 @@ msgstr "Pipeline personnalisée :"
 
 #: ../data/ui/preferences/playback.ui:160
 msgid "Show hidden devices"
-msgstr ""
+msgstr "Afficher les périphériques masqués"
 
 #: ../data/ui/preferences/playback.ui:176
 msgid "Resume playback on start"
@@ -2626,7 +2634,7 @@ msgstr "Retirer une piste de la file d'attente lorsqu'elle est lue"
 
 #: ../data/ui/preferences/playback.ui:237
 msgid "Remove track from queue after playback"
-msgstr ""
+msgstr "Retirer la piste de la file d'attente après la lecture"
 
 #: ../data/ui/preferences/playback.ui:252
 #: ../plugins/quickbuttons/__init__.py:47
@@ -2922,7 +2930,7 @@ msgstr "Nombre maximal de pistes :"
 
 #: ../data/ui/widgets/info_dialog.ui:20
 msgid "Don't show this message again"
-msgstr ""
+msgstr "Ne plus afficher ce message"
 
 #: ../data/ui/widgets/info_dialog.ui:79
 msgid ""
@@ -3059,7 +3067,7 @@ msgstr "CD en cours d'importation..."
 
 #: ../plugins/cd/_cdguipanel.py:186
 msgid "Finished transcoding files"
-msgstr ""
+msgstr "Transcodage des fichiers terminé"
 
 #: ../plugins/cd/_cdguipanel.py:191
 msgid "Error transcoding files from CD."
@@ -3083,15 +3091,15 @@ msgstr "Nombre de lectures"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:10
 msgid "Custom Collections"
-msgstr ""
+msgstr "Collections personnalisées"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:85
 msgid "Really delete this order?"
-msgstr ""
+msgstr "Vraiment supprimer cet ordre ?"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:98
 msgid "Add or edit custom order"
-msgstr ""
+msgstr "Ajouter ou modifier un ordre personnalisé"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:110
 msgid ""
@@ -3099,6 +3107,10 @@ msgid ""
 "it's not possible to use more than one tag per node.\n"
 "Every tag can be used."
 msgstr ""
+"Liste séparée par des virgules des étiquettes à utiliser comme nœuds de "
+"l'arborescence. Il n'est pour l'instant pas possible d'utiliser plus d'une "
+"étiquette par nœud.\n"
+"Toutes les étiquettes peuvent être utilisées."
 
 #: ../plugins/customcollectionorders/cco_prefs.py:114
 msgid ""
@@ -3106,18 +3118,22 @@ msgid ""
 "leaves in the tree. Tags are joined with a hyphen.\n"
 "Every tag can be used."
 msgstr ""
+"Liste séparée par des virgules des étiquettes à utiliser pour afficher les "
+"pistes individuelles comme feuilles de l'arborescence. Les étiquettes sont "
+"reliées par un trait d'union.\n"
+"Toutes les étiquettes peuvent être utilisées."
 
 #: ../plugins/customcollectionorders/cco_prefs.py:118
 msgid "Name of your order"
-msgstr ""
+msgstr "Nom de votre ordre"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:119
 msgid "Tree Levels:"
-msgstr ""
+msgstr "Niveaux de l'arborescence :"
 
 #: ../plugins/customcollectionorders/cco_prefs.py:120
 msgid "Display:"
-msgstr ""
+msgstr "Affichage :"
 
 #: ../plugins/daapclient/__init__.py:264 ../plugins/history/__init__.py:199
 #: ../plugins/history/__init__.py:247
@@ -3407,7 +3423,7 @@ msgstr "Erreur lors de la connexion au serveur Icecast."
 
 #: ../plugins/icecast/__init__.py:148
 msgid "Parsing stations XML..."
-msgstr ""
+msgstr "Analyse du XML des stations..."
 
 #: ../plugins/icecast/__init__.py:160
 #, fuzzy
@@ -3433,7 +3449,7 @@ msgstr "Résultat de recherche sur Icecast"
 
 #: ../plugins/icecast/__init__.py:352
 msgid "Parsing genre list..."
-msgstr ""
+msgstr "Analyse de la liste des genres..."
 
 #: ../plugins/icecast/__init__.py:373
 #: ../plugins/developer/developer_window.ui:59
@@ -3853,7 +3869,7 @@ msgstr "Pause en Économiseur d'Écran"
 
 #: ../plugins/shutdown/__init__.py:47
 msgid "Close Exaile after Playback"
-msgstr ""
+msgstr "Fermer Exaile après la lecture"
 
 #: ../plugins/shutdown/__init__.py:60 ../plugins/shutdown/PLUGININFO:3
 msgid "Shutdown after Playback"
@@ -3861,11 +3877,11 @@ msgstr "Éteindre après la lecture"
 
 #: ../plugins/shutdown/__init__.py:81
 msgid "Close scheduled"
-msgstr ""
+msgstr "Fermeture programmée"
 
 #: ../plugins/shutdown/__init__.py:82
 msgid "Exaile will be closed at the end of playback."
-msgstr ""
+msgstr "Exaile sera fermé à la fin de la lecture."
 
 #: ../plugins/shutdown/__init__.py:88
 msgid "Shutdown scheduled"
@@ -3877,7 +3893,7 @@ msgstr "L'ordinateur s'éteindra à la fin de la lecture."
 
 #: ../plugins/shutdown/__init__.py:121
 msgid "Imminent Closing"
-msgstr ""
+msgstr "Fermeture imminente"
 
 #: ../plugins/shutdown/__init__.py:123
 msgid "Imminent Shutdown"
@@ -3886,7 +3902,7 @@ msgstr "Extinction imminente"
 #: ../plugins/shutdown/__init__.py:145
 #, python-format
 msgid "Exaile will be closed in %d seconds."
-msgstr ""
+msgstr "Exaile sera fermé dans %d secondes."
 
 #: ../plugins/shutdown/__init__.py:147
 #, python-format
@@ -3903,7 +3919,7 @@ msgstr "L'ordinateur n'a pas pu être éteint en utilisant D-Bus."
 
 #: ../plugins/shutdown/shutdown_preferences.py:5
 msgid "Shutdown"
-msgstr ""
+msgstr "Arrêter"
 
 #: ../plugins/somafm/__init__.py:81 ../plugins/somafm/__init__.py:176
 msgid "Contacting SomaFM server..."
@@ -4045,7 +4061,7 @@ msgstr "Appliquer les BPMs"
 
 #: ../plugins/bpm/bpm_prefs.ui:12
 msgid "Enable confirmation dialog after manually setting bpm"
-msgstr ""
+msgstr "Activer la boîte de confirmation après la saisie manuelle du bpm"
 
 #: ../plugins/bpm/msg.ui:7
 msgid "Set BPM?"
@@ -4085,11 +4101,11 @@ msgstr "WavPack"
 
 #: ../plugins/cd/cdprefs_pane.ui:56
 msgid "Fetch metadata from internet servers"
-msgstr ""
+msgstr "Récupérer les métadonnées depuis des serveurs Internet"
 
 #: ../plugins/cd/cdprefs_pane.ui:69
 msgid "Disc metadata"
-msgstr ""
+msgstr "Métadonnées du disque"
 
 #: ../plugins/cd/cdprefs_pane.ui:101
 #, fuzzy
@@ -4105,7 +4121,7 @@ msgstr "Qualité d'importation : "
 
 #: ../plugins/cd/cdprefs_pane.ui:160
 msgid "Path: "
-msgstr ""
+msgstr "Chemin : "
 
 #: ../plugins/cd/cdprefs_pane.ui:201
 #: ../plugins/minimode/minimode_preferences.ui:131
@@ -4130,11 +4146,11 @@ msgstr "Console toute simple"
 
 #: ../plugins/customcollectionorders/cco_pane.ui:51
 msgid "Custom orders"
-msgstr ""
+msgstr "Ordres personnalisés"
 
 #: ../plugins/customcollectionorders/cco_pane.ui:77
 msgid "Add _Order"
-msgstr ""
+msgstr "Ajouter un _ordre"
 
 #: ../plugins/daapclient/daapclient_prefs.ui:12
 msgid "Show IPv6 servers"
@@ -4179,6 +4195,8 @@ msgstr "En bas à droite"
 #: ../plugins/desktopcover/desktopcover_preferences.ui:61
 msgid "Note: Desktop Cover positioning is not supported on Wayland."
 msgstr ""
+"Remarque : le positionnement de la pochette sur le bureau n'est pas pris en "
+"charge sous Wayland."
 
 #: ../plugins/desktopcover/desktopcover_preferences.ui:74
 msgid "Anchor:"
@@ -4666,11 +4684,11 @@ msgstr "Arrêter la pause lorsque l'écran de veille se termine"
 
 #: ../plugins/shutdown/shutdown_preferences.ui:20
 msgid "Timeout (in s):"
-msgstr ""
+msgstr "Délai (en s) :"
 
 #: ../plugins/shutdown/shutdown_preferences.ui:48
 msgid "Activate \"Close Exaile after Playback\" automatically"
-msgstr ""
+msgstr "Activer automatiquement « Fermer Exaile après la lecture »"
 
 #: ../plugins/streamripper/streamripper.ui:15
 msgid "Save location:"
@@ -4843,11 +4861,13 @@ msgstr ""
 
 #: ../plugins/customcollectionorders/PLUGININFO:3
 msgid "Custom Collection Orders"
-msgstr ""
+msgstr "Ordres de collection personnalisés"
 
 #: ../plugins/customcollectionorders/PLUGININFO:4
 msgid "Users can add custom order to the collection panel"
 msgstr ""
+"Les utilisateurs peuvent ajouter un ordre personnalisé au panneau de "
+"collection"
 
 #: ../plugins/customcollectionorders/PLUGININFO:5
 #: ../plugins/desktopcover/PLUGININFO:5 ../plugins/mainmenubutton/PLUGININFO:5
@@ -5225,6 +5245,13 @@ msgid ""
 "the Windows session, which may cause some security software to detect Exaile "
 "as a keylogger."
 msgstr ""
+"Ajoute la prise en charge des touches multimédias du clavier sous Windows.\n"
+"\n"
+"Nécessite : pynput (%s) (inclus dans l'installateur d'Exaile)\n"
+"\n"
+"Attention : lorsque ce greffon est activé, Exaile traite chaque événement "
+"clavier de la session Windows, ce qui peut amener certains logiciels de "
+"sécurité à considérer Exaile comme un enregistreur de frappe."
 
 #: ../data/exaile.desktop.in:4 ../data/exaile.appdata.xml.in:6
 msgid "Exaile"
@@ -5243,6 +5270,7 @@ msgstr "Écouter, parcourir et gérer votre musique"
 #: ../data/exaile.desktop.in:13
 msgid "Music;Player;Library;Collection;MP3;OGG;FLAC;MP4"
 msgstr ""
+"Musique;Lecteur;Bibliothèque;Collection;MP3;OGG;FLAC;MP4;Music;Player;Library;"
 
 #: ../data/exaile.appdata.xml.in:9
 msgid ""
@@ -5251,6 +5279,12 @@ msgid ""
 "lyrics fetching, streaming internet radio, tabbed playlists, smart playlists "
 "with extensive filtering/search capabilities, and much more."
 msgstr ""
+"Exaile est un lecteur de musique doté d'une interface simple et de "
+"puissantes fonctions de gestion de la musique. Il propose notamment la "
+"récupération automatique des pochettes d'album et des paroles, l'écoute de "
+"radios Internet, des listes de lecture en onglets, des listes de lecture "
+"intelligentes avec de nombreuses options de filtrage et de recherche, et "
+"bien plus encore."
 
 #: ../data/exaile.appdata.xml.in:15
 msgid ""
@@ -5260,14 +5294,20 @@ msgid ""
 "players, podcasts, internet radio such as icecast and Soma.FM, ReplayGain, "
 "output via a secondary output device (great for DJs!), and much more."
 msgstr ""
+"Exaile est écrit en Python et GTK+ et s'étend facilement à l'aide de "
+"greffons. Plus de 50 greffons sont fournis avec Exaile, dont l'étiquetage "
+"avancé des pistes, le scrobbling last.fm, la prise en charge des baladeurs, "
+"les podcasts, les radios Internet comme icecast et Soma.FM, ReplayGain, la "
+"sortie sur un périphérique audio secondaire (idéal pour les DJ !), et bien "
+"plus encore."
 
 #: ../data/exaile.appdata.xml.in:26
 msgid "Logo"
-msgstr ""
+msgstr "Logo"
 
 #: ../data/exaile.appdata.xml.in:38
 msgid "The Exaile Team"
-msgstr ""
+msgstr "L'équipe Exaile"
 
 #~ msgid ""
 #~ "Exaile is not yet finished loading. Perhaps you should listen for the "

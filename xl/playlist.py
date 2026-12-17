@@ -650,7 +650,7 @@ class ASXConverter(FormatConverter):
         :param options: exporting options
         :type options: :class:`PlaylistExportOptions`
         """
-        from xml.sax.saxutils import escape
+        from xml.sax.saxutils import escape, quoteattr
 
         with GioFileOutputStream(Gio.File.new_for_uri(path)) as stream:
             stream.write('<asx version="3.0">\n')
@@ -671,7 +671,7 @@ class ASXConverter(FormatConverter):
                 track_path = track.get_loc_for_io()
                 track_path = self.get_track_export_path(path, track_path, options)
 
-                stream.write('    <ref href="%s" />\n' % track_path)
+                stream.write('    <ref href=%s />\n' % quoteattr(track_path))
                 stream.write('  </entry>\n')
 
             stream.write('</asx>')

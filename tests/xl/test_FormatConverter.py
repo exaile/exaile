@@ -99,3 +99,19 @@ def test_import_m3u_duration(tmp_path, duration, expected_length):
     assert playlist[1].get_loc_for_io() == (tmp_path / 'second.ogg').as_uri()
     assert playlist[1].get_tag_raw('__length') == 4
     assert playlist[1].get_tag_raw('title') == ['Second track']
+
+
+def test_export_asx_escapes_track_location(tmp_path):
+    from xl import trax
+    from xl.playlist import Playlist, export_playlist
+
+    track_path = tmp_path / 'Simon & Garfunkel "Live".ogg'
+    playlist = Playlist('Duos', [trax.Track(track_path.as_uri())])
+    playlist_path = tmp_path / 'duos.asx'
+
+    export_playlist(
+        playlist, playlist_path.as_uri(), PlaylistExportOptions(relative=True)
+    )
+    imported = import_playlist(playlist_path.as_uri())
+
+    assert [track.get_local_path() for track in imported] == [str(track_path)]
